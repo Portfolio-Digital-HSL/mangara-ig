@@ -910,7 +910,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225112 MEDICO NEUROLOGISTA. | Observação: MFC - DUANE RODRIGUES BATISTA | Alerta"
+          "valueMarkdown": "CBO 225112 MEDICO NEUROLOGISTA. | Observação: Cuidados paliativos (complementar N74.QuestionA): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 | Alerta"
         }
       ],
       "enableWhen": [

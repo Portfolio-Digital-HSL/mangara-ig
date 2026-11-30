@@ -1975,7 +1975,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: MFC - DUANE RODRIGUES BATISTA"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: Cuidados paliativos (complementar X75.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [
@@ -2059,7 +2059,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: MFC - DUANE RODRIGUES BATISTA"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: Cuidados paliativos (complementar X76.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [
@@ -2143,7 +2143,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: MFC - DUANE RODRIGUES BATISTA"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: Cuidados paliativos (complementar X77.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [

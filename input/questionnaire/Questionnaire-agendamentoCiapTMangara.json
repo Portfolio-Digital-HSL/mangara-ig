@@ -685,7 +685,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225155 MEDICO ENDOCRINOLOGISTA E METABOLOGISTA; CBO 225125 MEDICO CLINICO. | Observação: MFC - DUANE RODRIGUES BATISTA"
+          "valueMarkdown": "CBO 225155 MEDICO ENDOCRINOLOGISTA E METABOLOGISTA; CBO 225125 MEDICO CLINICO. | Observação: Cuidados paliativos (complementar T71.QuestionC): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [

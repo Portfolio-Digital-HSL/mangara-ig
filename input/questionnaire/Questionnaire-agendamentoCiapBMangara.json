@@ -481,7 +481,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225125 MEDICO CLINICO."
+          "valueMarkdown": "CBO 225125 MEDICO CLINICO. | Observação: Cuidados paliativos (complementar B72.QuestionA): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [
@@ -538,7 +538,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225125 MEDICO CLINICO."
+          "valueMarkdown": "CBO 225125 MEDICO CLINICO. | Observação: Cuidados paliativos (complementar B73.QuestionA): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [
@@ -622,7 +622,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225125 MEDICO CLINICO."
+          "valueMarkdown": "CBO 225125 MEDICO CLINICO. | Observação: Cuidados paliativos (complementar B74.QuestionA): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [

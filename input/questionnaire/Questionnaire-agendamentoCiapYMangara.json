@@ -1144,7 +1144,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA. | Observação: MFC - Duane Rodrigues Batista | Alerta"
+          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA. | Observação: Cuidados paliativos (complementar Y77.QuestionA): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 | Alerta"
         }
       ],
       "enableWhen": [
@@ -1201,7 +1201,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA. | Observação: MFC - Duane Rodrigues Batista | Alerta"
+          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA. | Observação: Cuidados paliativos (complementar Y78.QuestionA): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 | Alerta"
         }
       ],
       "enableWhen": [

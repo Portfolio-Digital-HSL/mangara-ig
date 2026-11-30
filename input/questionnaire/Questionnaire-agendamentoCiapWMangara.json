@@ -949,7 +949,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: MFC - DUANE RODRIGUES BATISTA"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: Cuidados paliativos (complementar W72.QuestionA): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [

@@ -841,7 +841,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA; CBO 225125 MEDICO CLINICO. | Observação: MFC - DUANE RODRIGUES BATISTA"
+          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA; CBO 225125 MEDICO CLINICO. | Observação: Cuidados paliativos (complementar U75.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [
@@ -982,7 +982,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA (sexo biológico masculino); CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (sexo biológico feminino); CBO 225125 MEDICO CLINICO. | Observação: MFC - DUANE RODRIGUES BATISTA"
+          "valueMarkdown": "CBO 225285 MEDICO UROLOGISTA (sexo biológico masculino); CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (sexo biológico feminino); CBO 225125 MEDICO CLINICO. | Observação: Cuidados paliativos (complementar U77.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
         }
       ],
       "enableWhen": [
