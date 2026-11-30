@@ -12,9 +12,9 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 * identifier ^short = "CPF ou CNS (ao menos um)"
 * identifier ^comment = "Ao menos um identificador, que deve ser o CPF ou o CNS (invariante `br-core-pat-2` do BR Core)."
 * identifier[cpf] MS
-* identifier[cpf].value obeys mangara-pat-cpf-formato
+* identifier[cpf].value obeys mangara-cpf-formato
 * identifier[cns] MS
-* identifier[cns].value obeys mangara-pat-cns-formato
+* identifier[cns].value obeys mangara-cns-formato
 
 // Documentos de estrangeiro: fatias do BR Core, complementares ao CPF/CNS.
 * identifier[registroEstrangeiro] MS
@@ -84,14 +84,4 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 Invariant: mangara-pat-identidade-genero
 Description: "A identidade de gênero usa o CodeSystem nacional BRIdentidadeGenero."
 Expression: "extension.where(url = 'http://hl7.org/fhir/StructureDefinition/patient-genderIdentity').all(value.ofType(CodeableConcept).coding.all(system = 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero'))"
-Severity: #error
-
-Invariant: mangara-pat-cpf-formato
-Description: "O CPF tem exatamente 11 dígitos, sem máscara."
-Expression: "matches('^[0-9]{11}$')"
-Severity: #error
-
-Invariant: mangara-pat-cns-formato
-Description: "O CNS tem exatamente 15 dígitos."
-Expression: "matches('^[0-9]{15}$')"
 Severity: #error

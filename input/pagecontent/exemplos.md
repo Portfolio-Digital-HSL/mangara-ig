@@ -32,6 +32,16 @@ Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem 
 
 Os exemplos com subtipo acusam o aviso descrito em [Conformidade com o BR Core](StructureDefinition-organization-mangara.html#conformidade-com-o-br-core).
 
+## Profissional Mangará
+
+Nomes, documentos e contatos dos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Médico](Practitioner-profissional-medico.html) | CPF, CNS, CRM com UF, CBO, telefone e endereço profissional. |
+| [Enfermeira com nome social](Practitioner-profissional-enfermeira-nome-social.html) | COREN com UF e nome social (`use = usual`). |
+| [Profissional de gestão inativo](Practitioner-profissional-gestor-inativo.html) | Só o CPF, sem conselho, com `active = false`. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
