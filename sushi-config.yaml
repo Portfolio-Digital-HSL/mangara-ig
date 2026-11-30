@@ -252,3 +252,35 @@ resources:
     name: "Paciente estrangeiro"
     description: "Paciente estrangeiro residente no Brasil, identificado pelo CNS, com RNE/CRNM e passaporte como documentos complementares."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara
+  Organization/organizacao-dsei:
+    name: "Organização DSEI"
+    description: "Distrito Sanitário Especial Indígena com CNES e código do DSEI."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara
+  Organization/organizacao-polo-base:
+    name: "Organização Polo Base"
+    description: "Polo Base com código próprio e partOf para o DSEI."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara
+  Organization/organizacao-ubsi:
+    name: "Organização unidade indígena"
+    description: "Unidade básica de saúde indígena vinculada ao Polo Base pela extensão memberof."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara
+  Organization/organizacao-ubs:
+    name: "Organização unidade básica"
+    description: "Unidade básica de saúde com CNES, CNPJ, telefone e responsável administrativo."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara
+  Location/local-dsei:
+    name: "Local do DSEI"
+    description: "Location do DSEI, com o serviço especializado 152."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
+  Location/local-polo-base:
+    name: "Local do Polo Base"
+    description: "Location do Polo Base, com o serviço especializado 152."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
+  Location/local-ubsi:
+    name: "Local da unidade indígena"
+    description: "Location da UBSI, com posição geográfica."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
+  Location/local-ubs:
+    name: "Local da unidade básica"
+    description: "Location da unidade básica de saúde."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
