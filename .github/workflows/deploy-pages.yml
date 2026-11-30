@@ -49,7 +49,7 @@ jobs:
           curl -L -o ./input-cache/publisher.jar https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
 
       - name: Build IG
-        run: bash ./_genonce.sh
+        run: bash ./_genonce.sh -trust-template fhir.base.template
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
