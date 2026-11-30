@@ -63,12 +63,12 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 * address MS
 * address.extension[municipio] MS
 * address.city ^comment = "Nome do município. O código IBGE vai na extensão `municipio`, nunca em `city`."
-* address.city obeys mangara-pat-cidade-nome
+* address.city obeys mangara-end-cidade-nome
 * address.state ^comment = "Sigla da UF com 2 letras maiúsculas (ex.: SP)."
-* address.state obeys mangara-pat-uf
-* address.postalCode obeys mangara-pat-cep
+* address.state obeys mangara-end-uf
+* address.postalCode obeys mangara-end-cep
 * address.country ^comment = "Código ISO 3166 do país. Usar `BR`."
-* address.country obeys mangara-pat-pais
+* address.country obeys mangara-end-pais
 
 // Contato: sempre a mãe.
 * contact 0..1 MS
@@ -94,24 +94,4 @@ Severity: #error
 Invariant: mangara-pat-cns-formato
 Description: "O CNS tem exatamente 15 dígitos."
 Expression: "matches('^[0-9]{15}$')"
-Severity: #error
-
-Invariant: mangara-pat-cidade-nome
-Description: "O município é informado pelo nome, não pelo código IBGE."
-Expression: "matches('^[0-9]+$').not()"
-Severity: #error
-
-Invariant: mangara-pat-uf
-Description: "A UF é a sigla com 2 letras maiúsculas."
-Expression: "matches('^[A-Z]{2}$')"
-Severity: #error
-
-Invariant: mangara-pat-cep
-Description: "O CEP tem exatamente 8 dígitos, sem máscara."
-Expression: "matches('^[0-9]{8}$')"
-Severity: #error
-
-Invariant: mangara-pat-pais
-Description: "O país é o código ISO 3166 (2 ou 3 letras maiúsculas)."
-Expression: "matches('^[A-Z]{2,3}$')"
 Severity: #error

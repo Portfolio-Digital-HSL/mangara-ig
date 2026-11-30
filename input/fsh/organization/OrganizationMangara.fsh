@@ -1,0 +1,114 @@
+Profile: OrganizationMangara
+Parent: $BRCoreOrganization
+Id: organization-mangara
+Title: "Organização Mangará"
+Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígena (DSEI e Polo Base) no Mangará Digital. Especializa o BR Core Organization: exige o CNES (ou, no DSEI e no Polo Base, o código próprio), o tipo de estabelecimento e a situação, e define os vínculos da saúde indígena."
+* ^status = #draft
+* ^experimental = false
+
+// Identificadores: os slices são do BR Core; aqui se acrescentam o tipo e o formato.
+* obeys mangara-org-identificador
+* identifier MS
+* identifier ^short = "CNES (ou código do DSEI / Polo Base)"
+* identifier ^comment = "Todo estabelecimento tem o CNES. DSEI e Polo Base sem CNES são identificados pelo código próprio (`dsei` ou `polo-base`). Outros identificadores não são previstos; os do NamingSystem da RNDS (`http://rnds.saude.gov.br/fhir/r4/NamingSystem/cnes` e `.../cnpj`), gravados por integrações antigas, são mantidos ao lado dos de `saude.gov.br`, mas não devem ser criados."
+* identifier[cnes] MS
+* identifier[cnes].type 1..1 MS
+* identifier[cnes].value obeys mangara-cnes-formato
+* identifier[cnes] ^comment = "7 dígitos, sem máscara e com zeros à esquerda. `use = official` e `type = v2-0203#PRN`."
+* identifier[cpf] 0..0
+* identifier[cnpj] MS
+* identifier[cnpj].type 1..1 MS
+* identifier[cnpj].type = $v2-0203#TAX
+* identifier[cnpj].value obeys mangara-org-cnpj-formato
+* identifier[cnpj] ^comment = "14 dígitos, sem máscara. `use = official` e `type = v2-0203#TAX`. Opcional."
+* identifier[dsei] MS
+* identifier[dsei].type 1..1 MS
+* identifier[dsei].type = $v2-0203#PRN
+* identifier[dsei].value obeys mangara-org-codigo-numerico
+* identifier[dsei] ^comment = "Código do DSEI, só dígitos. Obrigatório quando o subtipo é `DSEI`. `use = official` e `type = v2-0203#PRN`."
+* identifier[poloBase] MS
+* identifier[poloBase].type 1..1 MS
+* identifier[poloBase].type = $v2-0203#PRN
+* identifier[poloBase].value obeys mangara-org-codigo-numerico
+* identifier[poloBase] ^comment = "Código do Polo Base, só dígitos. Obrigatório quando o subtipo é `PoloBase`. `use = official` e `type = v2-0203#PRN`."
+
+* active 1..1 MS
+* active ^comment = "Sempre informado. A organização inativa continua no cadastro com `active = false`; sua Location fica com `status = inactive`."
+
+* type 1..1 MS
+* type from $BRTipoEstabelecimentoSaude (required)
+* type ^short = "Tipo de estabelecimento (CNES)"
+* type ^comment = "Um código do ValueSet `BRTipoEstabelecimentoSaude`, com o `display` oficial. DSEI, Polo Base e unidades indígenas usam `72` (Unidade de Atenção à Saúde Indígena)."
+
+* name MS
+* name ^short = "Nome fantasia"
+* alias MS
+* alias ^short = "Razão social"
+
+// Saúde indígena: subtipo e vínculos.
+* extension[subType] MS
+* extension[subType] ^short = "Subtipo: DSEI ou PoloBase"
+* extension[subType] ^comment = "Só para o Distrito Sanitário Especial Indígena (`DSEI`) e o Polo-base (`PoloBase`), do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento`. Os demais estabelecimentos não têm subtipo."
+* obeys mangara-org-dsei and mangara-org-polo-base
+* partOf MS
+* partOf ^short = "DSEI do Polo Base"
+* partOf ^comment = "Obrigatório no Polo Base, apontando para a organização do DSEI a que ele pertence. Não é usado nos demais estabelecimentos."
+* extension[memberOf] MS
+* extension[memberOf] ^short = "Polo Base da unidade indígena"
+* extension[memberOf] ^comment = "Na unidade de saúde indígena (UBSI, posto, CASAI), aponta para o Polo Base a que ela está vinculada. Uma unidade pode estar vinculada a mais de um Polo Base."
+
+* telecom MS
+* telecom obeys mangara-org-telefone
+* telecom ^comment = "`use = work`. Telefone só com dígitos, com DDD (10 ou 11 dígitos). A regra é um aviso, não um erro: as cargas trouxeram telefones incompletos do CNES (sem DDD ou com dígitos a menos), que não têm correção automática."
+
+// Endereço: como no Patient — UF na sigla, município pelo nome, código IBGE na extensão.
+* address MS
+* address ^comment = "Endereço físico do estabelecimento: `use = work` e `type = physical`."
+* address.extension[municipio] MS
+* address.city MS
+* address.city ^comment = "Nome do município. O código IBGE vai na extensão `municipio`, nunca em `city`."
+* address.city obeys mangara-end-cidade-nome
+* address.state MS
+* address.state ^comment = "Sigla da UF com 2 letras maiúsculas (ex.: AM)."
+* address.state obeys mangara-end-uf
+* address.postalCode obeys mangara-end-cep
+* address.country ^comment = "Código ISO 3166 do país. Usar `BR`."
+* address.country obeys mangara-end-pais
+
+// Contato: o responsável administrativo (diretor) da unidade.
+* contact 0..1 MS
+* contact ^short = "Responsável administrativo"
+* contact.purpose 1..1 MS
+* contact.purpose = $contactentity-type#ADMIN
+* contact.name 1..1 MS
+* contact.name.text 1..1 MS
+
+Invariant: mangara-org-identificador
+Description: "O estabelecimento tem CNES. Só o DSEI e o Polo Base podem não ter CNES."
+Expression: "identifier.where(system = 'https://saude.gov.br/fhir/sid/cnes').exists() or extension.where(url = 'https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-subtype').value.ofType(CodeableConcept).coding.where(code = 'DSEI' or code = 'PoloBase').exists()"
+Severity: #error
+
+Invariant: mangara-org-dsei
+Description: "O DSEI tem o identificador dsei."
+Expression: "extension.where(url = 'https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-subtype').value.ofType(CodeableConcept).coding.where(code = 'DSEI').exists() implies identifier.where(system = 'https://saude.gov.br/fhir/sid/dsei').exists()"
+Severity: #error
+
+Invariant: mangara-org-polo-base
+Description: "O Polo Base tem o identificador polo-base e partOf para o DSEI."
+Expression: "extension.where(url = 'https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-subtype').value.ofType(CodeableConcept).coding.where(code = 'PoloBase').exists() implies (identifier.where(system = 'https://saude.gov.br/fhir/sid/polo-base').exists() and partOf.exists())"
+Severity: #error
+
+Invariant: mangara-org-cnpj-formato
+Description: "O CNPJ tem exatamente 14 dígitos, sem máscara."
+Expression: "matches('^[0-9]{14}$')"
+Severity: #error
+
+Invariant: mangara-org-codigo-numerico
+Description: "O código tem só dígitos."
+Expression: "matches('^[0-9]+$')"
+Severity: #error
+
+Invariant: mangara-org-telefone
+Description: "O telefone tem só dígitos, com DDD (10 ou 11 dígitos)."
+Expression: "system = 'phone' implies value.matches('^[0-9]{10,11}$')"
+Severity: #warning
