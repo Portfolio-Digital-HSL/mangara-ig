@@ -15,7 +15,15 @@ Todos os dados pessoais dos exemplos (nomes, CPF, CNS, contatos e endereço) sã
 | [Indígena com aldeia](Patient-paciente-indigena-aldeia.html) | Povo indígena codificado e aldeia no endereço. |
 | [Somente CNS](Patient-paciente-somente-cns.html) | Paciente sem CPF, identificado só pelo CNS. |
 | [Estrangeiro](Patient-paciente-estrangeiro.html) | Estrangeiro com CNS, RNE/CRNM e passaporte. |
+| [Criança com contatos](Patient-paciente-crianca-contatos.html) | Menor de 12 anos com a mãe e dois contatos de emergência (`v2-0131#C` + parentesco). |
 | [Desativado por duplicidade](Patient-paciente-desativado-duplicidade.html) | `active = false` com `link` `replaced-by` para o cadastro que permanece. |
+
+## Responsável legal
+
+| Exemplo | O que mostra |
+|---|---|
+| [Mãe e responsável legal](RelatedPerson-responsavel-legal-mae.html) | `RelatedPerson` com `GUARD` e `MTH`: a mãe que também é responsável legal. |
+| [Pai e responsável legal](RelatedPerson-responsavel-legal-pai.html) | `RelatedPerson` com `GUARD` e `FTH`, nome e CPF. |
 
 Os exemplos com identidade de gênero, sexo ao nascer ou RNE/CRNM acusam as divergências dos pacotes nacionais descritas em [Conformidade com o BR Core](StructureDefinition-patient-mangara.html#conformidade-com-o-br-core).
 
