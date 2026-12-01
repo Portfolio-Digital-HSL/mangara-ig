@@ -103,8 +103,3 @@ Invariant: mangara-pra-conselho-numero
 Description: "O número do registro no conselho tem só dígitos, sem máscara nem sufixo."
 Expression: "identifier.where(system.startsWith('https://saude.gov.br/fhir/sid/') and system != 'https://saude.gov.br/fhir/sid/cpf' and system != 'https://saude.gov.br/fhir/sid/cns').all(value.matches('^[0-9]+$'))"
 Severity: #error
-
-Invariant: mangara-cbo-formato
-Description: "O código CBO tem exatamente 6 dígitos."
-Expression: "matches('^[0-9]{6}$')"
-Severity: #error

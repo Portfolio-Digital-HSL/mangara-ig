@@ -8,3 +8,4 @@ Alias: $location-physical-type = http://terminology.hl7.org/CodeSystem/location-
 Alias: $BRTipoEstabelecimentoSaude = https://terminologia.saude.gov.br/fhir/ValueSet/BRTipoEstabelecimentoSaude
 Alias: $BRServicoEspecializado = https://terminologia.saude.gov.br/fhir/ValueSet/BRServicoEspecializado
 Alias: $BRCorePractitioner = https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-practitioner
+Alias: $BRCorePractitionerRole = https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-practitionerrole
