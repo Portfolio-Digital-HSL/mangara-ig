@@ -40,13 +40,16 @@ jobs:
           npm install -g npm@10.8.1
           npm install -g fsh-sushi@3.17.0
 
+      - name: Install Ministério da Saúde FHIR packages
+        run: bash ./pacotes-fhir/instalar.sh
+
       - name: Download IG Publisher
         run: |
           mkdir -p ./input-cache
           curl -L -o ./input-cache/publisher.jar https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
 
       - name: Build IG
-        run: bash ./_genonce.sh
+        run: bash ./_genonce.sh -trust-template fhir.base.template
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4

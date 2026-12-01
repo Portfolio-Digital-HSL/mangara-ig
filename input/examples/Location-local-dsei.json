@@ -1,0 +1,67 @@
+{
+  "resourceType": "Location",
+  "id": "local-dsei",
+  "meta": {
+    "profile": [
+      "https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara"
+    ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Local físico da organização DSEI RIO VERDE.</p></div>"
+  },
+  "identifier": [
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PRN"
+          }
+        ]
+      },
+      "system": "https://saude.gov.br/fhir/sid/cnes",
+      "value": "9990010"
+    }
+  ],
+  "status": "active",
+  "name": "DSEI RIO VERDE",
+  "mode": "instance",
+  "physicalType": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+        "code": "bu",
+        "display": "Building"
+      }
+    ]
+  },
+  "type": [
+    {
+      "coding": [
+        {
+          "system": "https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado",
+          "code": "152",
+          "display": "ATENCAO A SAUDE DE POPULACOES INDIGENAS"
+        }
+      ]
+    }
+  ],
+  "address": {
+    "use": "work",
+    "type": "physical",
+    "line": [
+      "AVENIDA DAS NACOES, 1500"
+    ],
+    "district": "CENTRO",
+    "city": "MANAUS",
+    "state": "AM",
+    "postalCode": "69005000",
+    "country": "BR"
+  },
+  "managingOrganization": {
+    "reference": "Organization/organizacao-dsei",
+    "display": "DSEI RIO VERDE"
+  }
+}
