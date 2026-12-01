@@ -16,7 +16,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-      "valueMarkdown": "designNote das perguntas: CBO (https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO) do(s) profissional(is) a agendar. Pergunta de triagem (XNN.Question): desfecho final, quando todas as complementares exibidas forem NÃO (ou não houver nenhuma); '| Cuidado Integrado: ...', '| Observação: ...' e '| Alerta' quando indicados pelos médicos. Perguntas complementares (A, B, C): profissional a agendar se a resposta for SIM. Exibição: triagem só para o CIAP do item oculto X.CIAP; A só se a triagem = SIM; B só se A = NÃO; C só se B = NÃO; resposta SIM numa complementar encerra a triagem. Regra de idade (DT V2B), com a idade do item oculto X.IDADE: nos CIAPs marcados '≥16', menores de 16 veem só as complementares de profissional não médico (CBO fora de 225xxx), e as complementares médicas ocultas não bloqueiam as seguintes; nos CIAPs 'independente da idade' e '<16 criança/adolescente', todas as perguntas aparecem em qualquer idade."
+      "valueMarkdown": "designNote das perguntas: CBO (https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO) do(s) profissional(is) a agendar, cada um seguido da ordem de preferência entre parênteses: (1) procurar primeiro, (2) em seguida, e assim por diante; o mesmo número em dois CBOs indica alternativas (em U77, U78 e U79, escolhidas pelo sexo biológico). Em cuidados paliativos, a opção (1) é um profissional específico, identificado por 'PractitionerRole <url>' (MFC de referência em cuidados paliativos), e a opção (2) é qualquer MFC (CBO 225130), usada quando o profissional de referência não tiver vaga. Pergunta de triagem (XNN.Question): desfecho final, quando todas as complementares exibidas forem NÃO (ou não houver nenhuma); '| Cuidado Integrado: ...', '| Observação: ...' e '| Alerta' quando indicados pelos médicos. Perguntas complementares (A, B, C): profissional a agendar se a resposta for SIM. Exibição: triagem só para o CIAP do item oculto X.CIAP; A só se a triagem = SIM; B só se A = NÃO; C só se B = NÃO; resposta SIM numa complementar encerra a triagem. Regra de idade (DT V2B), com a idade do item oculto X.IDADE: nos CIAPs marcados '≥16', menores de 16 veem só as complementares de profissional não médico (CBO fora de 225xxx), e as complementares médicas ocultas não bloqueiam as seguintes; nos CIAPs 'independente da idade' e '<16 criança/adolescente', todas as perguntas aparecem em qualquer idade."
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/variable",
@@ -79,7 +79,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -109,7 +109,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -136,7 +136,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 223605 FISIOTERAPEUTA GERAL."
+          "valueMarkdown": "CBO 223605 FISIOTERAPEUTA GERAL (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -163,7 +163,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -193,7 +193,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -220,7 +220,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -247,7 +247,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -277,7 +277,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -304,7 +304,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -334,7 +334,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -361,7 +361,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -388,7 +388,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -418,7 +418,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -448,7 +448,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225155 MEDICO ENDOCRINOLOGISTA E METABOLOGISTA."
+          "valueMarkdown": "CBO 225155 MEDICO ENDOCRINOLOGISTA E METABOLOGISTA (1) ."
         }
       ],
       "enableWhen": [
@@ -478,7 +478,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -508,7 +508,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -538,7 +538,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -568,7 +568,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -598,7 +598,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -628,7 +628,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -658,7 +658,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -688,7 +688,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -718,7 +718,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -748,7 +748,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -775,7 +775,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -802,7 +802,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -832,7 +832,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -859,7 +859,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -889,7 +889,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -919,7 +919,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -949,7 +949,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -976,7 +976,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -1006,7 +1006,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -1036,7 +1036,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -1066,7 +1066,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -1096,7 +1096,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1123,7 +1123,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -1153,7 +1153,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1180,7 +1180,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1207,7 +1207,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1237,7 +1237,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1264,7 +1264,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1294,7 +1294,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1321,7 +1321,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1351,7 +1351,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1378,7 +1378,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1408,7 +1408,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1435,7 +1435,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1465,7 +1465,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1492,7 +1492,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1522,7 +1522,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1552,7 +1552,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1582,7 +1582,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225103 MEDICO INFECTOLOGISTA."
+          "valueMarkdown": "CBO 225103 MEDICO INFECTOLOGISTA (1) ."
         }
       ],
       "enableWhen": [
@@ -1612,7 +1612,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1639,7 +1639,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1666,7 +1666,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
         }
       ],
       "enableWhen": [
@@ -1696,7 +1696,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225103 MEDICO INFECTOLOGISTA."
+          "valueMarkdown": "CBO 225103 MEDICO INFECTOLOGISTA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1723,7 +1723,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1750,7 +1750,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1780,7 +1780,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1807,7 +1807,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1834,7 +1834,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -1864,7 +1864,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1891,7 +1891,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO."
+          "valueMarkdown": "CBO 251510 PSICOLOGO CLINICO (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1918,7 +1918,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -1948,7 +1948,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1975,7 +1975,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: Cuidados paliativos (complementar X75.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) . | Observação: Cuidados paliativos (complementar X75.QuestionB): agendar preferencialmente com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 (1); se não houver vaga, com qualquer MFC, CBO 225130 (2)"
         }
       ],
       "enableWhen": [
@@ -2005,7 +2005,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 223710 NUTRICIONISTA."
+          "valueMarkdown": "CBO 223710 NUTRICIONISTA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2032,7 +2032,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 MFC DE REFERENCIA EM CUIDADOS PALIATIVOS (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2059,7 +2059,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: Cuidados paliativos (complementar X76.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) . | Observação: Cuidados paliativos (complementar X76.QuestionB): agendar preferencialmente com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 (1); se não houver vaga, com qualquer MFC, CBO 225130 (2)"
         }
       ],
       "enableWhen": [
@@ -2089,7 +2089,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 223710 NUTRICIONISTA."
+          "valueMarkdown": "CBO 223710 NUTRICIONISTA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2116,7 +2116,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 MFC DE REFERENCIA EM CUIDADOS PALIATIVOS (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2143,7 +2143,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Observação: Cuidados paliativos (complementar X77.QuestionB): agendar com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) . | Observação: Cuidados paliativos (complementar X77.QuestionB): agendar preferencialmente com o MFC de referência, PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 (1); se não houver vaga, com qualquer MFC, CBO 225130 (2)"
         }
       ],
       "enableWhen": [
@@ -2173,7 +2173,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 223710 NUTRICIONISTA."
+          "valueMarkdown": "CBO 223710 NUTRICIONISTA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2200,7 +2200,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 MFC DE REFERENCIA EM CUIDADOS PALIATIVOS (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2227,7 +2227,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Alerta"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -2257,7 +2257,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2284,7 +2284,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -2314,7 +2314,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -2344,7 +2344,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -2374,7 +2374,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Alerta"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -2404,7 +2404,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -2434,7 +2434,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -2464,7 +2464,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2491,7 +2491,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -2521,7 +2521,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2548,7 +2548,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -2578,7 +2578,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2605,7 +2605,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE. | Alerta"
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -2635,7 +2635,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2662,7 +2662,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 223605 FISIOTERAPEUTA GERAL."
+          "valueMarkdown": "CBO 223605 FISIOTERAPEUTA GERAL (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2689,7 +2689,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         }
       ],
       "enableWhen": [
@@ -2719,7 +2719,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2746,7 +2746,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -2776,7 +2776,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2803,7 +2803,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225103 MEDICO INFECTOLOGISTA; CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225103 MEDICO INFECTOLOGISTA (1) ; CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (2) ."
         }
       ],
       "enableWhen": [
@@ -2833,7 +2833,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2860,7 +2860,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA."
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) ."
         }
       ],
       "enableWhen": [
@@ -2890,7 +2890,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2917,7 +2917,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Alerta"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -2947,7 +2947,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -2974,7 +2974,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA. | Alerta"
+          "valueMarkdown": "CBO 225250 MEDICO GINECOLOGISTA E OBSTETRA (1) . | Alerta"
         }
       ],
       "enableWhen": [
@@ -3004,7 +3004,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE."
+          "valueMarkdown": "CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (1) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
