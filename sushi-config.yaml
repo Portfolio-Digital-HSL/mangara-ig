@@ -284,3 +284,27 @@ resources:
     name: "Local da unidade básica"
     description: "Location da unidade básica de saúde."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
+  Practitioner/profissional-medico:
+    name: "Médico"
+    description: "Médico com CPF, CNS, CRM com UF e CBO, telefone e endereço profissional."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara
+  Practitioner/profissional-enfermeira-nome-social:
+    name: "Enfermeira com nome social"
+    description: "Enfermeira com COREN e nome social (use = usual)."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara
+  Practitioner/profissional-gestor-inativo:
+    name: "Profissional de gestão inativo"
+    description: "Profissional de gestão sem conselho, identificado só pelo CPF, com active = false."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara
+  PractitionerRole/vinculo-medico-ubs:
+    name: "Vínculo do médico na unidade básica"
+    description: "Vínculo ativo com CBO, início do vínculo e serviços de teleconsultoria e teleinterconsulta."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara
+  PractitionerRole/vinculo-enfermeira-agenda-dsei:
+    name: "Vínculo com agenda no DSEI"
+    description: "Vínculo com local, horários, bloqueio com fuso horário e duração da consulta."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara
+  PractitionerRole/vinculo-gestor-encerrado:
+    name: "Vínculo encerrado"
+    description: "Vínculo inativo (active = false) com a data de encerramento em period.end."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara

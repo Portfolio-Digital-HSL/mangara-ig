@@ -13,7 +13,7 @@ Cada organização tem exatamente uma [Location](StructureDefinition-location-ma
 | `type` | Obrigatório: um código do ValueSet `BRTipoEstabelecimentoSaude` com o `display` oficial. DSEI, Polo Base e unidades indígenas usam `72` (Unidade de Atenção à Saúde Indígena). |
 | `name` | Nome fantasia. |
 | `alias` | Razão social. Obrigatório (BR Core). |
-| `telecom` | `use = work`. Telefone só com dígitos e com DDD (10 ou 11 dígitos). A invariante `mangara-org-telefone` é um aviso: as cargas trouxeram telefones incompletos do CNES, que não têm correção automática. |
+| `telecom` | `use = work`. Telefone só com dígitos e com DDD (10 ou 11 dígitos). A invariante `mangara-telefone` é um aviso: as cargas trouxeram telefones incompletos do CNES, que não têm correção automática. |
 | `address` | Obrigatório (BR Core), com `use = work` e `type = physical`. `state` com a sigla da UF, `city` com o nome do município (código IBGE na extensão `br-core-address-municipio`), `postalCode` com 8 dígitos e `country = BR`. |
 | `contact` | No máximo um: o responsável administrativo, com `purpose = contactentity-type#ADMIN` e nome. |
 

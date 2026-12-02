@@ -58,7 +58,7 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 * extension[memberOf] ^comment = "Na unidade de saúde indígena (UBSI, posto, CASAI), aponta para o Polo Base a que ela está vinculada. Uma unidade pode estar vinculada a mais de um Polo Base."
 
 * telecom MS
-* telecom obeys mangara-org-telefone
+* telecom obeys mangara-telefone
 * telecom ^comment = "`use = work`. Telefone só com dígitos, com DDD (10 ou 11 dígitos). A regra é um aviso, não um erro: as cargas trouxeram telefones incompletos do CNES (sem DDD ou com dígitos a menos), que não têm correção automática."
 
 // Endereço: como no Patient — UF na sigla, município pelo nome, código IBGE na extensão.
@@ -107,8 +107,3 @@ Invariant: mangara-org-codigo-numerico
 Description: "O código tem só dígitos."
 Expression: "matches('^[0-9]+$')"
 Severity: #error
-
-Invariant: mangara-org-telefone
-Description: "O telefone tem só dígitos, com DDD (10 ou 11 dígitos)."
-Expression: "system = 'phone' implies value.matches('^[0-9]{10,11}$')"
-Severity: #warning
