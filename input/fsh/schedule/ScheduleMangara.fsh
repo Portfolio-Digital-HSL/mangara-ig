@@ -23,7 +23,7 @@ Description: "Agenda de um serviço de saúde, de um profissional ou de um local
 
 // Participantes da agenda.
 * actor 1..* MS
-* actor only Reference($BRCoreHealthcareService or $BRCorePractitioner or $BRCorePractitionerRole or LocationMangara)
+* actor only Reference(HealthcareServiceMangara or PractitionerMangara or PractitionerRoleMangara or LocationMangara)
 * actor ^short = "Serviço, profissional e local da agenda"
 * actor ^comment = "Combinações aceitas: (1) agenda do profissional: HealthcareService + Practitioner + PractitionerRole; (2) agenda de grupo: só HealthcareService; (3) agenda do local: HealthcareService + Location; (4) bloqueio de agenda: Practitioner + PractitionerRole, sem HealthcareService, com `comment = 'Bloqueio de Agenda'`. Uma agenda pode ter mais de um HealthcareService (por exemplo, teleconsultoria e teleinterconsulta da mesma equipe), mas no máximo um Practitioner, um PractitionerRole e um Location. O PractitionerRole é do mesmo Practitioner e lista os HealthcareService da agenda; a Location é um local dos HealthcareService."
 * actor.reference 1..1 MS

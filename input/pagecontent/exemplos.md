@@ -78,6 +78,7 @@ Nomes e identificadores dos exemplos são fictícios.
 |---|---|
 | [Agenda do profissional](Schedule-agenda-profissional.html) | HealthcareService, Practitioner e PractitionerRole, com `serviceType` e `serviceCategory`. |
 | [Agenda do local](Schedule-agenda-colposcopia.html) | Colposcopia em uma unidade indígena: HealthcareService e Location. |
+| [Agenda do grupo terapêutico](Schedule-agenda-grupo-terapeutico.html) | Grupo na Atenção Psicossocial: HealthcareService, Practitioner e PractitionerRole. |
 | [Bloqueio de agenda](Schedule-bloqueio-agenda.html) | Practitioner e PractitionerRole, sem HealthcareService, com `comment = 'Bloqueio de Agenda'`. |
 
 ## Horário de Agenda Mangará
@@ -88,6 +89,7 @@ Agendas e horários dos exemplos são fictícios.
 |---|---|
 | [Vaga livre](Slot-horario-livre.html) | `free`, com serviço, modalidade assistencial e `appointmentType` `ROUTINE`. |
 | [Vaga ocupada](Slot-horario-ocupado.html) | `busy`: vaga com agendamento ativo. |
+| [Vaga do grupo terapêutico](Slot-horario-grupo-terapeutico.html) | `busy`: vaga ocupada pela sessão do grupo. |
 | [Bloqueio de feriado](Slot-horario-bloqueio-feriado.html) | `busy-unavailable`, sem serviço, com o motivo em `comment`. |
 
 ## Agendamento Mangará

@@ -27,8 +27,8 @@ A rede da saúde indígena é uma hierarquia de três níveis: DSEI, Polo Base e
 | Polo Base | `PoloBase` | `https://saude.gov.br/fhir/sid/polo-base` (obrigatório) | `partOf` para o DSEI (obrigatório) |
 | Unidade indígena (UBSI, posto, CASAI) | sem subtipo | — | extensão `br-core-organization-memberof` para o Polo Base, uma por Polo Base |
 
-O subtipo usa o CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento`. As invariantes `mangara-org-dsei` e `mangara-org-polo-base` exigem o identificador próprio e, no Polo Base, o `partOf`. Os demais estabelecimentos não têm subtipo nem `partOf`.
+O subtipo usa o ValueSet [Subtipo de Estabelecimento Mangará](ValueSet-subtipo-estabelecimento-mangara.html) (binding *required*), com os códigos `DSEI` e `PoloBase` do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento`. As invariantes `mangara-org-dsei` e `mangara-org-polo-base` exigem o identificador próprio e, no Polo Base, o `partOf`. Os demais estabelecimentos não têm subtipo nem `partOf`.
 
 ### Conformidade com o BR Core
 
-O CodeSystem `SubtipoEstabelecimento`, ao qual o BR Core 1.7.1 vincula o subtipo (binding *preferred*), não está publicado no pacote de terminologia 1.1.0. Instâncias com subtipo acusam aviso de código não verificado, e o link do ValueSet na definição do perfil fica sem destino, até a publicação do CodeSystem.
+O BR Core 1.7.1 vincula o subtipo ao ValueSet `SubtipoEstabelecimento` (binding *preferred*), e nem esse ValueSet nem o CodeSystem de mesmo nome estão publicados no pacote de terminologia 1.1.0. Por isso, este perfil vincula o subtipo ao ValueSet próprio [Subtipo de Estabelecimento Mangará](ValueSet-subtipo-estabelecimento-mangara.html), que restringe os códigos a `DSEI` e `PoloBase`. Instâncias com subtipo acusam aviso de código não verificado até a publicação do CodeSystem nacional.

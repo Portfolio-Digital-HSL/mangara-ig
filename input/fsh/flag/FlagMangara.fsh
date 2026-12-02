@@ -65,7 +65,7 @@ Description: "Marcador da jornada do paciente nos projetos do Mangará Digital: 
 * code.text ^comment = "Texto livre. No registro `MAU-USO-PROJETO`, traz a justificativa escrita pelo profissional."
 
 * obeys mangara-flag-subject
-* subject only Reference(PatientMangara or Practitioner)
+* subject only Reference(PatientMangara or PractitionerMangara)
 * subject MS
 * subject ^short = "Paciente (ou o profissional solicitante, na pesquisa NPS)"
 
@@ -76,11 +76,11 @@ Description: "Marcador da jornada do paciente nos projetos do Mangará Digital: 
 * period ^comment = "Data e hora com fuso. Questionário: início e fim do preenchimento. Elegibilidade: a partir de quando vale. Consulta: horário do agendamento. Grupo: primeiro e último encontro. Pesquisa NPS: envio e encerramento."
 
 * encounter MS
-* encounter only Reference(Encounter)
+* encounter only Reference(EncounterMangara)
 * encounter ^comment = "Atendimento que originou a pesquisa NPS ou o registro `MAU-USO-PROJETO`."
 
 * author MS
-* author only Reference(Practitioner or OrganizationMangara)
+* author only Reference(PractitionerMangara or OrganizationMangara)
 * author ^comment = "Profissional que registrou o marcador ou organização responsável (grupos). Opcional nos marcadores gerados pelo sistema."
 
 Invariant: mangara-flag-code-sistema

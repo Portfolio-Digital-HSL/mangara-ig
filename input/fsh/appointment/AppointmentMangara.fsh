@@ -62,6 +62,7 @@ Description: "Agendamento de um atendimento no Mangará Digital: consulta indivi
 * minutesDuration ^comment = "Opcional. Quando informado, é igual à diferença entre `end` e `start`, em minutos."
 
 * slot 0..1 MS
+* slot only Reference(SlotMangara)
 * slot ^short = "Horário de agenda reservado"
 * slot ^comment = "Um único `Slot`, que fica `busy` enquanto o agendamento está ativo. Obrigatório nos status `booked`, `arrived`, `checked-in`, `fulfilled` e `noshow` (invariante `mangara-apt-slot`). No cancelamento a referência pode ser mantida, e o horário volta a `free`. Um horário tem no máximo um agendamento não cancelado."
 
@@ -82,7 +83,7 @@ Description: "Agendamento de um atendimento no Mangará Digital: consulta indivi
 * participant MS
 * participant ^comment = "Um participante `HealthcareService` (o serviço agendado); os pacientes (um, ou vários na sessão de grupo), exceto na teleconsultoria, que é entre profissionais; e os profissionais (`Practitioner`, acompanhado do seu vínculo `PractitionerRole`)."
 * participant.actor 1..1 MS
-* participant.actor only Reference(PatientMangara or Practitioner or PractitionerRole or HealthcareService)
+* participant.actor only Reference(PatientMangara or PractitionerMangara or PractitionerRoleMangara or HealthcareServiceMangara)
 * participant.type 0..1 MS
 * participant.type from ParticipanteAgendamentoMangaraVS (required)
 * participant.type ^short = "Papel do participante"

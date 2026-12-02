@@ -9,6 +9,7 @@ Description: "Horário de uma agenda do Mangará Digital: vaga de atendimento (l
 * obeys mangara-slot-servico and mangara-slot-periodo
 
 * schedule MS
+* schedule only Reference(ScheduleMangara)
 * schedule ^short = "Agenda"
 * schedule ^comment = "A agenda (`Schedule`) a que o horário pertence, como `Schedule/{id}`."
 

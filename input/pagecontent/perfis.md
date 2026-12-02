@@ -24,6 +24,7 @@ Esta seção reúne os perfis FHIR definidos no guia.
 |---|---|
 | [Serviços Mangará (CodeSystem)](CodeSystem-HSL-Servicos.html) | Catálogo de serviços usado em `HealthcareService.type`. |
 | [Serviços Mangará (ValueSet)](ValueSet-servicos-mangara.html) | Todos os códigos do catálogo de serviços. |
+| [Subtipo de Estabelecimento Mangará](ValueSet-subtipo-estabelecimento-mangara.html) | Subtipos DSEI e Polo Base, usados em `Organization`. |
 
 ## Para cada perfil, documentar
 

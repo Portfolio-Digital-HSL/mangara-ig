@@ -48,6 +48,7 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 // Saúde indígena: subtipo e vínculos.
 * extension[subType] MS
 * extension[subType] ^short = "Subtipo: DSEI ou PoloBase"
+* extension[subType].value[x] from SubtipoEstabelecimentoMangara (required)
 * extension[subType] ^comment = "Só para o Distrito Sanitário Especial Indígena (`DSEI`) e o Polo-base (`PoloBase`), do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento`. Os demais estabelecimentos não têm subtipo."
 * obeys mangara-org-dsei and mangara-org-polo-base
 * partOf MS
@@ -107,3 +108,12 @@ Invariant: mangara-org-codigo-numerico
 Description: "O código tem só dígitos."
 Expression: "matches('^[0-9]+$')"
 Severity: #error
+
+ValueSet: SubtipoEstabelecimentoMangara
+Id: subtipo-estabelecimento-mangara
+Title: "Subtipo de Estabelecimento Mangará"
+Description: "Subtipos de estabelecimento usados no Mangará Digital: o Distrito Sanitário Especial Indígena e o Polo-base, do CodeSystem nacional SubtipoEstabelecimento."
+* ^status = #draft
+* ^experimental = false
+* https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento#DSEI "Distrito Sanitário Especial Indígena"
+* https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento#PoloBase "Polo-base Saúde Indígena"

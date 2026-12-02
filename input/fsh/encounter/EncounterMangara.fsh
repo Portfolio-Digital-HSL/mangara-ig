@@ -35,7 +35,7 @@ Description: "Atendimento (contato assistencial) realizado no Mangará Digital: 
 * priority ^comment = "Código do ValueSet nacional `BRCaraterAtendimento`. O atendimento agendado usa `03` (Consulta agendada)."
 
 // Paciente ou grupo.
-* subject only Reference($BRCorePatient or Group)
+* subject only Reference(PatientMangara or Group)
 * subject MS
 * subject ^short = "Paciente (ou grupo, na sessão de grupo)"
 * subject ^comment = "O paciente atendido. Na sessão de grupo, o atendimento da sessão aponta para o `Group` dos participantes e cada participante tem o seu próprio atendimento, com `subject` para o paciente e `partOf` para o atendimento da sessão (invariante `mangara-enc-grupo`)."
@@ -51,9 +51,10 @@ Description: "Atendimento (contato assistencial) realizado no Mangará Digital: 
 * participant.type from ParticipanteAtendimentoMangaraVS (required)
 * participant.type ^comment = "Papel do profissional: código do ValueSet nacional `BRResponsabilidadeParticipante` (`atendimento`, `solicitante`, `alta`...) ou `TECSEC` (teleconsultor secundário) do CodeSystem `TipoParticipante`."
 * participant.individual 1..1 MS
-* participant.individual only Reference($BRCorePractitioner or $BRCorePractitionerRole)
+* participant.individual only Reference(PractitionerMangara or PractitionerRoleMangara)
 
 * appointment MS
+* appointment only Reference(AppointmentMangara)
 * appointment ^comment = "O agendamento que originou o atendimento, quando houver."
 * basedOn MS
 * basedOn only Reference($BRCoreServiceRequest)
