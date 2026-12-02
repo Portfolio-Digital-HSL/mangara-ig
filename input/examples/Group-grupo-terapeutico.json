@@ -1,0 +1,24 @@
+{
+  "resourceType": "Group",
+  "id": "grupo-terapeutico",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Grupo terapêutico de quarta-feira, com dois participantes.</p></div>"
+  },
+  "type": "person",
+  "actual": true,
+  "name": "Grupo terapêutico de quarta-feira",
+  "quantity": 2,
+  "member": [
+    {
+      "entity": {
+        "reference": "Patient/paciente-somente-cns"
+      }
+    },
+    {
+      "entity": {
+        "reference": "Patient/paciente-cpf-cns"
+      }
+    }
+  ]
+}
