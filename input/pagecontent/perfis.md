@@ -20,6 +20,7 @@ Esta seção reúne os perfis FHIR definidos no guia.
 | [Serviços Mangará (CodeSystem)](CodeSystem-HSL-Servicos.html) | Catálogo de serviços usado em `HealthcareService.type`. |
 | [Serviços Mangará (ValueSet)](ValueSet-servicos-mangara.html) | Todos os códigos do catálogo de serviços. |
 | [Agenda Mangará](StructureDefinition-schedule-mangara.html) | Schedule (segue o BR Core Schedule 1.7.1) | Agenda de um serviço, profissional ou local. |
+| [Horário de Agenda Mangará](StructureDefinition-slot-mangara.html) | Slot | Vaga de atendimento ou bloqueio de uma agenda. |
 
 ## Para cada perfil, documentar
 

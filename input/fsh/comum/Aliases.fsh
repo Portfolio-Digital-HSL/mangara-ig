@@ -13,3 +13,5 @@ Alias: $BRCoreHealthcareService = https://br-core.saude.gov.br/fhir/StructureDef
 Alias: $BRModalidadeAssistencial = https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial
 Alias: $BRTabelaSUS = https://terminologia.saude.gov.br/fhir/CodeSystem/BRTabelaSUS
 Alias: $BROcupacao = https://terminologia.saude.gov.br/fhir/ValueSet/BROcupacao
+Alias: $v2-0276 = http://terminology.hl7.org/CodeSystem/v2-0276
+Alias: $v2-0276-vs = http://terminology.hl7.org/ValueSet/v2-0276

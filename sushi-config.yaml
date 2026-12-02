@@ -338,3 +338,20 @@ parameters:
     name: "Bloqueio de agenda"
     description: "Bloqueio da agenda de um profissional: Practitioner e PractitionerRole, sem HealthcareService."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
+
+  Slot/horario-livre:
+    name: "Vaga livre"
+    description: "Vaga livre de teleinterconsulta, com serviço, modalidade assistencial e tipo de agendamento."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
+  Slot/horario-ocupado:
+    name: "Vaga ocupada"
+    description: "Vaga ocupada por um agendamento (status busy)."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
+  Slot/horario-bloqueio-feriado:
+    name: "Bloqueio de feriado"
+    description: "Bloqueio da agenda (busy-unavailable) no feriado, sem serviço, com o motivo em comment."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
+
+# A URL do CodeSystem Serviços Mangará é a gravada nos dados e não segue o canonical do guia.
+parameters:
+  special-url: https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
