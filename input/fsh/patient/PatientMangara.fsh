@@ -12,9 +12,9 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 * identifier ^short = "CPF ou CNS (ao menos um)"
 * identifier ^comment = "Ao menos um identificador, que deve ser o CPF ou o CNS (invariante `br-core-pat-2` do BR Core)."
 * identifier[cpf] MS
-* identifier[cpf].value obeys mangara-pat-cpf-formato
+* identifier[cpf].value obeys mangara-cpf-formato
 * identifier[cns] MS
-* identifier[cns].value obeys mangara-pat-cns-formato
+* identifier[cns].value obeys mangara-cns-formato
 
 // Documentos de estrangeiro: fatias do BR Core, complementares ao CPF/CNS.
 * identifier[registroEstrangeiro] MS
@@ -104,14 +104,4 @@ Severity: #error
 Invariant: mangara-pat-mae-unica
 Description: "No máximo um contato é a mãe (MTH sem v2-0131#C)."
 Expression: "contact.where(relationship.coding.where(system = 'http://terminology.hl7.org/CodeSystem/v2-0131' and code = 'C').exists().not()).count() <= 1"
-Severity: #error
-
-Invariant: mangara-pat-cpf-formato
-Description: "O CPF tem exatamente 11 dígitos, sem máscara."
-Expression: "matches('^[0-9]{11}$')"
-Severity: #error
-
-Invariant: mangara-pat-cns-formato
-Description: "O CNS tem exatamente 15 dígitos."
-Expression: "matches('^[0-9]{15}$')"
 Severity: #error

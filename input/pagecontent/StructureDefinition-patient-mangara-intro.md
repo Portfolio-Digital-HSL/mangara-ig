@@ -43,8 +43,8 @@ No Mangará Digital, o paciente com **menos de 12 anos** tem ao menos um respons
 
 ### Conformidade com o BR Core
 
-Três divergências dos pacotes nacionais afetam a validação deste perfil:
+Três divergências dos pacotes nacionais afetam este perfil:
 
 - O BR Core 1.7.1 vincula a identidade de gênero (binding *required*) ao ValueSet `BRIdentidadeGenero` 1.1.0, que lista códigos SNOMED CT. Este perfil adota os códigos do CodeSystem nacional `BRIdentidadeGenero` listados acima. Instâncias com identidade de gênero acusam erro de validação contra o BR Core até que o ValueSet nacional inclua esses códigos.
-- O ValueSet `BRSexoNascimento` declara os displays "Feminino" e "Masculino" para os códigos de `administrative-gender`, cujos displays oficiais são "Female" e "Male". Os exemplos usam os displays do ValueSet nacional e acusam esse erro.
+- O ValueSet `BRSexoNascimento` declara os displays "Feminino" e "Masculino" para os códigos de `administrative-gender`, cujos displays oficiais são "Female" e "Male". Use os displays oficiais do CodeSystem (`Female`, `Male`): com os displays do ValueSet, a instância acusa erro de validação.
 - A fatia `registroEstrangeiro` do BR Core fixa o tipo `http://terminology.hl7.org/CodeSystem/v2-0203#RNE`, mas o código `RNE` não existe nesse CodeSystem nem no ValueSet `BRTipoDocumentoIndividuo`, ao qual o próprio BR Core vincula o tipo. Instâncias com RNE/CRNM seguem o BR Core e acusam erro de validação até a correção do pacote nacional.
