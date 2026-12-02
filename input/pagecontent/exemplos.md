@@ -70,6 +70,16 @@ Nomes, códigos e contatos dos exemplos são fictícios.
 | [Grupo terapêutico](HealthcareService-servico-grupo-terapeutico.html) | Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário. |
 | [Colposcopia](HealthcareService-servico-colposcopia.html) | Procedimento da Tabela SUS prestado pelo DSEI em mais de um local. |
 
+## Agenda Mangará
+
+Nomes e identificadores dos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Agenda do profissional](Schedule-agenda-profissional.html) | HealthcareService, Practitioner e PractitionerRole, com `serviceType` e `serviceCategory`. |
+| [Agenda do local](Schedule-agenda-colposcopia.html) | Colposcopia em uma unidade indígena: HealthcareService e Location. |
+| [Bloqueio de agenda](Schedule-bloqueio-agenda.html) | Practitioner e PractitionerRole, sem HealthcareService, com `comment = 'Bloqueio de Agenda'`. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
