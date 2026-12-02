@@ -355,3 +355,23 @@ parameters:
 # A URL do CodeSystem Serviços Mangará é a gravada nos dados e não segue o canonical do guia.
 parameters:
   special-url: https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
+
+  Appointment/agendamento-teleinterconsulta:
+    name: "Agendamento de teleinterconsulta"
+    description: "Teleinterconsulta agendada com especialista, solicitante e paciente, solicitação de origem, link da sala e motivo em CIAP-2."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara
+  Appointment/agendamento-grupo-terapeutico:
+    name: "Agendamento de grupo terapêutico"
+    description: "Sessão de grupo atendida com dois pacientes, a profissional e o seu vínculo."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara
+  Appointment/agendamento-cancelado:
+    name: "Agendamento cancelado"
+    description: "Teleinterconsulta cancelada com o motivo codificado e em texto; o horário volta a ficar livre."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara
+
+# CodeSystems cuja URL é a usada pelo portal e não segue o canonical do guia.
+parameters:
+  special-url:
+    - https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
+    - https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante
+    - https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele

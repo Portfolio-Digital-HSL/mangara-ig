@@ -15,3 +15,6 @@ Alias: $BRTabelaSUS = https://terminologia.saude.gov.br/fhir/CodeSystem/BRTabela
 Alias: $BROcupacao = https://terminologia.saude.gov.br/fhir/ValueSet/BROcupacao
 Alias: $v2-0276 = http://terminology.hl7.org/CodeSystem/v2-0276
 Alias: $v2-0276-vs = http://terminology.hl7.org/ValueSet/v2-0276
+Alias: $BRCIAP2 = https://terminologia.saude.gov.br/fhir/ValueSet/BRCIAP2
+Alias: $BRResponsabilidadeParticipante = https://terminologia.saude.gov.br/fhir/ValueSet/BRResponsabilidadeParticipante
+Alias: $BRTipoParticipanteCS = https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante

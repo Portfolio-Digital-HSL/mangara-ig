@@ -90,6 +90,16 @@ Agendas e horários dos exemplos são fictícios.
 | [Vaga ocupada](Slot-horario-ocupado.html) | `busy`: vaga com agendamento ativo. |
 | [Bloqueio de feriado](Slot-horario-bloqueio-feriado.html) | `busy-unavailable`, sem serviço, com o motivo em `comment`. |
 
+## Agendamento Mangará
+
+Os profissionais, serviços, horários e solicitações referenciados nos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Teleinterconsulta](Appointment-agendamento-teleinterconsulta.html) | Agendamento `booked` com especialista e solicitante, paciente `PCT`, solicitação em `basedOn`, link da sala em `patientInstruction` e motivo em CIAP-2. |
+| [Grupo terapêutico](Appointment-agendamento-grupo-terapeutico.html) | Sessão de grupo `fulfilled` com dois pacientes, a profissional e o seu vínculo. |
+| [Cancelado](Appointment-agendamento-cancelado.html) | Teleinterconsulta `cancelled` com o motivo codificado e em texto; o horário volta a `free`. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
