@@ -39,11 +39,17 @@
   ],
   "telecom": [
     {
+      "system": "phone",
+      "value": "7133334444",
+      "use": "work"
+    },
+    {
       "system": "email",
       "value": "marcos.ferreira@exemplo.org",
       "use": "work"
     }
   ],
+  "gender": "male",
   "qualification": [
     {
       "code": {

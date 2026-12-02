@@ -2,7 +2,7 @@ Profile: PractitionerRoleMangara
 Parent: $BRCorePractitionerRole
 Id: practitioner-role-mangara
 Title: "Vínculo do Profissional Mangará"
-Description: "Vínculo de um profissional com um estabelecimento no Mangará Digital: a ocupação (CBO) exercida, os serviços que presta e, quando houver, a agenda de atendimento. Especializa o BR Core PractitionerRole."
+Description: "Vínculo de um profissional com um estabelecimento no Mangará Digital: a ocupação (CBO) exercida, os serviços que presta (obrigatórios) e, quando houver, a agenda de atendimento. Especializa o BR Core PractitionerRole."
 * ^status = #draft
 * ^experimental = false
 
@@ -35,9 +35,9 @@ Description: "Vínculo de um profissional com um estabelecimento no Mangará Dig
 * code.coding.code obeys mangara-cbo-formato
 * code.coding.display MS
 
-* healthcareService MS
-* healthcareService ^short = "Serviços que o profissional presta no vínculo"
-* healthcareService ^comment = "Referências aos HealthcareService do estabelecimento, como Teleconsultoria e Teleinterconsulta."
+* healthcareService 1..* MS
+* healthcareService ^short = "Serviços que o profissional presta no vínculo (obrigatório)"
+* healthcareService ^comment = "Ao menos uma referência a um HealthcareService do estabelecimento que o profissional presta, como Teleconsultoria e Teleinterconsulta. Vale também para os vínculos com agenda."
 
 * location MS
 * location only Reference(LocationMangara)

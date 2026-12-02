@@ -2,7 +2,7 @@ Profile: PractitionerMangara
 Parent: $BRCorePractitioner
 Id: practitioner-mangara
 Title: "Profissional Mangará"
-Description: "Profissional de saúde ou de gestão que atua no Mangará Digital. Especializa o BR Core Practitioner: exige o CPF, define o formato do CNS e do registro no conselho profissional, registra a ocupação (CBO) e prevê o nome social."
+Description: "Profissional de saúde ou de gestão que atua no Mangará Digital. Especializa o BR Core Practitioner: exige o CPF, o sexo, a ocupação (CBO), um telefone e um e-mail, define o formato do CNS e do registro no conselho profissional e prevê o nome social."
 * ^status = #draft
 * ^experimental = false
 
@@ -58,12 +58,26 @@ Description: "Profissional de saúde ou de gestão que atua no Mangará Digital.
 * name[nomeSocial] ^short = "Nome social"
 * name[nomeSocial] ^comment = "Sempre `use = usual`. Não usar `nickname`."
 
-* telecom MS
+// Contato: telefone e e-mail obrigatórios.
+* telecom 2..* MS
 * telecom obeys mangara-telefone
-* telecom ^comment = "`use = work`. E-mail e telefone; o telefone só com dígitos e com DDD (10 ou 11 dígitos)."
+* telecom ^comment = "`use = work`. Ao menos um telefone e um e-mail; o telefone só com dígitos e com DDD (10 ou 11 dígitos)."
+* telecom ^slicing.discriminator.type = #value
+* telecom ^slicing.discriminator.path = "system"
+* telecom ^slicing.rules = #open
+* telecom ^slicing.description = "Telefone e e-mail"
+* telecom contains telefone 1..* MS and email 1..* MS
+* telecom[telefone].system 1..1
+* telecom[telefone].system = #phone
+* telecom[telefone].value 1..1 MS
+* telecom[telefone] ^short = "Telefone (obrigatório)"
+* telecom[email].system 1..1
+* telecom[email].system = #email
+* telecom[email].value 1..1 MS
+* telecom[email] ^short = "E-mail (obrigatório)"
 
-* gender MS
-* gender ^comment = "Opcional."
+* gender 1..1 MS
+* gender ^comment = "Obrigatório."
 * birthDate MS
 
 // Endereço: como nos demais perfis — UF na sigla, município pelo nome.
@@ -79,10 +93,10 @@ Description: "Profissional de saúde ou de gestão que atua no Mangará Digital.
 * address.country obeys mangara-end-pais
 
 // Ocupação: o CBO em qualification. O conselho não vai aqui: fica em identifier.
-* qualification MS
-* qualification ^short = "Ocupação (CBO)"
-* qualification ^comment = "No máximo uma (BR Core), com a ocupação principal do profissional. O registro no conselho fica em `identifier`, não em `qualification`."
-* qualification.code MS
+* qualification 1..1 MS
+* qualification ^short = "Ocupação (CBO), obrigatória"
+* qualification ^comment = "Exatamente uma (o BR Core admite no máximo uma), com a ocupação principal do profissional. O registro no conselho fica em `identifier`, não em `qualification`."
+* qualification.code 1..1 MS
 * qualification.code.coding 1..1 MS
 * qualification.code.coding.system 1..1 MS
 * qualification.code.coding.system = "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO" (exactly)
