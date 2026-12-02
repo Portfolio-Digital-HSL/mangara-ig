@@ -34,5 +34,10 @@
       ],
       "text": "ADMINISTRADOR"
     }
+  ],
+  "healthcareService": [
+    {
+      "display": "Teleconsultoria"
+    }
   ]
 }

@@ -12,10 +12,11 @@ O vínculo do profissional com um estabelecimento, a ocupação nesse vínculo e
 | `identifier` (conselho) | Opcional. O `system` vem do CodeSystem `BRConselhoProfissional` e nomeia o conselho e a UF, por exemplo `https://saude.gov.br/fhir/sid/crm-ba` e `https://saude.gov.br/fhir/sid/coren-am`. Nos conselhos regionais, o `system` nomeia a região, por exemplo `crn-pe-al-pb-rn`. O número tem só dígitos, sem máscara nem sufixo. `use = official`, e o `type` é o da fatia do BR Core (tabela abaixo). |
 | `active` | Obrigatório (BR Core). O profissional inativo fica com `active = false`. |
 | `name` | Um nome civil (`use = official`) com `text`, que é obrigatório. Quando informados, `given` tem os prenomes e `family` o último sobrenome. O nome social, quando houver, vai num segundo nome com `use = usual`. |
-| `telecom` | `use = work`. O telefone tem só dígitos e o DDD (10 ou 11 dígitos). A invariante `mangara-telefone` é um aviso. |
-| `gender`, `birthDate` | Opcionais. |
+| `telecom` | Obrigatório: ao menos um telefone (`system = phone`) e um e-mail (`system = email`), com `use = work`. O telefone tem só dígitos e o DDD (10 ou 11 dígitos). A invariante `mangara-telefone` é um aviso. |
+| `gender` | Obrigatório. |
+| `birthDate` | Opcional. |
 | `address` | Opcional. Endereço profissional com `use = work`. `state` tem a sigla da UF, `city` o nome do município (o código IBGE vai na extensão `br-core-address-municipio`), `postalCode` 8 dígitos e `country = BR`. |
-| `qualification` | Opcional, no máximo uma (BR Core). Traz a ocupação principal: um código CBO de 6 dígitos no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`, com o `display` oficial. O registro no conselho não vai em `qualification`. |
+| `qualification` | Obrigatória, exatamente uma (o BR Core admite no máximo uma). Traz a ocupação principal: um código CBO de 6 dígitos no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`, com o `display` oficial. O registro no conselho não vai em `qualification`. |
 | `communication` | Idioma de atendimento: `urn:ietf:bcp:47#pt-BR`. |
 
 ### Conselho profissional

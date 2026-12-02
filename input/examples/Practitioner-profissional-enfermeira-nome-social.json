@@ -57,6 +57,11 @@
   ],
   "telecom": [
     {
+      "system": "phone",
+      "value": "92988887777",
+      "use": "work"
+    },
+    {
       "system": "email",
       "value": "bia.rocha@exemplo.org",
       "use": "work"

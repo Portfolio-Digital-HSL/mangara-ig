@@ -46,9 +46,9 @@ Nomes, documentos e contatos dos exemplos são fictícios.
 
 | Exemplo | O que mostra |
 |---|---|
-| [Médico](Practitioner-profissional-medico.html) | CPF, CNS, CRM com UF, CBO, telefone e endereço profissional. |
+| [Médico](Practitioner-profissional-medico.html) | CPF, CNS, CRM com UF, CBO, telefone, e-mail e endereço profissional. |
 | [Enfermeira com nome social](Practitioner-profissional-enfermeira-nome-social.html) | COREN com UF e nome social (`use = usual`). |
-| [Profissional de gestão inativo](Practitioner-profissional-gestor-inativo.html) | Só o CPF, sem conselho, com `active = false`. |
+| [Profissional de gestão inativo](Practitioner-profissional-gestor-inativo.html) | CPF sem conselho, com `active = false`. |
 
 ## Vínculo do Profissional Mangará
 
