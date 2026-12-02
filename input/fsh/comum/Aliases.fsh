@@ -9,3 +9,7 @@ Alias: $BRTipoEstabelecimentoSaude = https://terminologia.saude.gov.br/fhir/Valu
 Alias: $BRServicoEspecializado = https://terminologia.saude.gov.br/fhir/ValueSet/BRServicoEspecializado
 Alias: $BRCorePractitioner = https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-practitioner
 Alias: $BRCorePractitionerRole = https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-practitionerrole
+Alias: $BRCoreHealthcareService = https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-healthcareservice
+Alias: $BRModalidadeAssistencial = https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial
+Alias: $BRTabelaSUS = https://terminologia.saude.gov.br/fhir/CodeSystem/BRTabelaSUS
+Alias: $BROcupacao = https://terminologia.saude.gov.br/fhir/ValueSet/BROcupacao

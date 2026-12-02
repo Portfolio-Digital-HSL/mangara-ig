@@ -11,6 +11,14 @@ Esta seção reúne os perfis FHIR definidos no guia.
 | [Local Mangará](StructureDefinition-location-mangara.html) | BR Core Location 1.7.1 | Local físico de um estabelecimento, um por organização. |
 | [Profissional Mangará](StructureDefinition-practitioner-mangara.html) | BR Core Practitioner 1.7.1 | Profissional de saúde ou de gestão, identificado pelo CPF. |
 | [Vínculo do Profissional Mangará](StructureDefinition-practitioner-role-mangara.html) | BR Core PractitionerRole 1.7.1 | Vínculo do profissional com um estabelecimento: ocupação, serviços e agenda. |
+| [Serviço de Saúde Mangará](StructureDefinition-healthcareservice-mangara.html) | BR Core HealthcareService 1.7.1 | Serviço oferecido por uma organização: consulta, grupo, telessaúde ou procedimento. |
+
+## Terminologias
+
+| Artefato | Descrição |
+|---|---|
+| [Serviços Mangará (CodeSystem)](CodeSystem-HSL-Servicos.html) | Catálogo de serviços usado em `HealthcareService.type`. |
+| [Serviços Mangará (ValueSet)](ValueSet-servicos-mangara.html) | Todos os códigos do catálogo de serviços. |
 
 ## Para cada perfil, documentar
 

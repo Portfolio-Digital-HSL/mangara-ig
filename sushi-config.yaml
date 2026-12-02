@@ -308,3 +308,20 @@ resources:
     name: "Vínculo encerrado"
     description: "Vínculo inativo (active = false) com a data de encerramento em period.end."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara
+
+  HealthcareService/servico-teleinterconsulta:
+    name: "Serviço de teleinterconsulta"
+    description: "Serviço de telessaúde sem local, com o CNES da organização e e-mail."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara
+  HealthcareService/servico-grupo-terapeutico:
+    name: "Serviço de grupo terapêutico"
+    description: "Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara
+  HealthcareService/servico-colposcopia:
+    name: "Serviço de colposcopia"
+    description: "Procedimento da Tabela SUS prestado pelo DSEI em mais de um local."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara
+
+# A URL do CodeSystem Serviços Mangará é a gravada nos dados e não segue o canonical do guia.
+parameters:
+  special-url: https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos

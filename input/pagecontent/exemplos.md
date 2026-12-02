@@ -60,6 +60,16 @@ Os vínculos usam os profissionais, as organizações e os locais dos exemplos a
 | [Enfermeira com agenda no DSEI](PractitionerRole-vinculo-enfermeira-agenda-dsei.html) | Agenda: local, horários, bloqueio com fuso e duração da consulta. |
 | [Vínculo encerrado](PractitionerRole-vinculo-gestor-encerrado.html) | `active = false` com `period.end`. |
 
+## Serviço de Saúde Mangará
+
+Nomes, códigos e contatos dos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Teleinterconsulta](HealthcareService-servico-teleinterconsulta.html) | Serviço de telessaúde, sem local, com o CNES da organização e e-mail. |
+| [Grupo terapêutico](HealthcareService-servico-grupo-terapeutico.html) | Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário. |
+| [Colposcopia](HealthcareService-servico-colposcopia.html) | Procedimento da Tabela SUS prestado pelo DSEI em mais de um local. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
