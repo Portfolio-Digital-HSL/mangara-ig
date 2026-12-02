@@ -7,3 +7,7 @@ Alias: $contactentity-type = http://terminology.hl7.org/CodeSystem/contactentity
 Alias: $location-physical-type = http://terminology.hl7.org/CodeSystem/location-physical-type
 Alias: $BRTipoEstabelecimentoSaude = https://terminologia.saude.gov.br/fhir/ValueSet/BRTipoEstabelecimentoSaude
 Alias: $BRServicoEspecializado = https://terminologia.saude.gov.br/fhir/ValueSet/BRServicoEspecializado
+Alias: $BRCoreHealthcareService = https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-healthcareservice
+Alias: $BRModalidadeAssistencial = https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial
+Alias: $BRTabelaSUS = https://terminologia.saude.gov.br/fhir/CodeSystem/BRTabelaSUS
+Alias: $BROcupacao = https://terminologia.saude.gov.br/fhir/ValueSet/BROcupacao

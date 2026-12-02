@@ -40,6 +40,16 @@ Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem 
 
 Os exemplos com subtipo acusam o aviso descrito em [Conformidade com o BR Core](StructureDefinition-organization-mangara.html#conformidade-com-o-br-core).
 
+## Serviço de Saúde Mangará
+
+Nomes, códigos e contatos dos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Teleinterconsulta](HealthcareService-servico-teleinterconsulta.html) | Serviço de telessaúde, sem local, com o CNES da organização e e-mail. |
+| [Grupo terapêutico](HealthcareService-servico-grupo-terapeutico.html) | Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário. |
+| [Colposcopia](HealthcareService-servico-colposcopia.html) | Procedimento da Tabela SUS prestado pelo DSEI em mais de um local. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
