@@ -40,6 +40,16 @@ Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem 
 
 Os exemplos com subtipo acusam o aviso descrito em [Conformidade com o BR Core](StructureDefinition-organization-mangara.html#conformidade-com-o-br-core).
 
+## Agenda Mangará
+
+Nomes e identificadores dos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Agenda do profissional](Schedule-agenda-profissional.html) | HealthcareService, Practitioner e PractitionerRole, com `serviceType` e `serviceCategory`. |
+| [Agenda do local](Schedule-agenda-colposcopia.html) | Colposcopia em uma unidade indígena: HealthcareService e Location. |
+| [Bloqueio de agenda](Schedule-bloqueio-agenda.html) | Practitioner e PractitionerRole, sem HealthcareService, com `comment = 'Bloqueio de Agenda'`. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis

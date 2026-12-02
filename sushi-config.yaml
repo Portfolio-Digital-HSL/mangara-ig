@@ -284,3 +284,15 @@ resources:
     name: "Local da unidade básica"
     description: "Location da unidade básica de saúde."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
+  Schedule/agenda-profissional:
+    name: "Agenda do profissional"
+    description: "Agenda de consulta de um profissional: HealthcareService, Practitioner e PractitionerRole, com serviceType e serviceCategory."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
+  Schedule/agenda-colposcopia:
+    name: "Agenda do local"
+    description: "Agenda de colposcopia em uma unidade de saúde indígena: HealthcareService e Location."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
+  Schedule/bloqueio-agenda:
+    name: "Bloqueio de agenda"
+    description: "Bloqueio da agenda de um profissional: Practitioner e PractitionerRole, sem HealthcareService."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
