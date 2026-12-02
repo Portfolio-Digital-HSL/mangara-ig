@@ -1,0 +1,20 @@
+{
+  "resourceType": "Slot",
+  "id": "horario-bloqueio-feriado",
+  "meta": {
+    "profile": [
+      "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara"
+    ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Bloqueio da agenda no feriado de 25/12/2026.</p></div>"
+  },
+  "schedule": {
+    "reference": "Schedule/bloqueio-agenda"
+  },
+  "status": "busy-unavailable",
+  "start": "2026-12-25T06:00:00-03:00",
+  "end": "2026-12-25T23:00:00-03:00",
+  "comment": "Feriado"
+}

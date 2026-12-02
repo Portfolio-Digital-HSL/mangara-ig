@@ -40,6 +40,16 @@ Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem 
 
 Os exemplos com subtipo acusam o aviso descrito em [Conformidade com o BR Core](StructureDefinition-organization-mangara.html#conformidade-com-o-br-core).
 
+## Horário de Agenda Mangará
+
+Agendas e horários dos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Vaga livre](Slot-horario-livre.html) | `free`, com serviço, modalidade assistencial e `appointmentType` `ROUTINE`. |
+| [Vaga ocupada](Slot-horario-ocupado.html) | `busy`: vaga com agendamento ativo. |
+| [Bloqueio de feriado](Slot-horario-bloqueio-feriado.html) | `busy-unavailable`, sem serviço, com o motivo em `comment`. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
