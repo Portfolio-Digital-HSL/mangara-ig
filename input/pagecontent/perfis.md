@@ -22,6 +22,7 @@ Esta seção reúne os perfis FHIR definidos no guia.
 | [Agenda Mangará](StructureDefinition-schedule-mangara.html) | Schedule (segue o BR Core Schedule 1.7.1) | Agenda de um serviço, profissional ou local. |
 | [Horário de Agenda Mangará](StructureDefinition-slot-mangara.html) | Slot | Vaga de atendimento ou bloqueio de uma agenda. |
 | [Agendamento Mangará](StructureDefinition-appointment-mangara.html) | Appointment | Agendamento de consulta, grupo, telessaúde ou procedimento. |
+| [Atendimento Mangará](StructureDefinition-encounter-mangara.html) | BR Core Encounter 1.7.1 | Atendimento: telessaúde, sessão de grupo e atendimento psicossocial. |
 
 ## Para cada perfil, documentar
 

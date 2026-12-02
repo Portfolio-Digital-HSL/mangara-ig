@@ -375,3 +375,26 @@ parameters:
     - https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
     - https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante
     - https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele
+
+  Encounter/atendimento-teleinterconsulta:
+    name: "Atendimento de teleinterconsulta"
+    description: "Teleinterconsulta com o profissional de referência, o especialista e um teleconsultor secundário, com motivo em CIAP-2 e conduta."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara
+  Encounter/atendimento-grupo-sessao:
+    name: "Atendimento da sessão de grupo"
+    description: "Sessão de grupo terapêutico por teleconsulta, com subject para o Group dos participantes."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara
+  Encounter/atendimento-grupo-participante:
+    name: "Atendimento do participante do grupo"
+    description: "Atendimento de um paciente na sessão de grupo, com partOf para o atendimento da sessão."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara
+  Group/grupo-terapeutico:
+    name: "Grupo terapêutico"
+    description: "Grupo de participantes de uma sessão de grupo terapêutico, apontado pelo atendimento da sessão."
+    exampleBoolean: true
+
+# URLs de CodeSystems gravadas nos dados, que não seguem o canonical do guia.
+parameters:
+  special-url:
+    - https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
+    - https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante

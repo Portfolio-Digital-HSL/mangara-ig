@@ -100,6 +100,16 @@ Os profissionais, serviços, horários e solicitações referenciados nos exempl
 | [Grupo terapêutico](Appointment-agendamento-grupo-terapeutico.html) | Sessão de grupo `fulfilled` com dois pacientes, a profissional e o seu vínculo. |
 | [Cancelado](Appointment-agendamento-cancelado.html) | Teleinterconsulta `cancelled` com o motivo codificado e em texto; o horário volta a `free`. |
 
+## Atendimento Mangará
+
+Nomes e números dos profissionais são fictícios. Os atendimentos apontam para os pacientes e a organização de exemplo.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Teleinterconsulta](Encounter-atendimento-teleinterconsulta.html) | Modalidade `07`, `type = Teleinterconsulta`, profissionais `atendimento`, `solicitante` e `TECSEC`, motivo em CIAP-2 e conduta da teleinterconsulta. |
+| [Sessão de grupo](Encounter-atendimento-grupo-sessao.html) / [grupo](Group-grupo-terapeutico.html) | Grupo terapêutico: `subject` para o `Group` dos participantes. |
+| [Participante do grupo](Encounter-atendimento-grupo-participante.html) | Atendimento do paciente na sessão, com `partOf` para o atendimento da sessão. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
