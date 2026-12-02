@@ -284,3 +284,25 @@ resources:
     name: "Local da unidade básica"
     description: "Location da unidade básica de saúde."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
+  Flag/marcador-triagem-apost:
+    name: "Marcador de triagem respondida"
+    description: "Marcador de questionário: triagem do APOST RAPS respondida pelo paciente."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara
+  Flag/marcador-grupo-terapeutico:
+    name: "Marcador de grupo encerrado"
+    description: "Marcador de serviço: participação em grupo terapêutico, com o número do grupo, o autor e a organização do autor."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara
+  Flag/marcador-nps-expirada:
+    name: "Marcador de pesquisa NPS expirada"
+    description: "Marcador de pesquisa NPS encerrado por prazo, com o token da pesquisa."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara
+
+# As URLs dos CodeSystems e das extensões do marcador (Flag) são as gravadas nos dados
+# e não seguem o canonical do guia.
+parameters:
+  special-url:
+    - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos
+    - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores
+    - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador
+    - https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization
+    - https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired

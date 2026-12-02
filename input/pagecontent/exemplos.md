@@ -40,6 +40,16 @@ Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem 
 
 Os exemplos com subtipo acusam o aviso descrito em [Conformidade com o BR Core](StructureDefinition-organization-mangara.html#conformidade-com-o-br-core).
 
+## Marcador Mangará
+
+Os pacientes e as organizações citados são os dos exemplos acima.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Triagem respondida](Flag-marcador-triagem-apost.html) | Marcador de questionário (`APOST-TRIAGEM`) com o período do preenchimento. |
+| [Grupo encerrado](Flag-marcador-grupo-terapeutico.html) | Marcador de serviço (`HSL_Servicos`) com o número do grupo, `status = inactive`, autor e organização do autor. |
+| [Pesquisa NPS expirada](Flag-marcador-nps-expirada.html) | Pesquisa NPS com o token, encerrada por prazo (`nps-flag-auto-expired`). |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
