@@ -322,9 +322,6 @@ resources:
     description: "Procedimento da Tabela SUS prestado pelo DSEI em mais de um local."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara
 
-# A URL do CodeSystem Serviços Mangará é a gravada nos dados e não segue o canonical do guia.
-parameters:
-  special-url: https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
 
   Schedule/agenda-profissional:
     name: "Agenda do profissional"
@@ -352,9 +349,6 @@ parameters:
     description: "Bloqueio da agenda (busy-unavailable) no feriado, sem serviço, com o motivo em comment."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
 
-# A URL do CodeSystem Serviços Mangará é a gravada nos dados e não segue o canonical do guia.
-parameters:
-  special-url: https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
 
   Appointment/agendamento-teleinterconsulta:
     name: "Agendamento de teleinterconsulta"
@@ -369,12 +363,6 @@ parameters:
     description: "Teleinterconsulta cancelada com o motivo codificado e em texto; o horário volta a ficar livre."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara
 
-# CodeSystems cuja URL é a usada pelo portal e não segue o canonical do guia.
-parameters:
-  special-url:
-    - https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
-    - https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante
-    - https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele
 
   Encounter/atendimento-teleinterconsulta:
     name: "Atendimento de teleinterconsulta"
@@ -393,11 +381,6 @@ parameters:
     description: "Grupo de participantes de uma sessão de grupo terapêutico, apontado pelo atendimento da sessão."
     exampleBoolean: true
 
-# URLs de CodeSystems gravadas nos dados, que não seguem o canonical do guia.
-parameters:
-  special-url:
-    - https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
-    - https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante
 
   Flag/marcador-triagem-apost:
     name: "Marcador de triagem respondida"
@@ -412,10 +395,13 @@ parameters:
     description: "Marcador de pesquisa NPS encerrado por prazo, com o token da pesquisa."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara
 
-# As URLs dos CodeSystems e das extensões do marcador (Flag) são as gravadas nos dados
-# e não seguem o canonical do guia.
+
+# URLs de CodeSystems e extensões gravadas nos dados, que não seguem o canonical do guia.
 parameters:
   special-url:
+    - https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
+    - https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante
+    - https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele
     - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos
     - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores
     - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador
