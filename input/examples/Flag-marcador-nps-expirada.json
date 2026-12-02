@@ -1,0 +1,29 @@
+{
+  "resourceType": "Flag",
+  "id": "marcador-nps-expirada",
+  "meta": { "profile": [ "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara" ] },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Pesquisa NPS do Telenordeste encerrada por prazo, sem resposta.</p></div>"
+  },
+  "extension": [
+    { "url": "https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired", "valueBoolean": true }
+  ],
+  "identifier": [
+    { "system": "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador", "value": "NPS" },
+    { "system": "https://mangara.hsl.org.br/fhir/sid/nps-token", "value": "3f2b8c1e-0d4a-4e6b-9a71-5c2e8f0b1d93" }
+  ],
+  "status": "inactive",
+  "category": [
+    {
+      "coding": [ { "system": "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos", "code": "TELENORDESTE", "display": "Telenordeste" } ],
+      "text": "Telenordeste"
+    }
+  ],
+  "code": {
+    "coding": [ { "system": "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador", "code": "NPS", "display": "Pesquisa NPS" } ],
+    "text": "Pesquisa NPS"
+  },
+  "subject": { "reference": "Patient/paciente-somente-cns" },
+  "period": { "start": "2026-09-25T12:09:22Z", "end": "2026-10-02T12:09:22Z" }
+}

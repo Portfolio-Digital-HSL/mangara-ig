@@ -23,6 +23,7 @@ Esta seção reúne os perfis FHIR definidos no guia.
 | [Horário de Agenda Mangará](StructureDefinition-slot-mangara.html) | Slot | Vaga de atendimento ou bloqueio de uma agenda. |
 | [Agendamento Mangará](StructureDefinition-appointment-mangara.html) | Appointment | Agendamento de consulta, grupo, telessaúde ou procedimento. |
 | [Atendimento Mangará](StructureDefinition-encounter-mangara.html) | BR Core Encounter 1.7.1 | Atendimento: telessaúde, sessão de grupo e atendimento psicossocial. |
+| [Marcador Mangará](StructureDefinition-flag-mangara.html) | Flag (FHIR R4) | Marcador da jornada do paciente nos projetos: questionário, elegibilidade, consulta, grupo, pesquisa NPS. |
 
 ## Para cada perfil, documentar
 
