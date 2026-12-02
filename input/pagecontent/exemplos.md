@@ -40,6 +40,16 @@ Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem 
 
 Os exemplos com subtipo acusam o aviso descrito em [Conformidade com o BR Core](StructureDefinition-organization-mangara.html#conformidade-com-o-br-core).
 
+## Agendamento Mangará
+
+Os profissionais, serviços, horários e solicitações referenciados nos exemplos são fictícios.
+
+| Exemplo | O que mostra |
+|---|---|
+| [Teleinterconsulta](Appointment-agendamento-teleinterconsulta.html) | Agendamento `booked` com especialista e solicitante, paciente `PCT`, solicitação em `basedOn`, link da sala em `patientInstruction` e motivo em CIAP-2. |
+| [Grupo terapêutico](Appointment-agendamento-grupo-terapeutico.html) | Sessão de grupo `fulfilled` com dois pacientes, a profissional e o seu vínculo. |
+| [Cancelado](Appointment-agendamento-cancelado.html) | Teleinterconsulta `cancelled` com o motivo codificado e em texto; o horário volta a `free`. |
+
 ## Boas práticas
 
 - Manter exemplos coerentes com as cardinalidades dos perfis
