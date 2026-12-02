@@ -16,7 +16,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-      "valueMarkdown": "designNote das perguntas: CBO (https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO) do(s) profissional(is) a agendar, cada um seguido da ordem de preferência entre parênteses: (1) procurar primeiro, (2) em seguida, e assim por diante; o mesmo número em dois CBOs indica alternativas (em U77, U78 e U79, escolhidas pelo sexo biológico). Em cuidados paliativos, a opção (1) é um profissional específico, identificado por 'PractitionerRole <url>' (MFC de referência em cuidados paliativos), e a opção (2) é qualquer MFC (CBO 225130), usada quando o profissional de referência não tiver vaga. Pergunta de triagem (XNN.Question): desfecho final, quando todas as complementares exibidas forem NÃO (ou não houver nenhuma); '| Cuidado Integrado: ...', '| Observação: ...' e '| Alerta' quando indicados pelos médicos. Perguntas complementares (A, B, C): profissional a agendar se a resposta for SIM. Exibição: triagem só para o CIAP do item oculto Y.CIAP; A só se a triagem = SIM; B só se A = NÃO; C só se B = NÃO; resposta SIM numa complementar encerra a triagem. Regra de idade (DT V2B), com a idade do item oculto Y.IDADE: nos CIAPs marcados '≥16', menores de 16 veem só as complementares de profissional não médico (CBO fora de 225xxx), e as complementares médicas ocultas não bloqueiam as seguintes; nos CIAPs 'independente da idade' e '<16 criança/adolescente', todas as perguntas aparecem em qualquer idade."
+      "valueMarkdown": "designNote das perguntas: CBO (https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO) do(s) profissional(is) a agendar, cada um seguido da ordem de preferência entre parênteses: (1) procurar primeiro, (2) em seguida, e assim por diante; o mesmo número em dois CBOs indica alternativas (em U77, U78 e U79, escolhidas pelo sexo biológico). Em cuidados paliativos, a opção (1) é um profissional específico, identificado por 'PractitionerRole <url>' seguido do CBO 225130 (MFC de referência em cuidados paliativos), e a opção (2) é qualquer MFC (CBO 225130), usada quando o profissional de referência não tiver vaga. Pergunta de triagem (XNN.Question): desfecho final, quando todas as complementares exibidas forem NÃO (ou não houver nenhuma); '| Cuidado Integrado: ...', '| Observação: ...' e '| Alerta' quando indicados pelos médicos. Perguntas complementares (A, B, C): profissional a agendar se a resposta for SIM. Exibição: triagem só para o CIAP do item oculto Y.CIAP; A só se a triagem = SIM; B só se A = NÃO; C só se B = NÃO; resposta SIM numa complementar encerra a triagem. Regra de idade (DT V2B), com a idade do item oculto Y.IDADE: nos CIAPs marcados '≥16', menores de 16 veem só as complementares de profissional não médico (CBO fora de 225xxx), e as complementares médicas ocultas não bloqueiam as seguintes; nos CIAPs 'independente da idade' e '<16 criança/adolescente', todas as perguntas aparecem em qualquer idade."
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/variable",
@@ -1174,7 +1174,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 MFC DE REFERENCIA EM CUIDADOS PALIATIVOS (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
+          "valueMarkdown": "PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 CBO 225130 MFC DE REFERENCIA EM CUIDADOS PALIATIVOS (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
@@ -1231,7 +1231,7 @@
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-          "valueMarkdown": "PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 MFC DE REFERENCIA EM CUIDADOS PALIATIVOS (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
+          "valueMarkdown": "PractitionerRole https://fhir.mangaradigital.org/fhir/PractitionerRole/1152384 CBO 225130 MFC DE REFERENCIA EM CUIDADOS PALIATIVOS (1) ; CBO 225130 MEDICO DE FAMILIA E COMUNIDADE (2) ."
         },
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression",
