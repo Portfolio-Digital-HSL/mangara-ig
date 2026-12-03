@@ -14,8 +14,20 @@ Este perfil define como um paciente atendido no Mangará Digital é representado
 | Etnia e aldeia | Sempre codificadas: `povo-indigena-br-ips` (`BREtniaIndigena`) e `br-core-address-aldeia` (`BRAldeia`). Texto livre não é aceito. |
 | `name` | Obrigatório, com `text` obrigatório. O nome civil tem `use = official`. O nome social é um segundo nome com `use = usual` (nunca `nickname`). |
 | `active` | A ausência indica paciente ativo. `false` apenas em cadastros desativados por duplicidade, com `link` do tipo `replaced-by`. |
-| `contact` | No máximo um, sempre a **mãe**: `relationship = v3-RoleCode#MTH` e nome obrigatório. A mãe também é registrada como `RelatedPerson` com `relationship = v3-RoleCode#MTH`. Outros contatos, como o de emergência, não são registrados em `Patient.contact`. |
+| `contact` | Dois tipos, distinguidos pelo `relationship` (ver [Contatos e responsável legal](#contatos-e-responsável-legal)): a **mãe** (`v3-RoleCode#MTH`, no máximo uma) e os **contatos de emergência** (`v2-0131#C`, vários, com telefone). Outros contatos não são registrados em `Patient.contact`. |
 | `address` | Conforme o BR Core. `state` com a **sigla da UF** em 2 letras maiúsculas (SP, PE, RJ). `city` com o nome do município; o código IBGE, quando informado, vai na extensão `br-core-address-municipio`. `postalCode` com 8 dígitos e `country` com o código ISO `BR`. |
+
+### Contatos e responsável legal
+
+| Quem | Onde | Regra |
+|---|---|---|
+| Mãe | `Patient.contact` e `RelatedPerson` | `Patient.contact` com um `relationship` `v3-RoleCode#MTH "mother"` (sem `v2-0131#C`) e `name.text`. No máximo uma (invariante `mangara-pat-mae-unica`). A mesma mãe também é um `RelatedPerson` do paciente com `relationship = v3-RoleCode#MTH`. |
+| Contato de emergência | `Patient.contact` | Um `relationship` com `v2-0131#C "Emergency Contact"` e, se informado, um segundo `relationship` com o parentesco em `v3-RoleCode` (ex.: `FTH`, `GRMTH`, `FRND`). `name.text` e ao menos um telefone (`telecom.system = phone`) obrigatórios (invariante `mangara-pat-contato-emergencia-telefone`). Pode haver vários. |
+| Responsável legal | `RelatedPerson` | `RelatedPerson` do paciente (perfil BR Core RelatedPerson) com dois `relationship`: `v3-RoleCode#GUARD "guardian"` e o parentesco em `v3-RoleCode`. Nome em `name.text` e CPF em `identifier` (`https://saude.gov.br/fhir/sid/cpf`, 11 dígitos). Pode haver vários. Removido, fica com `active = false`. Quando o responsável é a mãe, o mesmo `RelatedPerson` leva `GUARD` e `MTH`. |
+
+Todo `Patient.contact` precisa ser a mãe ou um contato de emergência (invariante `mangara-pat-contato-tipo`).
+
+No Mangará Digital, o paciente com **menos de 12 anos** tem ao menos um responsável legal com nome, CPF e parentesco. Essa regra é do cadastro e do Termo de Consentimento da teleinterconsulta: ela não é verificável no `Patient`, porque o responsável é outro recurso.
 
 ### Identidade de gênero
 

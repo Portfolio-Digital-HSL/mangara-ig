@@ -2,7 +2,7 @@ Profile: PatientMangara
 Parent: $BRCorePatient
 Id: patient-mangara
 Title: "Paciente Mangará"
-Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patient: exige CPF ou CNS, sexo administrativo e nome em texto; registra a identidade de gênero com o CodeSystem nacional BRIdentidadeGenero; e prevê a mãe como único contato."
+Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patient: exige CPF ou CNS, sexo administrativo e nome em texto; registra a identidade de gênero com o CodeSystem nacional BRIdentidadeGenero; e prevê como contatos a mãe e os contatos de emergência."
 * ^status = #draft
 * ^experimental = false
 
@@ -12,9 +12,9 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 * identifier ^short = "CPF ou CNS (ao menos um)"
 * identifier ^comment = "Ao menos um identificador, que deve ser o CPF ou o CNS (invariante `br-core-pat-2` do BR Core)."
 * identifier[cpf] MS
-* identifier[cpf].value obeys mangara-pat-cpf-formato
+* identifier[cpf].value obeys mangara-cpf-formato
 * identifier[cns] MS
-* identifier[cns].value obeys mangara-pat-cns-formato
+* identifier[cns].value obeys mangara-cns-formato
 
 // Documentos de estrangeiro: fatias do BR Core, complementares ao CPF/CNS.
 * identifier[registroEstrangeiro] MS
@@ -70,13 +70,18 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 * address.country ^comment = "Código ISO 3166 do país. Usar `BR`."
 * address.country obeys mangara-end-pais
 
-// Contato: sempre a mãe.
-* contact 0..1 MS
-* contact ^short = "Mãe do paciente"
-* contact ^comment = "A mãe é registrada aqui e também como `RelatedPerson` com `relationship = v3-RoleCode#MTH`. Outros contatos, como o de emergência, não são registrados em `Patient.contact`."
-* contact.relationship 1..1 MS
-* contact.relationship = $v3-RoleCode#MTH "mother"
+// Contato: a mãe (no máximo uma) e os contatos de emergência (vários).
+// Um contato de emergência pode ser a própria mãe: por isso a separação é feita
+// por invariante (presença de v2-0131#C), não por fatias de `relationship`.
+* contact 0..* MS
+* contact ^short = "Mãe do paciente e contatos de emergência"
+* contact ^comment = "Dois tipos de contato. **Mãe:** `relationship = v3-RoleCode#MTH`, sem `v2-0131#C`, no máximo uma; também registrada como `RelatedPerson` com `relationship = v3-RoleCode#MTH`. **Contato de emergência:** um `relationship` com `v2-0131#C` e, opcionalmente, um segundo `relationship` com o parentesco em `v3-RoleCode`; nome e telefone obrigatórios. O responsável legal não é registrado aqui: é um `RelatedPerson` com `relationship = v3-RoleCode#GUARD` e o parentesco."
+* contact obeys mangara-pat-contato-tipo and mangara-pat-contato-emergencia-telefone
+* obeys mangara-pat-mae-unica
+* contact.relationship 1..* MS
+* contact.relationship ^comment = "Mãe: `v3-RoleCode#MTH`. Contato de emergência: `v2-0131#C` e, se informado, o parentesco em `v3-RoleCode` num segundo `relationship`."
 * contact.name 1..1 MS
+* contact.telecom MS
 
 * managingOrganization MS
 * link MS
@@ -86,12 +91,17 @@ Description: "Ao menos uma codificação da identidade de gênero usa o CodeSyst
 Expression: "extension.where(url = 'http://hl7.org/fhir/StructureDefinition/patient-genderIdentity').all(value.ofType(CodeableConcept).coding.exists(system = 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero'))"
 Severity: #error
 
-Invariant: mangara-pat-cpf-formato
-Description: "O CPF tem exatamente 11 dígitos, sem máscara."
-Expression: "matches('^[0-9]{11}$')"
+Invariant: mangara-pat-contato-tipo
+Description: "Todo contato é a mãe (v3-RoleCode#MTH) ou um contato de emergência (v2-0131#C)."
+Expression: "relationship.coding.where(system = 'http://terminology.hl7.org/CodeSystem/v2-0131' and code = 'C').exists() or relationship.coding.where(system = 'http://terminology.hl7.org/CodeSystem/v3-RoleCode' and code = 'MTH').exists()"
 Severity: #error
 
-Invariant: mangara-pat-cns-formato
-Description: "O CNS tem exatamente 15 dígitos."
-Expression: "matches('^[0-9]{15}$')"
+Invariant: mangara-pat-contato-emergencia-telefone
+Description: "O contato de emergência tem ao menos um telefone."
+Expression: "relationship.coding.where(system = 'http://terminology.hl7.org/CodeSystem/v2-0131' and code = 'C').exists() implies telecom.where(system = 'phone' and value.exists()).exists()"
+Severity: #error
+
+Invariant: mangara-pat-mae-unica
+Description: "No máximo um contato é a mãe (MTH sem v2-0131#C)."
+Expression: "contact.where(relationship.coding.where(system = 'http://terminology.hl7.org/CodeSystem/v2-0131' and code = 'C').exists().not()).count() <= 1"
 Severity: #error

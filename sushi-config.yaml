@@ -14,12 +14,6 @@ fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
 releaseLabel: ci-build
 
-# Várias versões da mesma extensão chegam pelos pacotes carregados (ex.:
-# patient-birthPlace, em cinco versões). Sem isto o Publisher escolhe uma por
-# conta própria; pin-multiples fixa o canônico só onde há ambiguidade.
-parameters:
-  pin-canonicals: pin-multiples
-
 # Pacotes do Ministério da Saúde. Não estão em registro público: ficam no cache
 # local (~/.fhir/packages). O BR Core 1.7.1 pede a terminologia 1.2.0, ainda
 # não publicada; usa-se a 1.1.0.
@@ -290,3 +284,142 @@ resources:
     name: "Local da unidade básica"
     description: "Location da unidade básica de saúde."
     exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara
+  Practitioner/profissional-medico:
+    name: "Médico"
+    description: "Médico com CPF, CNS, CRM com UF e CBO, telefone e endereço profissional."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara
+  Practitioner/profissional-enfermeira-nome-social:
+    name: "Enfermeira com nome social"
+    description: "Enfermeira com COREN e nome social (use = usual)."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara
+  Practitioner/profissional-gestor-inativo:
+    name: "Profissional de gestão inativo"
+    description: "Profissional de gestão sem conselho, identificado só pelo CPF, com active = false."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara
+  PractitionerRole/vinculo-medico-ubs:
+    name: "Vínculo do médico na unidade básica"
+    description: "Vínculo ativo com CBO, início do vínculo e serviços de teleconsultoria e teleinterconsulta."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara
+  PractitionerRole/vinculo-enfermeira-agenda-dsei:
+    name: "Vínculo com agenda no DSEI"
+    description: "Vínculo com local, horários, bloqueio com fuso horário e duração da consulta."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara
+  PractitionerRole/vinculo-gestor-encerrado:
+    name: "Vínculo encerrado"
+    description: "Vínculo inativo (active = false) com a data de encerramento em period.end."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara
+
+  HealthcareService/servico-teleinterconsulta:
+    name: "Serviço de teleinterconsulta"
+    description: "Serviço de telessaúde sem local, com o CNES da organização e e-mail."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara
+  HealthcareService/servico-grupo-terapeutico:
+    name: "Serviço de grupo terapêutico"
+    description: "Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara
+  HealthcareService/servico-colposcopia:
+    name: "Serviço de colposcopia"
+    description: "Procedimento da Tabela SUS prestado pelo DSEI em mais de um local."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara
+
+
+  Schedule/agenda-profissional:
+    name: "Agenda do profissional"
+    description: "Agenda de consulta de um profissional: HealthcareService, Practitioner e PractitionerRole, com serviceType e serviceCategory."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
+  Schedule/agenda-colposcopia:
+    name: "Agenda do local"
+    description: "Agenda de colposcopia em uma unidade de saúde indígena: HealthcareService e Location."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
+  Schedule/bloqueio-agenda:
+    name: "Bloqueio de agenda"
+    description: "Bloqueio da agenda de um profissional: Practitioner e PractitionerRole, sem HealthcareService."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
+
+  Slot/horario-livre:
+    name: "Vaga livre"
+    description: "Vaga livre de teleinterconsulta, com serviço, modalidade assistencial e tipo de agendamento."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
+  Schedule/agenda-grupo-terapeutico:
+    name: "Agenda do grupo terapêutico"
+    description: "Agenda de um grupo terapêutico: HealthcareService, Practitioner e PractitionerRole, na Atenção Psicossocial."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara
+  Slot/horario-grupo-terapeutico:
+    name: "Vaga do grupo terapêutico"
+    description: "Vaga ocupada pela sessão do grupo terapêutico (status busy)."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
+  ServiceRequest/solicitacao-teleinterconsulta:
+    name: "Solicitação de teleinterconsulta"
+    description: "Solicitação que origina o agendamento de teleinterconsulta (Appointment.basedOn)."
+    exampleBoolean: true
+  Slot/horario-ocupado:
+    name: "Vaga ocupada"
+    description: "Vaga ocupada por um agendamento (status busy)."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
+  Slot/horario-bloqueio-feriado:
+    name: "Bloqueio de feriado"
+    description: "Bloqueio da agenda (busy-unavailable) no feriado, sem serviço, com o motivo em comment."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara
+
+
+  Appointment/agendamento-teleinterconsulta:
+    name: "Agendamento de teleinterconsulta"
+    description: "Teleinterconsulta agendada com especialista, solicitante e paciente, solicitação de origem, link da sala e motivo em CIAP-2."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara
+  Appointment/agendamento-grupo-terapeutico:
+    name: "Agendamento de grupo terapêutico"
+    description: "Sessão de grupo atendida com dois pacientes, a profissional e o seu vínculo."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara
+  Appointment/agendamento-cancelado:
+    name: "Agendamento cancelado"
+    description: "Teleinterconsulta cancelada com o motivo codificado e em texto; o horário volta a ficar livre."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara
+
+
+  Encounter/atendimento-teleinterconsulta:
+    name: "Atendimento de teleinterconsulta"
+    description: "Teleinterconsulta com o profissional de referência, o especialista e um teleconsultor secundário, com motivo em CIAP-2 e conduta."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara
+  Encounter/atendimento-grupo-sessao:
+    name: "Atendimento da sessão de grupo"
+    description: "Sessão de grupo terapêutico por teleconsulta, com subject para o Group dos participantes."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara
+  Encounter/atendimento-grupo-participante:
+    name: "Atendimento do participante do grupo"
+    description: "Atendimento de um paciente na sessão de grupo, com partOf para o atendimento da sessão."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara
+  Group/grupo-terapeutico:
+    name: "Grupo terapêutico"
+    description: "Grupo de participantes de uma sessão de grupo terapêutico, apontado pelo atendimento da sessão."
+    exampleBoolean: true
+
+
+  Flag/marcador-triagem-apost:
+    name: "Marcador de triagem respondida"
+    description: "Marcador de questionário: triagem do APOST RAPS respondida pelo paciente."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara
+  Flag/marcador-grupo-terapeutico:
+    name: "Marcador de grupo encerrado"
+    description: "Marcador de serviço: participação em grupo terapêutico, com o número do grupo, o autor e a organização do autor."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara
+  Flag/marcador-nps-expirada:
+    name: "Marcador de pesquisa NPS expirada"
+    description: "Marcador de pesquisa NPS encerrado por prazo, com o token da pesquisa."
+    exampleCanonical: https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara
+
+
+# URLs de CodeSystems e extensões gravadas nos dados, que não seguem o canonical do guia.
+parameters:
+  # Vários pacotes carregados trazem a mesma extensão em versões diferentes
+  # (patient-birthPlace em cinco, v2-0116 em duas). Sem isto o Publisher escolhe
+  # uma por conta própria; pin-multiples fixa o canônico só onde há ambiguidade.
+  pin-canonicals: pin-multiples
+  special-url:
+    - https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos
+    - https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante
+    - https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele
+    - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos
+    - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores
+    - https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador
+    - https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization
+    - https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired
