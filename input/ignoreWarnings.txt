@@ -7,3 +7,8 @@
 # nenhum pacote publicado do Ministério da Saúde (só no servidor tx.mangaradigital.org).
 # O link gerado na tabela do perfil não tem como ser resolvido.
 The link 'https://terminologia.saude.gov.br/fhir/ValueSet/BRAldeia' for "https://terminologia.saude.gov.br/fhir/ValueSet/BRAldeia" cannot be resolved
+
+# Mesmo caso do BRAldeia: o BR Core vincula o subtipo de estabelecimento ao ValueSet
+# SubtipoEstabelecimento, que não está em nenhum pacote publicado do Ministério da
+# Saúde (só no servidor tx.mangaradigital.org).
+The link 'https://terminologia.saude.gov.br/fhir/ValueSet/SubtipoEstabelecimento' for "https://terminologia.saude.gov.br/fhir/ValueSet/SubtipoEstabelecimento" cannot be resolved

@@ -14,6 +14,12 @@ fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
 releaseLabel: ci-build
 
+# Várias versões da mesma extensão chegam pelos pacotes carregados (ex.:
+# patient-birthPlace, em cinco versões). Sem isto o Publisher escolhe uma por
+# conta própria; pin-multiples fixa o canônico só onde há ambiguidade.
+parameters:
+  pin-canonicals: pin-multiples
+
 # Pacotes do Ministério da Saúde. Não estão em registro público: ficam no cache
 # local (~/.fhir/packages). O BR Core 1.7.1 pede a terminologia 1.2.0, ainda
 # não publicada; usa-se a 1.1.0.

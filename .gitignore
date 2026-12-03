@@ -7,3 +7,5 @@ Thumbs.db
 /template
 /ig-history
 /ig-registry
+# Gerado pelo IG Publisher a cada build.
+/Requirements-fromNarrative.json
