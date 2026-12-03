@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="Mangara-Marcadores"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem Mangara-Marcadores</b></p><a name="Mangara-Marcadores"> </a><a name="hcMangara-Marcadores"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">APOST-TRIAGEM<a name="Mangara-Marcadores-APOST-TRIAGEM"> </a></td><td>Triagem APOST respondida</td><td>O paciente respondeu à triagem do APOST RAPS.</td></tr><tr><td style="white-space:nowrap">ESJ-INICIAL<a name="Mangara-Marcadores-ESJ-INICIAL"> </a></td><td>ESJ inicial respondida</td><td>O paciente respondeu ao questionário ESJ inicial.</td></tr><tr><td style="white-space:nowrap">ESJ-ACOLHIMENTO<a name="Mangara-Marcadores-ESJ-ACOLHIMENTO"> </a></td><td>ESJ de acolhimento respondida</td><td>O paciente respondeu ao questionário ESJ de acolhimento.</td></tr><tr><td style="white-space:nowrap">ESJ-ACOMPANHAMENTO<a name="Mangara-Marcadores-ESJ-ACOMPANHAMENTO"> </a></td><td>ESJ de acompanhamento respondida</td><td>O paciente respondeu a um questionário ESJ de acompanhamento.</td></tr><tr><td style="white-space:nowrap">ESJ-ALTA<a name="Mangara-Marcadores-ESJ-ALTA"> </a></td><td>ESJ de alta respondida</td><td>O paciente respondeu ao questionário ESJ de alta.</td></tr><tr><td style="white-space:nowrap">CICLOS-TRIAGEM<a name="Mangara-Marcadores-CICLOS-TRIAGEM"> </a></td><td>Triagem CICLOS respondida</td><td>O paciente respondeu à triagem do Acolhe Mais.</td></tr><tr><td style="white-space:nowrap">AGSUS-MIGRAR<a name="Mangara-Marcadores-AGSUS-MIGRAR"> </a></td><td>Elegível para migração ao atendimento AgSUS</td><td>O paciente é elegível para migrar ao atendimento da AgSUS.</td></tr></table></div>
+  </text>
+  <url value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+  <version value="0.1.0"/>
+  <name value="Mangara_Marcadores"/>
+  <title value="Marcadores Mangará"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-03T10:15:30+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em `Flag.code`."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="7"/>
+  <concept>
+    <code value="APOST-TRIAGEM"/>
+    <display value="Triagem APOST respondida"/>
+    <definition value="O paciente respondeu à triagem do APOST RAPS."/>
+  </concept>
+  <concept>
+    <code value="ESJ-INICIAL"/>
+    <display value="ESJ inicial respondida"/>
+    <definition value="O paciente respondeu ao questionário ESJ inicial."/>
+  </concept>
+  <concept>
+    <code value="ESJ-ACOLHIMENTO"/>
+    <display value="ESJ de acolhimento respondida"/>
+    <definition value="O paciente respondeu ao questionário ESJ de acolhimento."/>
+  </concept>
+  <concept>
+    <code value="ESJ-ACOMPANHAMENTO"/>
+    <display value="ESJ de acompanhamento respondida"/>
+    <definition value="O paciente respondeu a um questionário ESJ de acompanhamento."/>
+  </concept>
+  <concept>
+    <code value="ESJ-ALTA"/>
+    <display value="ESJ de alta respondida"/>
+    <definition value="O paciente respondeu ao questionário ESJ de alta."/>
+  </concept>
+  <concept>
+    <code value="CICLOS-TRIAGEM"/>
+    <display value="Triagem CICLOS respondida"/>
+    <definition value="O paciente respondeu à triagem do Acolhe Mais."/>
+  </concept>
+  <concept>
+    <code value="AGSUS-MIGRAR"/>
+    <display value="Elegível para migração ao atendimento AgSUS"/>
+    <definition value="O paciente é elegível para migrar ao atendimento da AgSUS."/>
+  </concept>
+</CodeSystem>

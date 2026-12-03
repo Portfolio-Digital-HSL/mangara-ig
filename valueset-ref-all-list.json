@@ -1,0 +1,961 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/ValueSet/address-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AddressType",
+    "title" : "AddressType",
+    "description" : "The type of an address (physical / postal).",
+    "systems" : ["http://hl7.org/fhir/address-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.69"],
+    "sources" : ["2.16.840.1.113883.4.642.3.69"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/address-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AddressUse",
+    "title" : "AddressUse",
+    "description" : "The use of an address.",
+    "systems" : ["http://hl7.org/fhir/address-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.67"],
+    "sources" : ["2.16.840.1.113883.4.642.3.67"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "systems" : ["http://hl7.org/fhir/administrative-gender"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1"],
+    "uses" : {
+    },
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/appointmentstatus",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AppointmentStatus",
+    "title" : "AppointmentStatus",
+    "description" : "The free/busy status of an appointment.",
+    "systems" : ["http://hl7.org/fhir/appointmentstatus"],
+    "oids" : ["2.16.840.1.113883.4.642.3.484"],
+    "sources" : ["2.16.840.1.113883.4.642.3.484"],
+    "uses" : {
+    },
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/c80-practice-codes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PracticeSettingCodeValueSet",
+    "title" : "Practice Setting Code Value Set",
+    "description" : "This is the code representing the clinical specialty of the clinician or provider who interacted with, treated, or provided a service to/for the patient. The value set used for clinical specialty has been limited by HITSP to the value set reproduced from HITSP C80 Table 2-149 Clinical Specialty Value Set Definition.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.3.88.12.80.72"],
+    "sources" : ["2.16.840.1.113883.3.88.12.80.72"],
+    "uses" : {
+    },
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contact-point-system",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ContactPointSystem",
+    "title" : "ContactPointSystem",
+    "description" : "Telecommunications form for contact point.",
+    "systems" : ["http://hl7.org/fhir/contact-point-system"],
+    "oids" : ["2.16.840.1.113883.4.642.3.71"],
+    "sources" : ["2.16.840.1.113883.4.642.3.71"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contact-point-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ContactPointUse",
+    "title" : "ContactPointUse",
+    "description" : "Use of contact point.",
+    "systems" : ["http://hl7.org/fhir/contact-point-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.73"],
+    "sources" : ["2.16.840.1.113883.4.642.3.73"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contactentity-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContactEntityType",
+    "title" : "Contact entity type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the purpose for which you would contact a contact party.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contactentity-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.416"],
+    "sources" : ["2.16.840.1.113883.4.642.3.416"],
+    "uses" : {
+    },
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/days-of-week",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DaysOfWeek",
+    "title" : "DaysOfWeek",
+    "description" : "The days of the week.",
+    "systems" : ["http://hl7.org/fhir/days-of-week"],
+    "oids" : ["2.16.840.1.113883.4.642.3.512"],
+    "sources" : ["2.16.840.1.113883.4.642.3.512"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "StructureDefinition-practitioner-role-mangara.html" : "Vínculo do Profissional Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/diagnosis-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DiagnosisRole",
+    "title" : "DiagnosisRole",
+    "description" : "This value set defines a set of codes that can be used to express the role of a diagnosis on the Encounter or EpisodeOfCare record.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/diagnosis-role"],
+    "oids" : ["2.16.840.1.113883.4.642.3.49"],
+    "sources" : ["2.16.840.1.113883.4.642.3.49"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-diet",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "Diet",
+    "title" : "Diet",
+    "description" : "This value set defines a set of codes that can be used to indicate dietary preferences or restrictions a patient may have.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/diet"],
+    "oids" : ["2.16.840.1.113883.4.642.3.255"],
+    "sources" : ["2.16.840.1.113883.4.642.3.255"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-location-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EncounterLocationStatus",
+    "title" : "EncounterLocationStatus",
+    "description" : "The status of the location.",
+    "systems" : ["http://hl7.org/fhir/encounter-location-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.262"],
+    "sources" : ["2.16.840.1.113883.4.642.3.262"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-special-arrangements",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecialArrangements",
+    "title" : "Special arrangements",
+    "description" : "This value set defines a set of codes that can be used to indicate the kinds of special arrangements in place for a patients visit.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/encounter-special-arrangements"],
+    "oids" : ["2.16.840.1.113883.4.642.3.253"],
+    "sources" : ["2.16.840.1.113883.4.642.3.253"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-special-courtesy",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecialCourtesy",
+    "title" : "Special courtesy",
+    "description" : "This value set defines a set of codes that can be used to indicate special courtesies provided to the patient.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-EncounterSpecialCourtesy",
+    "http://terminology.hl7.org/CodeSystem/v3-NullFlavor"],
+    "oids" : ["2.16.840.1.113883.4.642.3.252"],
+    "sources" : ["2.16.840.1.113883.4.642.3.252"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EncounterStatus",
+    "title" : "EncounterStatus",
+    "description" : "Current state of the encounter.",
+    "systems" : ["http://hl7.org/fhir/encounter-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.246"],
+    "sources" : ["2.16.840.1.113883.4.642.3.246"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/flag-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FlagStatus",
+    "title" : "FlagStatus",
+    "description" : "Indicates whether this flag is active and needs to be displayed to a user, or whether it is no longer needed or was entered in error.",
+    "systems" : ["http://hl7.org/fhir/flag-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.120"],
+    "sources" : ["2.16.840.1.113883.4.642.3.120"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Identifier Type Codes",
+    "title" : "IdentifierType",
+    "description" : "A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+    "oids" : ["2.16.840.1.113883.4.642.3.45"],
+    "sources" : ["2.16.840.1.113883.4.642.3.45"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará",
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "StructureDefinition-practitioner-role-mangara.html" : "Vínculo do Profissional Mangará",
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "IdentifierUse",
+    "title" : "IdentifierUse",
+    "description" : "Identifies the purpose for this identifier, if known .",
+    "systems" : ["http://hl7.org/fhir/identifier-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.57"],
+    "sources" : ["2.16.840.1.113883.4.642.3.57"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará",
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "StructureDefinition-practitioner-role-mangara.html" : "Vínculo do Profissional Mangará",
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/languages",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CommonLanguages",
+    "title" : "Common Languages",
+    "description" : "This value set includes common codes from BCP-47 (http://tools.ietf.org/html/bcp47)",
+    "systems" : ["urn:ietf:bcp:47"],
+    "oids" : ["2.16.840.1.113883.4.642.3.20"],
+    "sources" : ["2.16.840.1.113883.4.642.3.20"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará",
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "StructureDefinition-practitioner-role-mangara.html" : "Vínculo do Profissional Mangará",
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará",
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará",
+    "StructureDefinition-schedule-mangara.html" : "Agenda Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/link-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "LinkType",
+    "title" : "LinkType",
+    "description" : "The type of link between this patient resource and another patient resource.",
+    "systems" : ["http://hl7.org/fhir/link-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.423"],
+    "sources" : ["2.16.840.1.113883.4.642.3.423"],
+    "uses" : {
+    },
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-mode",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationMode",
+    "title" : "LocationMode",
+    "description" : "Indicates whether a resource instance represents a specific location or a class of locations.",
+    "systems" : ["http://hl7.org/fhir/location-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.330"],
+    "sources" : ["2.16.840.1.113883.4.642.3.330"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-physical-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationType",
+    "title" : "Location type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the physical form of the Location.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/location-physical-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.328"],
+    "sources" : ["2.16.840.1.113883.4.642.3.328"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationStatus",
+    "title" : "LocationStatus",
+    "description" : "Indicates whether the location is still in use.",
+    "systems" : ["http://hl7.org/fhir/location-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.332"],
+    "sources" : ["2.16.840.1.113883.4.642.3.332"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/marital-status",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Marital Status Codes",
+    "title" : "MaritalStatus",
+    "description" : "This value set defines the set of codes that can be used to indicate the marital status of a person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+    "http://terminology.hl7.org/CodeSystem/v3-NullFlavor"],
+    "oids" : ["2.16.840.1.113883.4.642.3.29"],
+    "sources" : ["2.16.840.1.113883.4.642.3.29"],
+    "uses" : {
+    },
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/name-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "NameUse",
+    "title" : "NameUse",
+    "description" : "The use of a human name.",
+    "systems" : ["http://hl7.org/fhir/name-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.65"],
+    "sources" : ["2.16.840.1.113883.4.642.3.65"],
+    "uses" : {
+    },
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/participantrequired",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ParticipantRequired",
+    "title" : "ParticipantRequired",
+    "description" : "Is the Participant required to attend the appointment.",
+    "systems" : ["http://hl7.org/fhir/participantrequired"],
+    "oids" : ["2.16.840.1.113883.4.642.3.488"],
+    "sources" : ["2.16.840.1.113883.4.642.3.488"],
+    "uses" : {
+    },
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/participationstatus",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ParticipationStatus",
+    "title" : "ParticipationStatus",
+    "description" : "The Participation status of an appointment.",
+    "systems" : ["http://hl7.org/fhir/participationstatus"],
+    "oids" : ["2.16.840.1.113883.4.642.3.486"],
+    "sources" : ["2.16.840.1.113883.4.642.3.486"],
+    "uses" : {
+    },
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/patient-contactrelationship",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PatientContactRelationship",
+    "title" : "Patient Contact Relationship ",
+    "description" : "The nature of the relationship between the patient and the contact person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0131"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1130"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1130"],
+    "uses" : {
+    },
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/quantity-comparator",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "QuantityComparator",
+    "title" : "QuantityComparator",
+    "description" : "How the Quantity should be understood and represented.",
+    "systems" : ["http://hl7.org/fhir/quantity-comparator"],
+    "oids" : ["2.16.840.1.113883.4.642.3.59"],
+    "sources" : ["2.16.840.1.113883.4.642.3.59"],
+    "uses" : {
+    },
+    "StructureDefinition-duracao-consulta-mangara.html" : "Duração da consulta Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/resource-types",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ResourceType",
+    "title" : "ResourceType",
+    "description" : "One of the resource types defined as part of this version of FHIR.",
+    "systems" : ["http://hl7.org/fhir/resource-types"],
+    "oids" : ["2.16.840.1.113883.4.642.3.27"],
+    "sources" : ["2.16.840.1.113883.4.642.3.27"],
+    "uses" : {
+    },
+    "StructureDefinition-FlagAuthorOrganization.html" : "Organização do autor do marcador",
+    "StructureDefinition-practitioner-role-mangara.html" : "Vínculo do Profissional Mangará",
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará",
+    "StructureDefinition-schedule-mangara.html" : "Agenda Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/service-referral-method",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ReferralMethod",
+    "title" : "ReferralMethod",
+    "description" : "The methods of referral can be used when referring to a specific HealthCareService resource.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/service-referral-method"],
+    "oids" : ["2.16.840.1.113883.4.642.3.510"],
+    "sources" : ["2.16.840.1.113883.4.642.3.510"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/service-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ServiceType",
+    "title" : "Service type",
+    "description" : "This value set defines an example set of codes of service-types.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/service-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.518"],
+    "sources" : ["2.16.840.1.113883.4.642.3.518"],
+    "uses" : {
+    },
+    "StructureDefinition-schedule-mangara.html" : "Agenda Mangará"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/slotstatus",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SlotStatus",
+    "title" : "SlotStatus",
+    "description" : "The free/busy status of the slot.",
+    "systems" : ["http://hl7.org/fhir/slotstatus"],
+    "oids" : ["2.16.840.1.113883.4.642.3.482"],
+    "sources" : ["2.16.840.1.113883.4.642.3.482"],
+    "uses" : {
+    },
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0092",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSReAdmissionIndicator",
+    "title" : "hl7VS-re-admissionIndicator",
+    "description" : "Value Set of codes which are used to specify that a patient is being re-admitted to a healthcare facility from which they were discharged, and indicates the circumstances around such re-admission.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0092"],
+    "oids" : ["2.16.840.1.113883.21.40"],
+    "sources" : ["2.16.840.1.113883.21.40"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0116",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSBedStatus",
+    "title" : "hl7VS-bedStatus",
+    "description" : "Value Set of codes that specify the state of a bed in an inpatient setting, and is used to determine if a patient may be assigned to it or not.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0116"],
+    "oids" : ["2.16.840.1.113883.21.51"],
+    "sources" : ["2.16.840.1.113883.21.51"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0276",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSAppointmentReasonCodes",
+    "title" : "hl7VS-appointmentReasonCodes",
+    "description" : "Value Set of codes that describe the kind of appointment or the reason why an appointment has been scheduled.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0276"],
+    "oids" : ["2.16.840.1.113883.21.181"],
+    "sources" : ["2.16.840.1.113883.21.181"],
+    "uses" : {
+    },
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ActEncounterCode",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ActEncounterCode",
+    "title" : "ActEncounterCode",
+    "description" : "Domain provides codes that qualify the ActEncounterClass (ENC)",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
+    "oids" : ["2.16.840.1.113883.1.11.13955"],
+    "sources" : ["2.16.840.1.113883.1.11.13955"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/conduta-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CondutaAtendimentoMangaraVS",
+    "title" : "Conduta do Atendimento Mangará",
+    "description" : "Conduta ao final do atendimento: o motivo de desfecho nacional (`BRMotivoDesfecho`), a conduta da teleconsultoria (`BRCondutaTeleconsultoria`) e a conduta da teleinterconsulta.",
+    "systems" : ["https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCondutaTeleconsultoria"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/marcadores-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MarcadoresMangaraVS",
+    "title" : "Marcadores Mangará",
+    "description" : "Marcadores de questionário, elegibilidade, pesquisa de satisfação e registro administrativo, para `Flag.code`. Os marcadores de serviço usam o catálogo Serviços Mangará (`https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos`).",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/motivo-cancelamento-agendamento",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CancelamentoAgendamentoMangaraVS",
+    "title" : "Motivo do Cancelamento do Agendamento",
+    "description" : "Todos os códigos do CodeSystem Motivo do Cancelamento do Agendamento (`ReasonAusenciaTele`).",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"],
+    "uses" : {
+    },
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ParticipanteAgendamentoMangaraVS",
+    "title" : "Papel do Participante do Agendamento Mangará",
+    "description" : "Papel do participante no agendamento: `PCT` (paciente) do `BRTipoParticipante`, os papéis de profissional do `BRResponsabilidadeParticipante` e os do CodeSystem Tipo de Participante Mangará.",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante"],
+    "uses" : {
+    },
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/participante-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ParticipanteAtendimentoMangaraVS",
+    "title" : "Papel do Participante do Atendimento Mangará",
+    "description" : "Papel do profissional no atendimento: os códigos nacionais (`BRResponsabilidadeParticipante`) e os do CodeSystem Tipo de Participante Mangará.",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/projetos-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ProjetosMangaraVS",
+    "title" : "Projetos Mangará",
+    "description" : "Projetos do Mangará Digital, para `Flag.category`.",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/servico-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ServicoAtendimentoMangaraVS",
+    "title" : "Serviço do Atendimento Mangará",
+    "description" : "Serviço do atendimento: o catálogo de serviços Mangará e os serviços especializados nacionais (`BRServicoEspecializado`).",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ServicosMangaraVS",
+    "title" : "Serviços Mangará",
+    "description" : "Todos os códigos do CodeSystem Serviços Mangará (`HSL_Servicos`).",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará",
+    "ValueSet-servico-atendimento-mangara.html" : "Serviço do Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/subtipo-estabelecimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SubtipoEstabelecimentoMangara",
+    "title" : "Subtipo de Estabelecimento Mangará",
+    "description" : "Subtipos de estabelecimento usados no Mangará Digital: o Distrito Sanitário Especial Indígena e o Polo-base, do CodeSystem nacional SubtipoEstabelecimento.",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento"],
+    "uses" : {
+    },
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "TipoAtendimentoMangaraVS",
+    "title" : "Modalidade do Atendimento Mangará",
+    "description" : "Modalidade do atendimento: as modalidades de telessaúde (`BRModalidadeTelessaude`) e os tipos de atendimento prestado (`BRAtendimentoPrestado`).",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRAtendimentoPrestado"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRAtendimentoPrestado",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRAtendimentoPrestado",
+    "title" : "BR Atendimento Prestado",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRAtendimentoPrestado"],
+    "uses" : {
+    },
+    "ValueSet-tipo-atendimento-mangara.html" : "Modalidade do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCIAP2",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRCIAP2",
+    "title" : "BRCIAP 2",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCOREN",
+    "version" : "1.1.0",
+    "status" : "draft",
+    "name" : "BRCOREN",
+    "title" : "Conselhos regionais de Enfermagem do Brasil",
+    "description" : "Conjunto de todos os conselhos regionais de enfermagem do Brasil",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional"],
+    "uses" : {
+    },
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCRF",
+    "version" : "1.1.0",
+    "status" : "draft",
+    "name" : "BRCRF",
+    "title" : "Conselhos regionais de Farmácia do Brasil",
+    "description" : "Conjunto de todos os conselhos regionais de farmácia do Brasil",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional"],
+    "uses" : {
+    },
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCRM",
+    "version" : "1.1.0",
+    "status" : "draft",
+    "name" : "BRCRM",
+    "title" : "Conselhos regionais de Medicina do Brasil",
+    "description" : "Conjunto de todos os conselhos regionais de medicina do Brasil",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional"],
+    "uses" : {
+    },
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCRO",
+    "version" : "1.1.0",
+    "status" : "draft",
+    "name" : "BRCRO",
+    "title" : "Conselhos regionais de Odontologia do Brasil",
+    "description" : "Conjunto de todos os conselhos regionais de farmácia do Brasil",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional"],
+    "uses" : {
+    },
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCaraterAtendimento",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRCaraterAtendimento",
+    "title" : "BR Carater Atendimento",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCondutaTeleconsultoria",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRCondutaTeleconsultoria",
+    "title" : "BRCondutaTeleconsultoria",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCondutaTeleconsultoria"],
+    "uses" : {
+    },
+    "ValueSet-conduta-atendimento-mangara.html" : "Conduta do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRInstalacoesFisicas",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRInstalacoesFisicas",
+    "title" : "BR Instalacoes Fisicas",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRInstalacoesFisicas"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRModalidadeAssistencial",
+    "title" : "BR Modalidade Assistencial",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará",
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará",
+    "StructureDefinition-schedule-mangara.html" : "Agenda Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeTelessaude",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRModalidadeTelessaude",
+    "title" : "BRModalidadeTelessaude",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude"],
+    "uses" : {
+    },
+    "ValueSet-tipo-atendimento-mangara.html" : "Modalidade do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRMotivoDesfecho",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRMotivoDesfecho",
+    "title" : "BR Motivo Desfecho",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho"],
+    "uses" : {
+    },
+    "ValueSet-conduta-atendimento-mangara.html" : "Conduta do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BROcupacao",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BROcupacao",
+    "title" : "BR Ocupacao",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-practitioner-role-mangara.html" : "Vínculo do Profissional Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará",
+    "StructureDefinition-schedule-mangara.html" : "Agenda Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BROutrosProfissionais",
+    "version" : "1.1.0",
+    "status" : "draft",
+    "name" : "BROutrosProfissionais",
+    "title" : "Conselhos regionais de outros profissionais da saúde do Brasil",
+    "description" : "Conjunto de todos os conselhos regionais de outros profissionais da saúde do Brasil",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional"],
+    "uses" : {
+    },
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRProcedencia",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRProcedencia",
+    "title" : "BR Procedencia",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRProgramaSaude",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRProgramaSaude",
+    "title" : "BR Programa Saude",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRProgramaSaude"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRResponsabilidadeParticipante",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRResponsabilidadeParticipante",
+    "title" : "BR Responsabilidade Participante",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"],
+    "uses" : {
+    },
+    "ValueSet-participante-atendimento-mangara.html" : "Papel do Participante do Atendimento Mangará",
+    "ValueSet-participante-agendamento-mangara.html" : "Papel do Participante do Agendamento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRServicoEspecializado",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRServicoEspecializado",
+    "title" : "BR Servico Especializado",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "ValueSet-servico-atendimento-mangara.html" : "Serviço do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRTipoDocumentoIndividuo",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRTipoDocumentoIndividuo",
+    "title" : "BR Tipo Documento Individuo",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoIdentificador",
+    "http://terminology.hl7.org/CodeSystem/v2-0203"],
+    "uses" : {
+    },
+    "StructureDefinition-patient-mangara.html" : "Paciente Mangará",
+    "StructureDefinition-practitioner-mangara.html" : "Profissional Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRTipoEstabelecimentoSaude",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRTipoEstabelecimentoSaude",
+    "title" : "BR Tipo Estabelecimento Saude",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude"],
+    "uses" : {
+    },
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/TipoConvenio",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "TipoConvenio",
+    "title" : "Tipo Convenio",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/TipoConvenio"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará"
+  }]
+}

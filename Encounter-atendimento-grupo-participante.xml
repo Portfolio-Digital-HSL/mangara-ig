@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="atendimento-grupo-participante"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Atendimento de um participante na sessão de grupo terapêutico, ligado ao atendimento da sessão por partOf.</p></div>
+  </text>
+  <status value="finished"/>
+  <class>
+    <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+    <code value="05"/>
+    <display value="Atenção Psicossocial"/>
+  </class>
+  <type>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude"/>
+      <code value="Teleconsulta"/>
+      <display value="Teleconsulta"/>
+    </coding>
+  </type>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="GRRUTERAP"/>
+      <display value="Grupo Terapêutico"/>
+    </coding>
+  </serviceType>
+  <priority>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento"/>
+      <code value="03"/>
+      <display value="Consulta agendada"/>
+    </coding>
+  </priority>
+  <subject>
+    <reference value="Patient/paciente-somente-cns"/>
+  </subject>
+  <period>
+    <start value="2026-10-21T14:00:00-03:00"/>
+    <end value="2026-10-21T15:30:00-03:00"/>
+  </period>
+  <hospitalization>
+    <admitSource>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia"/>
+        <code value="09"/>
+        <display value="Demanda espontânea"/>
+      </coding>
+    </admitSource>
+    <dischargeDisposition>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho"/>
+        <code value="08"/>
+        <display value="Retorno"/>
+      </coding>
+    </dischargeDisposition>
+  </hospitalization>
+  <serviceProvider>
+    <reference value="Organization/organizacao-ubs"/>
+    <display value="UBS CENTRO"/>
+  </serviceProvider>
+  <partOf>
+    <reference value="Encounter/atendimento-grupo-sessao"/>
+  </partOf>
+</Encounter>

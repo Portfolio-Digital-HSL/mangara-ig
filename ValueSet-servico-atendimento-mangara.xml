@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="servico-atendimento-mangara"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet servico-atendimento-mangara</b></p><a name="servico-atendimento-mangara"> </a><a name="hcservico-atendimento-mangara"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href="ValueSet-servicos-mangara.html">Serviços Mangará</a></li><li>Import all the codes that are contained in <a href="https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRServicoEspecializado.html">BR Servico Especializado</a></li></ul></div>
+  </text>
+  <url value="https://mangaradigital.org/fhir/mangara/ValueSet/servico-atendimento-mangara"/>
+  <version value="0.1.0"/>
+  <name value="ServicoAtendimentoMangaraVS"/>
+  <title value="Serviço do Atendimento Mangará"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-03T10:15:30+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Serviço do atendimento: o catálogo de serviços Mangará e os serviços especializados nacionais (`BRServicoEspecializado`)."/>
+  <compose>
+    <include>
+      <valueSet value="https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara"/>
+    </include>
+    <include>
+      <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRServicoEspecializado"/>
+    </include>
+  </compose>
+</ValueSet>

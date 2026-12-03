@@ -1,0 +1,54 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-TipoMarcador> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "Mangara-TipoMarcador"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem Mangara-TipoMarcador</b></p><a name=\"Mangara-TipoMarcador\"> </a><a name=\"hcMangara-TipoMarcador\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">NPS<a name=\"Mangara-TipoMarcador-NPS\"> </a></td><td>Pesquisa NPS</td><td>Pesquisa de satisfação (NPS) enviada após o atendimento. Fica ativa enquanto está pendente.</td></tr><tr><td style=\"white-space:nowrap\">MAU-USO-PROJETO<a name=\"Mangara-TipoMarcador-MAU-USO-PROJETO\"> </a></td><td>Mau uso do projeto</td><td>Registro administrativo de uso do projeto fora das suas diretrizes, feito pelo profissional no atendimento.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "Mangara_TipoMarcador"] ;
+  fhir:CodeSystem.title [ fhir:value "Tipos de Marcador Mangará"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T10:15:30+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Marcadores de pesquisa de satisfação e de registro administrativo do Mangará Digital. Usado em `Flag.code`."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "2"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NPS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pesquisa NPS" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Pesquisa de satisfação (NPS) enviada após o atendimento. Fica ativa enquanto está pendente." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MAU-USO-PROJETO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mau uso do projeto" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Registro administrativo de uso do projeto fora das suas diretrizes, feito pelo profissional no atendimento." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-TipoMarcador.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

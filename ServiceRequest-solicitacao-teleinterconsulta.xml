@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ServiceRequest xmlns="http://hl7.org/fhir">
+  <id value="solicitacao-teleinterconsulta"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Solicitação de teleinterconsulta em saúde mental feita pela enfermeira de referência para o paciente.</p></div>
+  </text>
+  <status value="completed"/>
+  <intent value="order"/>
+  <code>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="TELEICRAPS"/>
+      <display value="Teleinterconsulta APOST RAPS"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/paciente-cpf-cns"/>
+  </subject>
+  <authoredOn value="2026-11-28T10:00:00-03:00"/>
+  <requester>
+    <reference value="PractitionerRole/vinculo-enfermeira-agenda-dsei"/>
+  </requester>
+  <reasonCode>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2"/>
+      <code value="P74"/>
+      <display value="Distúrbio ansioso/estado de ansiedade"/>
+    </coding>
+    <text value="Distúrbio ansioso/estado de ansiedade"/>
+  </reasonCode>
+</ServiceRequest>

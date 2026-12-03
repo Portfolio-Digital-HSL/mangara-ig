@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<RelatedPerson xmlns="http://hl7.org/fhir">
+  <id value="responsavel-legal-pai"/>
+  <meta>
+    <profile value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Pai e responsável legal da paciente.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="TAX"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cpf"/>
+    <value value="11144477735"/>
+  </identifier>
+  <active value="true"/>
+  <patient>
+    <reference value="Patient/paciente-crianca-contatos"/>
+  </patient>
+  <relationship>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+      <code value="GUARD"/>
+      <display value="guardian"/>
+    </coding>
+  </relationship>
+  <relationship>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+      <code value="FTH"/>
+      <display value="father"/>
+    </coding>
+  </relationship>
+  <name>
+    <use value="official"/>
+    <text value="Roberto Lima"/>
+  </name>
+</RelatedPerson>

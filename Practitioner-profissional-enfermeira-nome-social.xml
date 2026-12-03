@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Practitioner xmlns="http://hl7.org/fhir">
+  <id value="profissional-enfermeira-nome-social"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Enfermeira com COREN e nome social (use = usual).</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="TAX"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cpf"/>
+    <value value="98765432029"/>
+  </identifier>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="RN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/coren-am"/>
+    <value value="654321"/>
+  </identifier>
+  <active value="true"/>
+  <name>
+    <use value="official"/>
+    <text value="Ana Beatriz Souza Rocha"/>
+    <family value="Rocha"/>
+    <given value="Ana"/>
+    <given value="Beatriz"/>
+    <given value="Souza"/>
+  </name>
+  <name>
+    <use value="usual"/>
+    <text value="Bia Rocha"/>
+  </name>
+  <telecom>
+    <system value="phone"/>
+    <value value="92988887777"/>
+    <use value="work"/>
+  </telecom>
+  <telecom>
+    <system value="email"/>
+    <value value="bia.rocha@exemplo.org"/>
+    <use value="work"/>
+  </telecom>
+  <gender value="female"/>
+  <qualification>
+    <code>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"/>
+        <code value="223505"/>
+        <display value="ENFERMEIRO"/>
+      </coding>
+      <text value="ENFERMEIRO"/>
+    </code>
+  </qualification>
+  <communication>
+    <coding>
+      <system value="urn:ietf:bcp:47"/>
+      <code value="pt-BR"/>
+    </coding>
+  </communication>
+</Practitioner>

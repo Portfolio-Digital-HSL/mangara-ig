@@ -1,0 +1,64 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-Projetos> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "Mangara-Projetos"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem Mangara-Projetos</b></p><a name=\"Mangara-Projetos\"> </a><a name=\"hcMangara-Projetos\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">APOST<a name=\"Mangara-Projetos-APOST\"> </a></td><td>APOST RAPS</td><td>Programa APOST RAPS, de atenção psicossocial.</td></tr><tr><td style=\"white-space:nowrap\">TELENORDESTE<a name=\"Mangara-Projetos-TELENORDESTE\"> </a></td><td>Telenordeste</td><td>Projeto de telessaúde Telenordeste.</td></tr><tr><td style=\"white-space:nowrap\">CED<a name=\"Mangara-Projetos-CED\"> </a></td><td>CED</td><td>Projeto de telessaúde CED.</td></tr><tr><td style=\"white-space:nowrap\">CICLOS<a name=\"Mangara-Projetos-CICLOS\"> </a></td><td>Acolhe Mais</td><td>Projeto Acolhe Mais.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "Mangara_Projetos"] ;
+  fhir:CodeSystem.title [ fhir:value "Projetos Mangará"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T10:15:30+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Projetos assistenciais do Mangará Digital. Usado em `Flag.category` para indicar o projeto a que o marcador pertence."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "4"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "APOST" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "APOST RAPS" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Programa APOST RAPS, de atenção psicossocial." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELENORDESTE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Telenordeste" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Projeto de telessaúde Telenordeste." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CED" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CED" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Projeto de telessaúde CED." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CICLOS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acolhe Mais" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Projeto Acolhe Mais." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-Projetos.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

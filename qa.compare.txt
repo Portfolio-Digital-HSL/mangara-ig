@@ -1,0 +1,485 @@
+MangaraIG : Validation Results
+=========================================
+
+err = 4, warn = 122, info = 39, broken links = 0
+$--
+Generated $--. FHIR version $-- for org.mangaradigital.fhir.mangara#$-- (canonical = https://mangaradigital.org/fhir/mangara)
+ Build Errors : 1 / 16 / 0
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/CodeSystem-HSL-Servicos : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/CodeSystem-Mangara-Marcadores : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/CodeSystem-Mangara-Projetos : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/CodeSystem-Mangara-TipoMarcador : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/CodeSystem-conduta-teleinterconsulta : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/CodeSystem-motivo-cancelamento-agendamento : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/CodeSystem-tipo-participante : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ImplementationGuide-org.mangaradigital.fhir.mangara : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-FlagAuthorOrganization : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-appointment-mangara : 0 / 0 / 5
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-duracao-consulta-mangara : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-encounter-mangara : 0 / 2 / 4
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-flag-mangara : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-healthcareservice-mangara : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-location-mangara : 0 / 0 / 3
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-nps-flag-auto-expired : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-organization-mangara : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-patient-mangara : 0 / 0 / 3
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-practitioner-mangara : 0 / 6 / 3
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-practitioner-role-mangara : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-schedule-mangara : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/StructureDefinition-slot-mangara : 0 / 0 / 4
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-conduta-atendimento-mangara : 0 / 2 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-marcadores-mangara : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-motivo-cancelamento-agendamento : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-participante-agendamento-mangara : 0 / 2 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-participante-atendimento-mangara : 0 / 2 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-projetos-mangara : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-servico-atendimento-mangara : 0 / 2 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-servicos-mangara : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-subtipo-estabelecimento-mangara : 0 / 3 / 2
+ /home/runner/work/mangara-ig/mangara-ig/fsh-generated/resources/ValueSet-tipo-atendimento-mangara : 0 / 2 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Appointment-agendamento-cancelado : 0 / 4 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Appointment-agendamento-grupo-terapeutico : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Appointment-agendamento-teleinterconsulta : 0 / 7 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Encounter-atendimento-grupo-participante : 0 / 6 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Encounter-atendimento-grupo-sessao : 0 / 7 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Encounter-atendimento-teleinterconsulta : 0 / 8 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Flag-marcador-grupo-terapeutico : 0 / 1 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Flag-marcador-nps-expirada : 0 / 1 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Flag-marcador-triagem-apost : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Group-grupo-terapeutico : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/HealthcareService-servico-colposcopia : 0 / 2 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/HealthcareService-servico-grupo-terapeutico : 0 / 2 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/HealthcareService-servico-teleinterconsulta : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Location-local-dsei : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Location-local-polo-base : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Location-local-ubs : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Location-local-ubsi : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Organization-organizacao-dsei : 0 / 4 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Organization-organizacao-polo-base : 0 / 4 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Organization-organizacao-ubs : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Organization-organizacao-ubsi : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Patient-paciente-cpf-cns : 1 / 2 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Patient-paciente-crianca-contatos : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Patient-paciente-desativado-duplicidade : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Patient-paciente-estrangeiro : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Patient-paciente-indigena-aldeia : 1 / 5 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Patient-paciente-portal-nome-social : 1 / 2 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Patient-paciente-somente-cns : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Practitioner-profissional-enfermeira-nome-social : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Practitioner-profissional-gestor-inativo : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Practitioner-profissional-medico : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/PractitionerRole-vinculo-enfermeira-agenda-dsei : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/PractitionerRole-vinculo-gestor-encerrado : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/PractitionerRole-vinculo-medico-ubs : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/RelatedPerson-responsavel-legal-mae : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/RelatedPerson-responsavel-legal-pai : 0 / 0 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Schedule-agenda-colposcopia : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Schedule-agenda-grupo-terapeutico : 0 / 1 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Schedule-agenda-profissional : 0 / 1 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Schedule-bloqueio-agenda : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/ServiceRequest-solicitacao-teleinterconsulta : 0 / 1 / 2
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Slot-horario-bloqueio-feriado : 0 / 0 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Slot-horario-grupo-terapeutico : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Slot-horario-livre : 0 / 1 / 1
+ /home/runner/work/mangara-ig/mangara-ig/input/examples/Slot-horario-ocupado : 0 / 1 / 1
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has a script or program in sub-folders: pacotes-fhir/instalar.sh. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+ERROR: ImplementationGuide: The IG's repository has 10 scripts or programs in its root folder (/home/runner/work/mangara-ig/mangara-ig): _build.bat, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, build-and-publish.bat, build.bat, publish.bat. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/runner/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Patient/paciente-crianca-contatos.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource RelatedPerson/responsavel-legal-mae.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource RelatedPerson/responsavel-legal-pai.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 177
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 8
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 12
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 20
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 16
+WARNING: /home/runner/work/mangara-ig/mangara-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 12
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/CodeSystem-HSL-Servicos.json ==
+WARNING: Resource: The resource CodeSystem/HSL-Servicos should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-Mangara-Marcadores.json ==
+WARNING: Resource: The resource CodeSystem/Mangara-Marcadores should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-Mangara-Projetos.json ==
+WARNING: Resource: The resource CodeSystem/Mangara-Projetos should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-Mangara-TipoMarcador.json ==
+WARNING: Resource: The resource CodeSystem/Mangara-TipoMarcador should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-conduta-teleinterconsulta.json ==
+WARNING: Resource: The resource CodeSystem/conduta-teleinterconsulta should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-motivo-cancelamento-agendamento.json ==
+WARNING: Resource: The resource CodeSystem/motivo-cancelamento-agendamento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-tipo-participante.json ==
+WARNING: Resource: The resource CodeSystem/tipo-participante should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ImplementationGuide-org.mangaradigital.fhir.mangara.json ==
+INFORMATION: Resource: The resource ImplementationGuide/org.mangaradigital.fhir.mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-FlagAuthorOrganization.json ==
+INFORMATION: Resource: The resource StructureDefinition/FlagAuthorOrganization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-appointment-mangara.json ==
+INFORMATION: StructureDefinition.snapshot.element[34].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0276 to 3.0.0 from choices of 2.0.0 (hl7.terminology#5.5.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: StructureDefinition.differential.element[12].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0276 to 3.0.0 from choices of 2.0.0 (hl7.terminology#5.5.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: StructureDefinition/appointment-mangara: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: Resource: The resource StructureDefinition/appointment-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-duracao-consulta-mangara.json ==
+INFORMATION: Resource: The resource StructureDefinition/duracao-consulta-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-encounter-mangara.json ==
+INFORMATION: StructureDefinition.snapshot.element[22].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v3-ActEncounterCode to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#5.0.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: StructureDefinition.snapshot.element[61].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0092 to 3.0.0 from choices of 2.0.0 (hl7.terminology#5.5.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+WARNING: StructureDefinition/encounter-mangara: StructureDefinition.snapshot.element[17].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Encounter.class
+WARNING: StructureDefinition/encounter-mangara: StructureDefinition.snapshot.element[44].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Encounter.reasonCode
+INFORMATION: Resource: The resource StructureDefinition/encounter-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-flag-mangara.json ==
+INFORMATION: Resource: The resource StructureDefinition/flag-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-healthcareservice-mangara.json ==
+INFORMATION: Resource: The resource StructureDefinition/healthcareservice-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-location-mangara.json ==
+INFORMATION: StructureDefinition.snapshot.element[19].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0116 to 3.0.0 from choices of 2.0.0 (hl7.terminology#5.5.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: Resource: The resource StructureDefinition/location-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-nps-flag-auto-expired.json ==
+INFORMATION: Resource: The resource StructureDefinition/nps-flag-auto-expired could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-organization-mangara.json ==
+INFORMATION: Resource: The resource StructureDefinition/organization-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-patient-mangara.json ==
+INFORMATION: StructureDefinition.snapshot.element[8].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-birthPlace to 5.4.1 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (hl7.fhir.uv.extensions.r4#5.4.1)
+INFORMATION: Resource: The resource StructureDefinition/patient-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-practitioner-mangara.json ==
+WARNING: StructureDefinition/practitioner-mangara: StructureDefinition.snapshot.element[260].short: value should not start or finish with whitespace ' Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas'
+INFORMATION: StructureDefinition/practitioner-mangara: StructureDefinition.snapshot.element[9].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+WARNING: StructureDefinition/practitioner-mangara: StructureDefinition.snapshot.element[78].binding: The definition for the element 'Practitioner.identifier.system' binds to the value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRCRM' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/practitioner-mangara: StructureDefinition.snapshot.element[104].binding: The definition for the element 'Practitioner.identifier.system' binds to the value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRCRF' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/practitioner-mangara: StructureDefinition.snapshot.element[130].binding: The definition for the element 'Practitioner.identifier.system' binds to the value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRCRO' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/practitioner-mangara: StructureDefinition.snapshot.element[156].binding: The definition for the element 'Practitioner.identifier.system' binds to the value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRCOREN' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/practitioner-mangara: StructureDefinition.snapshot.element[182].binding: The definition for the element 'Practitioner.identifier.system' binds to the value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BROutrosProfissionais' which is experimental, but this structure is not labeled as experimental
+INFORMATION: Resource: The resource StructureDefinition/practitioner-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-practitioner-role-mangara.json ==
+INFORMATION: Resource: The resource StructureDefinition/practitioner-role-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-schedule-mangara.json ==
+INFORMATION: Resource: The resource StructureDefinition/schedule-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-slot-mangara.json ==
+INFORMATION: StructureDefinition.snapshot.element[24].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0276 to 3.0.0 from choices of 2.0.0 (hl7.terminology#5.5.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: StructureDefinition.differential.element[7].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0276 to 3.0.0 from choices of 2.0.0 (hl7.terminology#5.5.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: Resource: The resource StructureDefinition/slot-mangara could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-conduta-atendimento-mangara.json ==
+WARNING: Resource: The resource ValueSet/conduta-atendimento-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'conduta-atendimento-mangara'): Unable to expand included value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRMotivoDesfecho': Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known (and Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known)
+
+
+== fsh-generated/resources/ValueSet-marcadores-mangara.json ==
+WARNING: Resource: The resource ValueSet/marcadores-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-motivo-cancelamento-agendamento.json ==
+WARNING: Resource: The resource ValueSet/motivo-cancelamento-agendamento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-participante-agendamento-mangara.json ==
+INFORMATION: ValueSet/participante-agendamento-mangara: ValueSet.compose.include[0].concept[0]: Resolved system https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante (v1.1.0), but the definition doesn't include any codes, so the code has not been validated
+WARNING: Resource: The resource ValueSet/participante-agendamento-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'participante-agendamento-mangara'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante' could not be found, so the value set cannot be expanded
+
+
+== fsh-generated/resources/ValueSet-participante-atendimento-mangara.json ==
+WARNING: Resource: The resource ValueSet/participante-atendimento-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'participante-atendimento-mangara'): Unable to expand included value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRResponsabilidadeParticipante': Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known (and Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known)
+
+
+== fsh-generated/resources/ValueSet-projetos-mangara.json ==
+WARNING: Resource: The resource ValueSet/projetos-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-servico-atendimento-mangara.json ==
+WARNING: Resource: The resource ValueSet/servico-atendimento-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'servico-atendimento-mangara'): Unable to expand included value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRServicoEspecializado': Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known (and Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known)
+
+
+== fsh-generated/resources/ValueSet-servicos-mangara.json ==
+WARNING: Resource: The resource ValueSet/servicos-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-subtipo-estabelecimento-mangara.json ==
+WARNING: ValueSet/subtipo-estabelecimento-mangara: ValueSet.compose.include[0].system: No definition could be found for URL value 'https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento'
+INFORMATION: ValueSet/subtipo-estabelecimento-mangara: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento' is not known, and no terminology service supports it
+WARNING: Resource: The resource ValueSet/subtipo-estabelecimento-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'subtipo-estabelecimento-mangara'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento' could not be found, so the value set cannot be expanded
+
+
+== fsh-generated/resources/ValueSet-tipo-atendimento-mangara.json ==
+WARNING: Resource: The resource ValueSet/tipo-atendimento-mangara should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: ValueSet.where(id = 'tipo-atendimento-mangara'): Unable to expand included value set 'https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeTelessaude': Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known (and Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude' version 'HEAD' could not be found, so the value set cannot be expanded. No versions of this code system are known)
+
+
+== input/examples/Appointment-agendamento-cancelado.json ==
+WARNING: Appointment/agendamento-cancelado: Appointment.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-cancelado: Appointment.participant[1].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-cancelado: Appointment.participant[2].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-cancelado: Appointment.participant[3].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante' could not be found, so the code cannot be validated
+
+
+== input/examples/Appointment-agendamento-grupo-terapeutico.json ==
+WARNING: Appointment/agendamento-grupo-terapeutico: Appointment.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+
+
+== input/examples/Appointment-agendamento-teleinterconsulta.json ==
+WARNING: Appointment/agendamento-teleinterconsulta: Appointment.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-teleinterconsulta: Appointment.reasonCode[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-teleinterconsulta: Appointment.participant[1].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-teleinterconsulta: Appointment.participant[2].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-teleinterconsulta: Appointment.participant[3].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-teleinterconsulta: Appointment.participant[4].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Appointment/agendamento-teleinterconsulta: Appointment.participant[5].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante' could not be found, so the code cannot be validated
+
+
+== input/examples/Encounter-atendimento-grupo-participante.json ==
+WARNING: Encounter/atendimento-grupo-participante: Encounter.class.system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' version 'HEAD' could not be found, so the code cannot be validated. No versions of this code system are known
+WARNING: Encounter/atendimento-grupo-participante: Encounter.class.system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+INFORMATION: Encounter/atendimento-grupo-participante: Encounter.class: The code provided (https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial#05) is not in the value set 'BR Modalidade Assistencial' (https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial|1.1.0) specified in an additional binding, and a code is recommended to come from this value set
+WARNING: Encounter/atendimento-grupo-participante: Encounter.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-grupo-participante: Encounter.priority.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-grupo-participante: Encounter.hospitalization.admitSource.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-grupo-participante: Encounter.hospitalization.dischargeDisposition.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho' could not be found, so the code cannot be validated
+
+
+== input/examples/Encounter-atendimento-grupo-sessao.json ==
+WARNING: Encounter/atendimento-grupo-sessao: Encounter.class.system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' version 'HEAD' could not be found, so the code cannot be validated. No versions of this code system are known
+WARNING: Encounter/atendimento-grupo-sessao: Encounter.class.system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+INFORMATION: Encounter/atendimento-grupo-sessao: Encounter.class: The code provided (https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial#05) is not in the value set 'BR Modalidade Assistencial' (https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial|1.1.0) specified in an additional binding, and a code is recommended to come from this value set
+WARNING: Encounter/atendimento-grupo-sessao: Encounter.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-grupo-sessao: Encounter.priority.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-grupo-sessao: Encounter.participant[0].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-grupo-sessao: Encounter.hospitalization.admitSource.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-grupo-sessao: Encounter.hospitalization.dischargeDisposition.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho' could not be found, so the code cannot be validated
+
+
+== input/examples/Encounter-atendimento-teleinterconsulta.json ==
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.class.system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' version 'HEAD' could not be found, so the code cannot be validated. No versions of this code system are known
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.class.system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+INFORMATION: Encounter/atendimento-teleinterconsulta: Encounter.class: The code provided (https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial#07) is not in the value set 'BR Modalidade Assistencial' (https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial|1.1.0) specified in an additional binding, and a code is recommended to come from this value set
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.priority.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.participant[0].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.participant[1].type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.reasonCode[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2' could not be found, so the code cannot be validated
+WARNING: Encounter/atendimento-teleinterconsulta: Encounter.hospitalization.admitSource.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia' could not be found, so the code cannot be validated
+
+
+== input/examples/Flag-marcador-grupo-terapeutico.json ==
+INFORMATION: Flag/marcador-grupo-terapeutico: Flag.identifier[0]: This element does not match any known slice defined in the profile https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara|0.1.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Flag/marcador-grupo-terapeutico: Flag.identifier[1].system: No definition could be found for URL value 'https://mangara.hsl.org.br/fhir/sid/group-number'
+
+
+== input/examples/Flag-marcador-nps-expirada.json ==
+INFORMATION: Flag/marcador-nps-expirada: Flag.identifier[0]: This element does not match any known slice defined in the profile https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara|0.1.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Flag/marcador-nps-expirada: Flag.identifier[1].system: No definition could be found for URL value 'https://mangara.hsl.org.br/fhir/sid/nps-token'
+
+
+== input/examples/Flag-marcador-triagem-apost.json ==
+INFORMATION: Flag/marcador-triagem-apost: Flag.identifier[0]: This element does not match any known slice defined in the profile https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara|0.1.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== input/examples/Group-grupo-terapeutico.json ==
+
+
+== input/examples/HealthcareService-servico-colposcopia.json ==
+WARNING: HealthcareService/servico-colposcopia: HealthcareService.category[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+WARNING: HealthcareService/servico-colposcopia: HealthcareService.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTabelaSUS' could not be found, so the code cannot be validated
+
+
+== input/examples/HealthcareService-servico-grupo-terapeutico.json ==
+WARNING: HealthcareService/servico-grupo-terapeutico: HealthcareService.category[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+WARNING: HealthcareService/servico-grupo-terapeutico: HealthcareService.specialty[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO' could not be found, so the code cannot be validated
+
+
+== input/examples/HealthcareService-servico-teleinterconsulta.json ==
+WARNING: HealthcareService/servico-teleinterconsulta: HealthcareService.category[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+
+
+== input/examples/Location-local-dsei.json ==
+WARNING: Location/local-dsei: Location.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado' could not be found, so the code cannot be validated
+
+
+== input/examples/Location-local-polo-base.json ==
+WARNING: Location/local-polo-base: Location.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado' could not be found, so the code cannot be validated
+
+
+== input/examples/Location-local-ubs.json ==
+
+
+== input/examples/Location-local-ubsi.json ==
+
+
+== input/examples/Organization-organizacao-dsei.json ==
+WARNING: Organization/organizacao-dsei: Organization.extension[0].value.ofType(CodeableConcept): ValueSet 'https://terminologia.saude.gov.br/fhir/ValueSet/SubtipoEstabelecimento' not found
+WARNING: Organization/organizacao-dsei: Organization.extension[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento' could not be found, so the code cannot be validated
+WARNING: Organization/organizacao-dsei: Organization.identifier[1].system: No definition could be found for URL value 'https://saude.gov.br/fhir/sid/dsei'
+WARNING: Organization/organizacao-dsei: Organization.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude' could not be found, so the code cannot be validated
+
+
+== input/examples/Organization-organizacao-polo-base.json ==
+WARNING: Organization/organizacao-polo-base: Organization.extension[0].value.ofType(CodeableConcept): ValueSet 'https://terminologia.saude.gov.br/fhir/ValueSet/SubtipoEstabelecimento' not found
+WARNING: Organization/organizacao-polo-base: Organization.extension[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento' could not be found, so the code cannot be validated
+WARNING: Organization/organizacao-polo-base: Organization.identifier[1].system: No definition could be found for URL value 'https://saude.gov.br/fhir/sid/polo-base'
+WARNING: Organization/organizacao-polo-base: Organization.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude' could not be found, so the code cannot be validated
+
+
+== input/examples/Organization-organizacao-ubs.json ==
+WARNING: Organization/organizacao-ubs: Organization.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude' could not be found, so the code cannot be validated
+
+
+== input/examples/Organization-organizacao-ubsi.json ==
+WARNING: Organization/organizacao-ubsi: Organization.type[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude' could not be found, so the code cannot be validated
+
+
+== input/examples/Patient-paciente-cpf-cns.json ==
+INFORMATION: Patient/paciente-cpf-cns: Patient.extension[1]: The extension http://hl7.org/fhir/StructureDefinition/patient-genderIdentity|5.4.1 is deprecated with the note: 'This extension has been replaced by the profiles and extensions defined in the "Gender Harmony Guide" (https://hl7.org/xprod/ig/uv/gender-harmony/)'
+WARNING: Patient/paciente-cpf-cns: Patient.extension[1].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero' could not be found, so the code cannot be validated
+ERROR: Patient/paciente-cpf-cns: Patient.extension[1].value.ofType(CodeableConcept): None of the codings provided are in the value set 'BR Identidade Genero' (https://terminologia.saude.gov.br/fhir/ValueSet/BRIdentidadeGenero|1.1.0), and a coding from this value set is required) (codes = https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero#homem-cisgenero)
+WARNING: Patient/paciente-cpf-cns: Patient.extension[2].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRRacaCor' could not be found, so the code cannot be validated
+
+
+== input/examples/Patient-paciente-crianca-contatos.json ==
+WARNING: Patient/paciente-crianca-contatos: Patient.extension[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRRacaCor' could not be found, so the code cannot be validated
+
+
+== input/examples/Patient-paciente-desativado-duplicidade.json ==
+
+
+== input/examples/Patient-paciente-estrangeiro.json ==
+
+
+== input/examples/Patient-paciente-indigena-aldeia.json ==
+WARNING: Patient/paciente-indigena-aldeia: Patient.extension[1].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BREtniaIndigena' could not be found, so the code cannot be validated
+WARNING: Patient/paciente-indigena-aldeia: Patient.extension[2].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRRacaCor' could not be found, so the code cannot be validated
+WARNING: Patient/paciente-indigena-aldeia: Patient.extension[3].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero' could not be found, so the code cannot be validated
+ERROR: Patient/paciente-indigena-aldeia: Patient.extension[3].value.ofType(CodeableConcept): None of the codings provided are in the value set 'BR Identidade Genero' (https://terminologia.saude.gov.br/fhir/ValueSet/BRIdentidadeGenero|1.1.0), and a coding from this value set is required) (codes = https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero#mulher-cisgenero)
+WARNING: Patient/paciente-indigena-aldeia: Patient.address[0].extension[0].value.ofType(CodeableConcept): ValueSet 'https://terminologia.saude.gov.br/fhir/ValueSet/BRAldeia' not found
+WARNING: Patient/paciente-indigena-aldeia: Patient.address[0].extension[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRAldeia' could not be found, so the code cannot be validated
+
+
+== input/examples/Patient-paciente-portal-nome-social.json ==
+WARNING: Patient/paciente-portal-nome-social: Patient.extension[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRRacaCor' could not be found, so the code cannot be validated
+WARNING: Patient/paciente-portal-nome-social: Patient.extension[1].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero' could not be found, so the code cannot be validated
+ERROR: Patient/paciente-portal-nome-social: Patient.extension[1].value.ofType(CodeableConcept): None of the codings provided are in the value set 'BR Identidade Genero' (https://terminologia.saude.gov.br/fhir/ValueSet/BRIdentidadeGenero|1.1.0), and a coding from this value set is required) (codes = https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero#mulher-cisgenero)
+
+
+== input/examples/Patient-paciente-somente-cns.json ==
+
+
+== input/examples/Practitioner-profissional-enfermeira-nome-social.json ==
+WARNING: Practitioner/profissional-enfermeira-nome-social: Practitioner.qualification[0].code.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO' could not be found, so the code cannot be validated
+
+
+== input/examples/Practitioner-profissional-gestor-inativo.json ==
+WARNING: Practitioner/profissional-gestor-inativo: Practitioner.qualification[0].code.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO' could not be found, so the code cannot be validated
+
+
+== input/examples/Practitioner-profissional-medico.json ==
+WARNING: Practitioner/profissional-medico: Practitioner.qualification[0].code.coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO' could not be found, so the code cannot be validated
+
+
+== input/examples/PractitionerRole-vinculo-enfermeira-agenda-dsei.json ==
+WARNING: PractitionerRole/vinculo-enfermeira-agenda-dsei: PractitionerRole.code[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO' could not be found, so the code cannot be validated
+
+
+== input/examples/PractitionerRole-vinculo-gestor-encerrado.json ==
+WARNING: PractitionerRole/vinculo-gestor-encerrado: PractitionerRole.code[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO' could not be found, so the code cannot be validated
+
+
+== input/examples/PractitionerRole-vinculo-medico-ubs.json ==
+WARNING: PractitionerRole/vinculo-medico-ubs: PractitionerRole.code[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO' could not be found, so the code cannot be validated
+
+
+== input/examples/RelatedPerson-responsavel-legal-mae.json ==
+INFORMATION: RelatedPerson/responsavel-legal-mae: RelatedPerson.relationship[0]: None of the codings provided are in the value set 'Patient relationship type' (http://hl7.org/fhir/ValueSet/relatedperson-relationshiptype|4.0.1), and a coding is recommended to come from this value set (codes = http://terminology.hl7.org/CodeSystem/v3-RoleCode#GUARD)
+
+
+== input/examples/RelatedPerson-responsavel-legal-pai.json ==
+INFORMATION: RelatedPerson/responsavel-legal-pai: RelatedPerson.relationship[0]: None of the codings provided are in the value set 'Patient relationship type' (http://hl7.org/fhir/ValueSet/relatedperson-relationshiptype|4.0.1), and a coding is recommended to come from this value set (codes = http://terminology.hl7.org/CodeSystem/v3-RoleCode#GUARD)
+
+
+== input/examples/Schedule-agenda-colposcopia.json ==
+
+
+== input/examples/Schedule-agenda-grupo-terapeutico.json ==
+WARNING: Schedule/agenda-grupo-terapeutico: Schedule.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+INFORMATION: Schedule/agenda-grupo-terapeutico: Schedule.serviceType[0]: Reference to draft CodeSystem https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos|0.1.0
+
+
+== input/examples/Schedule-agenda-profissional.json ==
+WARNING: Schedule/agenda-profissional: Schedule.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+INFORMATION: Schedule/agenda-profissional: Schedule.serviceType[0]: Reference to draft CodeSystem https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos|0.1.0
+
+
+== input/examples/Schedule-bloqueio-agenda.json ==
+
+
+== input/examples/ServiceRequest-solicitacao-teleinterconsulta.json ==
+INFORMATION: ServiceRequest/solicitacao-teleinterconsulta: ServiceRequest.code: Reference to draft CodeSystem https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos|0.1.0
+WARNING: ServiceRequest/solicitacao-teleinterconsulta: ServiceRequest.reasonCode[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2' could not be found, so the code cannot be validated
+
+
+== input/examples/Slot-horario-bloqueio-feriado.json ==
+
+
+== input/examples/Slot-horario-grupo-terapeutico.json ==
+WARNING: Slot/horario-grupo-terapeutico: Slot.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+
+
+== input/examples/Slot-horario-livre.json ==
+WARNING: Slot/horario-livre: Slot.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+
+
+== input/examples/Slot-horario-ocupado.json ==
+WARNING: Slot/horario-ocupado: Slot.serviceCategory[0].coding[0].system: A definition for CodeSystem 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial' could not be found, so the code cannot be validated
+
+

@@ -1,0 +1,299 @@
+{
+  "codeSystems" : [{
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0276",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSAppointmentReasonCodes",
+    "title" : "hl7VS-appointmentReasonCodes",
+    "description" : "Value Set of codes that describe the kind of appointment or the reason why an appointment has been scheduled.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0276"],
+    "oids" : ["2.16.840.1.113883.21.181"],
+    "sources" : ["2.16.840.1.113883.21.181"],
+    "uses" : {
+    },
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/conduta-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CondutaAtendimentoMangaraVS",
+    "title" : "Conduta do Atendimento Mangará",
+    "description" : "Conduta ao final do atendimento: o motivo de desfecho nacional (`BRMotivoDesfecho`), a conduta da teleconsultoria (`BRCondutaTeleconsultoria`) e a conduta da teleinterconsulta.",
+    "systems" : ["https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCondutaTeleconsultoria"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/marcadores-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MarcadoresMangaraVS",
+    "title" : "Marcadores Mangará",
+    "description" : "Marcadores de questionário, elegibilidade, pesquisa de satisfação e registro administrativo, para `Flag.code`. Os marcadores de serviço usam o catálogo Serviços Mangará (`https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos`).",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/motivo-cancelamento-agendamento",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CancelamentoAgendamentoMangaraVS",
+    "title" : "Motivo do Cancelamento do Agendamento",
+    "description" : "Todos os códigos do CodeSystem Motivo do Cancelamento do Agendamento (`ReasonAusenciaTele`).",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"],
+    "uses" : {
+    },
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ParticipanteAgendamentoMangaraVS",
+    "title" : "Papel do Participante do Agendamento Mangará",
+    "description" : "Papel do participante no agendamento: `PCT` (paciente) do `BRTipoParticipante`, os papéis de profissional do `BRResponsabilidadeParticipante` e os do CodeSystem Tipo de Participante Mangará.",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante"],
+    "uses" : {
+    },
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/participante-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ParticipanteAtendimentoMangaraVS",
+    "title" : "Papel do Participante do Atendimento Mangará",
+    "description" : "Papel do profissional no atendimento: os códigos nacionais (`BRResponsabilidadeParticipante`) e os do CodeSystem Tipo de Participante Mangará.",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/projetos-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ProjetosMangaraVS",
+    "title" : "Projetos Mangará",
+    "description" : "Projetos do Mangará Digital, para `Flag.category`.",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"],
+    "uses" : {
+    },
+    "StructureDefinition-flag-mangara.html" : "Marcador Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/servico-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ServicoAtendimentoMangaraVS",
+    "title" : "Serviço do Atendimento Mangará",
+    "description" : "Serviço do atendimento: o catálogo de serviços Mangará e os serviços especializados nacionais (`BRServicoEspecializado`).",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado",
+    "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ServicosMangaraVS",
+    "title" : "Serviços Mangará",
+    "description" : "Todos os códigos do CodeSystem Serviços Mangará (`HSL_Servicos`).",
+    "systems" : ["https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará",
+    "ValueSet-servico-atendimento-mangara.html" : "Serviço do Atendimento Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/subtipo-estabelecimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SubtipoEstabelecimentoMangara",
+    "title" : "Subtipo de Estabelecimento Mangará",
+    "description" : "Subtipos de estabelecimento usados no Mangará Digital: o Distrito Sanitário Especial Indígena e o Polo-base, do CodeSystem nacional SubtipoEstabelecimento.",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento"],
+    "uses" : {
+    },
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará"
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "TipoAtendimentoMangaraVS",
+    "title" : "Modalidade do Atendimento Mangará",
+    "description" : "Modalidade do atendimento: as modalidades de telessaúde (`BRModalidadeTelessaude`) e os tipos de atendimento prestado (`BRAtendimentoPrestado`).",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude",
+    "https://terminologia.saude.gov.br/fhir/CodeSystem/BRAtendimentoPrestado"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRAtendimentoPrestado",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRAtendimentoPrestado",
+    "title" : "BR Atendimento Prestado",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRAtendimentoPrestado"],
+    "uses" : {
+    },
+    "ValueSet-tipo-atendimento-mangara.html" : "Modalidade do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCIAP2",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRCIAP2",
+    "title" : "BRCIAP 2",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCaraterAtendimento",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRCaraterAtendimento",
+    "title" : "BR Carater Atendimento",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCondutaTeleconsultoria",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRCondutaTeleconsultoria",
+    "title" : "BRCondutaTeleconsultoria",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCondutaTeleconsultoria"],
+    "uses" : {
+    },
+    "ValueSet-conduta-atendimento-mangara.html" : "Conduta do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeAssistencial",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRModalidadeAssistencial",
+    "title" : "BR Modalidade Assistencial",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"],
+    "uses" : {
+    },
+    "StructureDefinition-healthcareservice-mangara.html" : "Serviço de Saúde Mangará",
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará",
+    "StructureDefinition-slot-mangara.html" : "Horário de Agenda Mangará",
+    "StructureDefinition-appointment-mangara.html" : "Agendamento Mangará",
+    "StructureDefinition-schedule-mangara.html" : "Agenda Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeTelessaude",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRModalidadeTelessaude",
+    "title" : "BRModalidadeTelessaude",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude"],
+    "uses" : {
+    },
+    "ValueSet-tipo-atendimento-mangara.html" : "Modalidade do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRMotivoDesfecho",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRMotivoDesfecho",
+    "title" : "BR Motivo Desfecho",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho"],
+    "uses" : {
+    },
+    "ValueSet-conduta-atendimento-mangara.html" : "Conduta do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BROcupacao",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BROcupacao",
+    "title" : "BR Ocupacao",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"],
+    "uses" : {
+    },
+    "StructureDefinition-schedule-mangara.html" : "Agenda Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRProcedencia",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRProcedencia",
+    "title" : "BR Procedencia",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia"],
+    "uses" : {
+    },
+    "StructureDefinition-encounter-mangara.html" : "Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRResponsabilidadeParticipante",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRResponsabilidadeParticipante",
+    "title" : "BR Responsabilidade Participante",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"],
+    "uses" : {
+    },
+    "ValueSet-participante-atendimento-mangara.html" : "Papel do Participante do Atendimento Mangará",
+    "ValueSet-participante-agendamento-mangara.html" : "Papel do Participante do Agendamento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRServicoEspecializado",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRServicoEspecializado",
+    "title" : "BR Servico Especializado",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRServicoEspecializado"],
+    "uses" : {
+    },
+    "StructureDefinition-location-mangara.html" : "Local Mangará",
+    "ValueSet-servico-atendimento-mangara.html" : "Serviço do Atendimento Mangará"
+  },
+  {
+    "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRTipoEstabelecimentoSaude",
+    "version" : "1.1.0",
+    "status" : "active",
+    "name" : "BRTipoEstabelecimentoSaude",
+    "title" : "BR Tipo Estabelecimento Saude",
+    "description" : "",
+    "systems" : ["https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude"],
+    "uses" : {
+    },
+    "StructureDefinition-organization-mangara.html" : "Organização Mangará"
+  }]
+}

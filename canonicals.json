@@ -1,0 +1,229 @@
+[{
+  "id" : "grupo-terapeutico",
+  "type" : "Group",
+  "name" : "Grupo terapêutico de quarta-feira"
+},
+{
+  "id" : "HSL-Servicos",
+  "type" : "CodeSystem",
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos",
+  "version" : "0.1.0",
+  "name" : "HSL_Servicos"
+},
+{
+  "id" : "Mangara-Marcadores",
+  "type" : "CodeSystem",
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores",
+  "version" : "0.1.0",
+  "name" : "Mangara_Marcadores"
+},
+{
+  "id" : "Mangara-Projetos",
+  "type" : "CodeSystem",
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos",
+  "version" : "0.1.0",
+  "name" : "Mangara_Projetos"
+},
+{
+  "id" : "Mangara-TipoMarcador",
+  "type" : "CodeSystem",
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador",
+  "version" : "0.1.0",
+  "name" : "Mangara_TipoMarcador"
+},
+{
+  "id" : "motivo-cancelamento-agendamento",
+  "type" : "CodeSystem",
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele",
+  "version" : "0.1.0",
+  "name" : "ReasonAusenciaTele"
+},
+{
+  "id" : "tipo-participante",
+  "type" : "CodeSystem",
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante",
+  "version" : "0.1.0",
+  "name" : "TipoParticipante"
+},
+{
+  "id" : "FlagAuthorOrganization",
+  "type" : "StructureDefinition",
+  "url" : "https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization",
+  "version" : "0.1.0",
+  "name" : "FlagAuthorOrganization"
+},
+{
+  "id" : "nps-flag-auto-expired",
+  "type" : "StructureDefinition",
+  "url" : "https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired",
+  "version" : "0.1.0",
+  "name" : "NpsExpiradaAutomaticamente"
+},
+{
+  "id" : "conduta-teleinterconsulta",
+  "type" : "CodeSystem",
+  "url" : "https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta",
+  "version" : "0.1.0",
+  "name" : "CondutaTeleinterconsultaMangara"
+},
+{
+  "id" : "org.mangaradigital.fhir.mangara",
+  "type" : "ImplementationGuide",
+  "url" : "https://mangaradigital.org/fhir/mangara/ImplementationGuide/org.mangaradigital.fhir.mangara",
+  "version" : "0.1.0",
+  "name" : "MangaraIG"
+},
+{
+  "id" : "appointment-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara",
+  "version" : "0.1.0",
+  "name" : "AppointmentMangara"
+},
+{
+  "id" : "duracao-consulta-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/duracao-consulta-mangara",
+  "version" : "0.1.0",
+  "name" : "DuracaoConsultaMangara"
+},
+{
+  "id" : "encounter-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara",
+  "version" : "0.1.0",
+  "name" : "EncounterMangara"
+},
+{
+  "id" : "flag-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara",
+  "version" : "0.1.0",
+  "name" : "FlagMangara"
+},
+{
+  "id" : "healthcareservice-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara",
+  "version" : "0.1.0",
+  "name" : "HealthcareServiceMangara"
+},
+{
+  "id" : "location-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara",
+  "version" : "0.1.0",
+  "name" : "LocationMangara"
+},
+{
+  "id" : "organization-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara",
+  "version" : "0.1.0",
+  "name" : "OrganizationMangara"
+},
+{
+  "id" : "patient-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara",
+  "version" : "0.1.0",
+  "name" : "PatientMangara"
+},
+{
+  "id" : "practitioner-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara",
+  "version" : "0.1.0",
+  "name" : "PractitionerMangara"
+},
+{
+  "id" : "practitioner-role-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara",
+  "version" : "0.1.0",
+  "name" : "PractitionerRoleMangara"
+},
+{
+  "id" : "schedule-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara",
+  "version" : "0.1.0",
+  "name" : "ScheduleMangara"
+},
+{
+  "id" : "slot-mangara",
+  "type" : "StructureDefinition",
+  "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara",
+  "version" : "0.1.0",
+  "name" : "SlotMangara"
+},
+{
+  "id" : "conduta-atendimento-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/conduta-atendimento-mangara",
+  "version" : "0.1.0",
+  "name" : "CondutaAtendimentoMangaraVS"
+},
+{
+  "id" : "marcadores-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/marcadores-mangara",
+  "version" : "0.1.0",
+  "name" : "MarcadoresMangaraVS"
+},
+{
+  "id" : "motivo-cancelamento-agendamento",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/motivo-cancelamento-agendamento",
+  "version" : "0.1.0",
+  "name" : "CancelamentoAgendamentoMangaraVS"
+},
+{
+  "id" : "participante-agendamento-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara",
+  "version" : "0.1.0",
+  "name" : "ParticipanteAgendamentoMangaraVS"
+},
+{
+  "id" : "participante-atendimento-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/participante-atendimento-mangara",
+  "version" : "0.1.0",
+  "name" : "ParticipanteAtendimentoMangaraVS"
+},
+{
+  "id" : "projetos-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/projetos-mangara",
+  "version" : "0.1.0",
+  "name" : "ProjetosMangaraVS"
+},
+{
+  "id" : "servico-atendimento-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/servico-atendimento-mangara",
+  "version" : "0.1.0",
+  "name" : "ServicoAtendimentoMangaraVS"
+},
+{
+  "id" : "servicos-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara",
+  "version" : "0.1.0",
+  "name" : "ServicosMangaraVS"
+},
+{
+  "id" : "subtipo-estabelecimento-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/subtipo-estabelecimento-mangara",
+  "version" : "0.1.0",
+  "name" : "SubtipoEstabelecimentoMangara"
+},
+{
+  "id" : "tipo-atendimento-mangara",
+  "type" : "ValueSet",
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara",
+  "version" : "0.1.0",
+  "name" : "TipoAtendimentoMangaraVS"
+}]

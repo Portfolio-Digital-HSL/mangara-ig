@@ -1,0 +1,59 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/motivo-cancelamento-agendamento> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "motivo-cancelamento-agendamento"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem motivo-cancelamento-agendamento</b></p><a name=\"motivo-cancelamento-agendamento\"> </a><a name=\"hcmotivo-cancelamento-agendamento\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">AG_INC<a name=\"motivo-cancelamento-agendamento-AG_INC\"> </a></td><td>Agendamento incorreto</td><td>O agendamento foi feito por engano (paciente, serviço, profissional ou horário errado).</td></tr><tr><td style=\"white-space:nowrap\">PROB_TEC<a name=\"motivo-cancelamento-agendamento-PROB_TEC\"> </a></td><td>Problemas Técnicos na Localidade</td><td>Problema técnico no local do paciente ou do profissional impediu o atendimento.</td></tr><tr><td style=\"white-space:nowrap\">OUT_MOT<a name=\"motivo-cancelamento-agendamento-OUT_MOT\"> </a></td><td>Outros motivos</td><td>Outro motivo, descrito em `cancelationReason.text`.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "ReasonAusenciaTele"] ;
+  fhir:CodeSystem.title [ fhir:value "Motivo do Cancelamento do Agendamento"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T10:15:30+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Motivos de cancelamento de um agendamento no Mangará Digital."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "3"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AG_INC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Agendamento incorreto" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O agendamento foi feito por engano (paciente, serviço, profissional ou horário errado)." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PROB_TEC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Problemas Técnicos na Localidade" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Problema técnico no local do paciente ou do profissional impediu o atendimento." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OUT_MOT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Outros motivos" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Outro motivo, descrito em `cancelationReason.text`." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/motivo-cancelamento-agendamento.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

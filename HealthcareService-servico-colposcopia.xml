@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<HealthcareService xmlns="http://hl7.org/fhir">
+  <id value="servico-colposcopia"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Colposcopia oferecida pelo DSEI RIO VERDE no Polo Base e na unidade indígena.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnes"/>
+    <value value="9990010"/>
+  </identifier>
+  <active value="true"/>
+  <providedBy>
+    <reference value="Organization/organizacao-dsei"/>
+    <display value="DSEI RIO VERDE"/>
+  </providedBy>
+  <category>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="07"/>
+      <display value="Ambulatorial Especializada"/>
+    </coding>
+  </category>
+  <type>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRTabelaSUS"/>
+      <code value="0211040029"/>
+      <display value="COLPOSCOPIA"/>
+    </coding>
+  </type>
+  <location>
+    <reference value="Location/local-polo-base"/>
+    <display value="POLO BASE SAO JERONIMO"/>
+  </location>
+  <location>
+    <reference value="Location/local-ubsi"/>
+    <display value="UBSI ALDEIA BOA ESPERANCA"/>
+  </location>
+  <name value="Colposcopia"/>
+</HealthcareService>

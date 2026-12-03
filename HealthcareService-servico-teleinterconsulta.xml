@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<HealthcareService xmlns="http://hl7.org/fhir">
+  <id value="servico-teleinterconsulta"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Teleinterconsulta APOST RAPS oferecida pela UBS CENTRO.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnes"/>
+    <value value="9990045"/>
+  </identifier>
+  <active value="true"/>
+  <providedBy>
+    <reference value="Organization/organizacao-ubs"/>
+    <display value="UBS CENTRO"/>
+  </providedBy>
+  <category>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="07"/>
+      <display value="Ambulatorial Especializada"/>
+    </coding>
+  </category>
+  <type>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="TELEICRAPS"/>
+      <display value="Teleinterconsulta APOST RAPS"/>
+    </coding>
+  </type>
+  <name value="Teleinterconsulta APOST RAPS"/>
+  <telecom>
+    <system value="email"/>
+    <value value="telessaude@exemplo.org.br"/>
+    <use value="work"/>
+  </telecom>
+  <appointmentRequired value="false"/>
+</HealthcareService>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Slot xmlns="http://hl7.org/fhir">
+  <id value="horario-grupo-terapeutico"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Vaga ocupada pela sessão semanal do grupo terapêutico em 25/11/2026, das 14:00 às 15:30.</p></div>
+  </text>
+  <serviceCategory>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="05"/>
+      <display value="Atenção Psicossocial"/>
+    </coding>
+  </serviceCategory>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="GRRUTERAP"/>
+      <display value="Grupo Terapêutico"/>
+    </coding>
+  </serviceType>
+  <appointmentType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v2-0276"/>
+      <code value="ROUTINE"/>
+      <display value="Routine appointment - default if not valued"/>
+    </coding>
+  </appointmentType>
+  <schedule>
+    <reference value="Schedule/agenda-grupo-terapeutico"/>
+  </schedule>
+  <status value="busy"/>
+  <start value="2026-11-25T14:00:00-03:00"/>
+  <end value="2026-11-25T15:30:00-03:00"/>
+</Slot>

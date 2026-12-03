@@ -1,0 +1,103 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Appointment/agendamento-grupo-terapeutico> a fhir:Appointment ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "agendamento-grupo-terapeutico"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Sessão de grupo terapêutico atendida, com dois pacientes, a profissional e o seu vínculo.</p></div>"
+  ] ;
+  fhir:Appointment.status [ fhir:value "fulfilled"] ;
+  fhir:Appointment.serviceCategory [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial" ] ;
+       fhir:Coding.code [ fhir:value "05" ] ;
+       fhir:Coding.display [ fhir:value "Atenção Psicossocial" ]
+     ]
+  ] ;
+  fhir:Appointment.serviceType [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+       fhir:Coding.code [ fhir:value "GRRUTERAP" ] ;
+       fhir:Coding.display [ fhir:value "Grupo Terapêutico" ]
+     ]
+  ] ;
+  fhir:Appointment.appointmentType [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0276" ] ;
+       fhir:Coding.code [ fhir:value "ROUTINE" ] ;
+       fhir:Coding.display [ fhir:value "Routine appointment - default if not valued" ]
+     ]
+  ] ;
+  fhir:Appointment.description [ fhir:value "Grupo terapêutico - sessão semanal"] ;
+  fhir:Appointment.start [ fhir:value "2026-11-25T14:00:00-03:00"^^xsd:dateTime] ;
+  fhir:Appointment.end [ fhir:value "2026-11-25T15:30:00-03:00"^^xsd:dateTime] ;
+  fhir:Appointment.minutesDuration [ fhir:value "90"^^xsd:positiveInteger] ;
+  fhir:Appointment.slot [
+     fhir:index 0 ;
+     fhir:link <https://mangaradigital.org/fhir/mangara/Slot/horario-grupo-terapeutico> ;
+     fhir:Reference.reference [ fhir:value "Slot/horario-grupo-terapeutico" ]
+  ] ;
+  fhir:Appointment.created [ fhir:value "2026-11-10T12:00:00Z"^^xsd:dateTime] ;
+  fhir:Appointment.patientInstruction [ fhir:value "https://meet.google.com/klm-nopq-rst"] ;
+  fhir:Appointment.participant [
+     fhir:index 0 ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/HealthcareService/servico-grupo-terapeutico> ;
+       fhir:Reference.reference [ fhir:value "HealthcareService/servico-grupo-terapeutico" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Practitioner/profissional-enfermeira-nome-social> ;
+       fhir:Reference.reference [ fhir:value "Practitioner/profissional-enfermeira-nome-social" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-enfermeira-agenda-dsei> ;
+       fhir:Reference.reference [ fhir:value "PractitionerRole/vinculo-enfermeira-agenda-dsei" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 3 ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-portal-nome-social> ;
+       fhir:Reference.reference [ fhir:value "Patient/paciente-portal-nome-social" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 4 ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-somente-cns> ;
+       fhir:Reference.reference [ fhir:value "Patient/paciente-somente-cns" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Appointment/agendamento-grupo-terapeutico.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

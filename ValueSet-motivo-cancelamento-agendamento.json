@@ -1,0 +1,29 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "motivo-cancelamento-agendamento",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet motivo-cancelamento-agendamento</b></p><a name=\"motivo-cancelamento-agendamento\"> </a><a name=\"hcmotivo-cancelamento-agendamento\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-motivo-cancelamento-agendamento.html\"><code>https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span></li></ul></div>"
+  },
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/motivo-cancelamento-agendamento",
+  "version" : "0.1.0",
+  "name" : "CancelamentoAgendamentoMangaraVS",
+  "title" : "Motivo do Cancelamento do Agendamento",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-03T10:15:30+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Todos os códigos do CodeSystem Motivo do Cancelamento do Agendamento (`ReasonAusenciaTele`).",
+  "compose" : {
+    "include" : [{
+      "system" : "https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"
+    }]
+  }
+}

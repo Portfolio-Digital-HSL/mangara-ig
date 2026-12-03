@@ -1,0 +1,159 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/HSL-Servicos> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "HSL-Servicos"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem HSL-Servicos</b></p><a name=\"HSL-Servicos\"> </a><a name=\"hcHSL-Servicos\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">APOSTRI<a name=\"HSL-Servicos-APOSTRI\"> </a></td><td>Triagem APOST RAPS</td><td>Triagem inicial do programa APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">APOSTACO<a name=\"HSL-Servicos-APOSTACO\"> </a></td><td>Consulta de Acolhimento APOST RAPS</td><td>Acolhimento do programa APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">INDIBREV<a name=\"HSL-Servicos-INDIBREV\"> </a></td><td>Atendimento Individual Breve</td><td>Consulta individual de terapia ocupacional no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">INDIPSICO<a name=\"HSL-Servicos-INDIPSICO\"> </a></td><td>Atendimento Individual Psicologia</td><td>Consulta individual de psicologia no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">ATENDSS<a name=\"HSL-Servicos-ATENDSS\"> </a></td><td>Atendimento de Serviço Social</td><td>Consulta individual de serviço social no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">MFC<a name=\"HSL-Servicos-MFC\"> </a></td><td>Consulta de Medicina de Família e Comunidade</td><td>Consulta de medicina de família e comunidade no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">PSIQUI<a name=\"HSL-Servicos-PSIQUI\"> </a></td><td>Consulta de Psiquiatria</td><td>Consulta psiquiátrica.</td></tr><tr><td style=\"white-space:nowrap\">ENCERRAMENTO<a name=\"HSL-Servicos-ENCERRAMENTO\"> </a></td><td>Consulta de Encerramento</td><td>Último atendimento do roteiro APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">PSICOEDU<a name=\"HSL-Servicos-PSICOEDU\"> </a></td><td>Grupo Psicoeducativo</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">GRRUTERAP<a name=\"HSL-Servicos-GRRUTERAP\"> </a></td><td>Grupo Terapêutico</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">GRUFAM<a name=\"HSL-Servicos-GRUFAM\"> </a></td><td>Grupo Familiar</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">GRUMOTIV<a name=\"HSL-Servicos-GRUMOTIV\"> </a></td><td>Grupo Motivacional</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">TELCONSRAPS<a name=\"HSL-Servicos-TELCONSRAPS\"> </a></td><td>Teleconsultoria APOST RAPS</td><td>Teleconsultoria do APOST RAPS, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICRAPS<a name=\"HSL-Servicos-TELEICRAPS\"> </a></td><td>Teleinterconsulta APOST RAPS</td><td>Teleinterconsulta do APOST RAPS, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">CICLOSACO<a name=\"HSL-Servicos-CICLOSACO\"> </a></td><td>Consulta de Acolhimento Acolhe Mais</td><td>Acolhimento e triagem do Acolhe Mais.</td></tr><tr><td style=\"white-space:nowrap\">INDCICLOS<a name=\"HSL-Servicos-INDCICLOS\"> </a></td><td>Atendimento Individual Breve Acolhe Mais</td><td>Consulta individual do Acolhe Mais.</td></tr><tr><td style=\"white-space:nowrap\">TELECONSACOLHE<a name=\"HSL-Servicos-TELECONSACOLHE\"> </a></td><td>Teleconsultoria Acolhe Mais</td><td>Teleconsultoria do Acolhe Mais, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICACOLHE<a name=\"HSL-Servicos-TELEICACOLHE\"> </a></td><td>Teleinterconsulta Acolhe Mais</td><td>Teleinterconsulta do Acolhe Mais, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELECONSTELENORDESTE<a name=\"HSL-Servicos-TELECONSTELENORDESTE\"> </a></td><td>Teleconsultoria Telenordeste</td><td>Teleconsultoria do Telenordeste, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICTELENORDESTE<a name=\"HSL-Servicos-TELEICTELENORDESTE\"> </a></td><td>Teleinterconsulta Telenordeste</td><td>Teleinterconsulta do Telenordeste, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELECONSCED<a name=\"HSL-Servicos-TELECONSCED\"> </a></td><td>Teleconsultoria CED</td><td>Teleconsultoria do CED, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICCED<a name=\"HSL-Servicos-TELEICCED\"> </a></td><td>Teleinterconsulta CED</td><td>Teleinterconsulta do CED, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">NAVEGACAO<a name=\"HSL-Servicos-NAVEGACAO\"> </a></td><td>Navegação de Cuidado</td><td>Navegação do cuidado do paciente.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "HSL_Servicos"] ;
+  fhir:CodeSystem.title [ fhir:value "Serviços Mangará"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T10:15:30+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Serviços oferecidos no Mangará Digital: atendimentos e grupos do APOST RAPS e do Acolhe Mais, telessaúde e navegação do cuidado. Usado em `HealthcareService.type` e copiado para o `serviceType` de Schedule, Slot e Appointment."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "23"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "APOSTRI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Triagem APOST RAPS" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Triagem inicial do programa APOST RAPS." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "APOSTACO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Consulta de Acolhimento APOST RAPS" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Acolhimento do programa APOST RAPS." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "INDIBREV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Atendimento Individual Breve" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Consulta individual de terapia ocupacional no APOST RAPS." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "INDIPSICO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Atendimento Individual Psicologia" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Consulta individual de psicologia no APOST RAPS." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ATENDSS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Atendimento de Serviço Social" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Consulta individual de serviço social no APOST RAPS." ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MFC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Consulta de Medicina de Família e Comunidade" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Consulta de medicina de família e comunidade no APOST RAPS." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PSIQUI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Consulta de Psiquiatria" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Consulta psiquiátrica." ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ENCERRAMENTO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Consulta de Encerramento" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Último atendimento do roteiro APOST RAPS." ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PSICOEDU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Grupo Psicoeducativo" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Grupo de vínculo (atendimento coletivo) do APOST RAPS." ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRRUTERAP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Grupo Terapêutico" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Grupo de vínculo (atendimento coletivo) do APOST RAPS." ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRUFAM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Grupo Familiar" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Grupo de vínculo (atendimento coletivo) do APOST RAPS." ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRUMOTIV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Grupo Motivacional" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Grupo de vínculo (atendimento coletivo) do APOST RAPS." ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELCONSRAPS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleconsultoria APOST RAPS" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleconsultoria do APOST RAPS, sem o paciente na chamada." ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELEICRAPS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleinterconsulta APOST RAPS" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleinterconsulta do APOST RAPS, com o paciente na chamada." ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CICLOSACO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Consulta de Acolhimento Acolhe Mais" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Acolhimento e triagem do Acolhe Mais." ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "INDCICLOS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Atendimento Individual Breve Acolhe Mais" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Consulta individual do Acolhe Mais." ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELECONSACOLHE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleconsultoria Acolhe Mais" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleconsultoria do Acolhe Mais, sem o paciente na chamada." ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELEICACOLHE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleinterconsulta Acolhe Mais" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleinterconsulta do Acolhe Mais, com o paciente na chamada." ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELECONSTELENORDESTE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleconsultoria Telenordeste" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleconsultoria do Telenordeste, sem o paciente na chamada." ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELEICTELENORDESTE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleinterconsulta Telenordeste" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleinterconsulta do Telenordeste, com o paciente na chamada." ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELECONSCED" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleconsultoria CED" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleconsultoria do CED, sem o paciente na chamada." ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TELEICCED" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Teleinterconsulta CED" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Teleinterconsulta do CED, com o paciente na chamada." ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NAVEGACAO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Navegação de Cuidado" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Navegação do cuidado do paciente." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/HSL-Servicos.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

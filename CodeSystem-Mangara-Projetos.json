@@ -1,0 +1,47 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "Mangara-Projetos",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem Mangara-Projetos</b></p><a name=\"Mangara-Projetos\"> </a><a name=\"hcMangara-Projetos\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">APOST<a name=\"Mangara-Projetos-APOST\"> </a></td><td>APOST RAPS</td><td>Programa APOST RAPS, de atenção psicossocial.</td></tr><tr><td style=\"white-space:nowrap\">TELENORDESTE<a name=\"Mangara-Projetos-TELENORDESTE\"> </a></td><td>Telenordeste</td><td>Projeto de telessaúde Telenordeste.</td></tr><tr><td style=\"white-space:nowrap\">CED<a name=\"Mangara-Projetos-CED\"> </a></td><td>CED</td><td>Projeto de telessaúde CED.</td></tr><tr><td style=\"white-space:nowrap\">CICLOS<a name=\"Mangara-Projetos-CICLOS\"> </a></td><td>Acolhe Mais</td><td>Projeto Acolhe Mais.</td></tr></table></div>"
+  },
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos",
+  "version" : "0.1.0",
+  "name" : "Mangara_Projetos",
+  "title" : "Projetos Mangará",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-03T10:15:30+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Projetos assistenciais do Mangará Digital. Usado em `Flag.category` para indicar o projeto a que o marcador pertence.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "APOST",
+    "display" : "APOST RAPS",
+    "definition" : "Programa APOST RAPS, de atenção psicossocial."
+  },
+  {
+    "code" : "TELENORDESTE",
+    "display" : "Telenordeste",
+    "definition" : "Projeto de telessaúde Telenordeste."
+  },
+  {
+    "code" : "CED",
+    "display" : "CED",
+    "definition" : "Projeto de telessaúde CED."
+  },
+  {
+    "code" : "CICLOS",
+    "display" : "Acolhe Mais",
+    "definition" : "Projeto Acolhe Mais."
+  }]
+}

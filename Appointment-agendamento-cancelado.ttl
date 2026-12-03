@@ -1,0 +1,134 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Appointment/agendamento-cancelado> a fhir:Appointment ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "agendamento-cancelado"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Teleinterconsulta cancelada por agendamento incorreto, com o código e o texto do motivo; o horário volta a ficar livre.</p></div>"
+  ] ;
+  fhir:Appointment.status [ fhir:value "cancelled"] ;
+  fhir:Appointment.cancelationReason [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele" ] ;
+       fhir:Coding.code [ fhir:value "AG_INC" ] ;
+       fhir:Coding.display [ fhir:value "Agendamento incorreto" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Paciente agendado no horário errado" ]
+  ] ;
+  fhir:Appointment.serviceCategory [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial" ] ;
+       fhir:Coding.code [ fhir:value "07" ] ;
+       fhir:Coding.display [ fhir:value "Ambulatorial Especializada" ]
+     ]
+  ] ;
+  fhir:Appointment.serviceType [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+       fhir:Coding.code [ fhir:value "TELEICRAPS" ] ;
+       fhir:Coding.display [ fhir:value "Teleinterconsulta APOST RAPS" ]
+     ]
+  ] ;
+  fhir:Appointment.appointmentType [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0276" ] ;
+       fhir:Coding.code [ fhir:value "ROUTINE" ] ;
+       fhir:Coding.display [ fhir:value "Routine appointment - default if not valued" ]
+     ]
+  ] ;
+  fhir:Appointment.start [ fhir:value "2026-12-10T08:00:00-03:00"^^xsd:dateTime] ;
+  fhir:Appointment.end [ fhir:value "2026-12-10T08:45:00-03:00"^^xsd:dateTime] ;
+  fhir:Appointment.minutesDuration [ fhir:value "45"^^xsd:positiveInteger] ;
+  fhir:Appointment.slot [
+     fhir:index 0 ;
+     fhir:link <https://mangaradigital.org/fhir/mangara/Slot/horario-livre> ;
+     fhir:Reference.reference [ fhir:value "Slot/horario-livre" ]
+  ] ;
+  fhir:Appointment.created [ fhir:value "2026-11-20T15:05:00Z"^^xsd:dateTime] ;
+  fhir:Appointment.participant [
+     fhir:index 0 ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/HealthcareService/servico-teleinterconsulta> ;
+       fhir:Reference.reference [ fhir:value "HealthcareService/servico-teleinterconsulta" ]
+     ] ;
+     fhir:Appointment.participant.required [ fhir:value "required" ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Appointment.participant.type [
+       fhir:index 0 ;
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante" ] ;
+         fhir:Coding.code [ fhir:value "atendimento" ] ;
+         fhir:Coding.display [ fhir:value "Profissional responsável pelo atendimento clínico Contato Assistencial" ]
+       ]
+     ] ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Practitioner/profissional-medico> ;
+       fhir:Reference.reference [ fhir:value "Practitioner/profissional-medico" ]
+     ] ;
+     fhir:Appointment.participant.required [ fhir:value "required" ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Appointment.participant.type [
+       fhir:index 0 ;
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante" ] ;
+         fhir:Coding.code [ fhir:value "atendimento" ] ;
+         fhir:Coding.display [ fhir:value "Profissional responsável pelo atendimento clínico Contato Assistencial" ]
+       ]
+     ] ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-medico-ubs> ;
+       fhir:Reference.reference [ fhir:value "PractitionerRole/vinculo-medico-ubs" ]
+     ] ;
+     fhir:Appointment.participant.required [ fhir:value "required" ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 3 ;
+     fhir:Appointment.participant.type [
+       fhir:index 0 ;
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante" ] ;
+         fhir:Coding.code [ fhir:value "PCT" ] ;
+         fhir:Coding.display [ fhir:value "Paciente" ]
+       ]
+     ] ;
+     fhir:Appointment.participant.actor [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-indigena-aldeia> ;
+       fhir:Reference.reference [ fhir:value "Patient/paciente-indigena-aldeia" ]
+     ] ;
+     fhir:Appointment.participant.required [ fhir:value "required" ] ;
+     fhir:Appointment.participant.status [ fhir:value "declined" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Appointment/agendamento-cancelado.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Appointment xmlns="http://hl7.org/fhir">
+  <id value="agendamento-teleinterconsulta"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Teleinterconsulta agendada: especialista e profissional solicitante com a paciente, link da sala virtual e motivo codificado em CIAP-2.</p></div>
+  </text>
+  <status value="booked"/>
+  <serviceCategory>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="07"/>
+      <display value="Ambulatorial Especializada"/>
+    </coding>
+  </serviceCategory>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="TELEICRAPS"/>
+      <display value="Teleinterconsulta APOST RAPS"/>
+    </coding>
+  </serviceType>
+  <appointmentType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v2-0276"/>
+      <code value="ROUTINE"/>
+      <display value="Routine appointment - default if not valued"/>
+    </coding>
+  </appointmentType>
+  <reasonCode>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2"/>
+      <code value="P74"/>
+      <display value="Distúrbio ansioso/estado de ansiedade"/>
+    </coding>
+    <text value="Distúrbio ansioso/estado de ansiedade"/>
+  </reasonCode>
+  <description value="Teleinterconsulta de psiquiatria"/>
+  <start value="2026-12-10T08:45:00-03:00"/>
+  <end value="2026-12-10T09:30:00-03:00"/>
+  <minutesDuration value="45"/>
+  <slot>
+    <reference value="Slot/horario-ocupado"/>
+  </slot>
+  <created value="2026-12-01T13:20:00Z"/>
+  <patientInstruction value="https://meet.google.com/abc-defg-hij"/>
+  <basedOn>
+    <reference value="ServiceRequest/solicitacao-teleinterconsulta"/>
+  </basedOn>
+  <participant>
+    <actor>
+      <reference value="HealthcareService/servico-teleinterconsulta"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="atendimento"/>
+        <display value="Profissional responsável pelo atendimento clínico Contato Assistencial"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="Practitioner/profissional-medico"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="atendimento"/>
+        <display value="Profissional responsável pelo atendimento clínico Contato Assistencial"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="PractitionerRole/vinculo-medico-ubs"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="solicitante"/>
+        <display value="Profissional que solicitou o Contato Assistencial"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="Practitioner/profissional-enfermeira-nome-social"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="solicitante"/>
+        <display value="Profissional que solicitou o Contato Assistencial"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="PractitionerRole/vinculo-enfermeira-agenda-dsei"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante"/>
+        <code value="PCT"/>
+        <display value="Paciente"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="Patient/paciente-cpf-cns"/>
+    </actor>
+    <required value="required"/>
+    <status value="needs-action"/>
+  </participant>
+</Appointment>

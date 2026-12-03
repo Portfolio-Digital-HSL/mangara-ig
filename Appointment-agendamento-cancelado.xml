@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Appointment xmlns="http://hl7.org/fhir">
+  <id value="agendamento-cancelado"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Teleinterconsulta cancelada por agendamento incorreto, com o código e o texto do motivo; o horário volta a ficar livre.</p></div>
+  </text>
+  <status value="cancelled"/>
+  <cancelationReason>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"/>
+      <code value="AG_INC"/>
+      <display value="Agendamento incorreto"/>
+    </coding>
+    <text value="Paciente agendado no horário errado"/>
+  </cancelationReason>
+  <serviceCategory>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="07"/>
+      <display value="Ambulatorial Especializada"/>
+    </coding>
+  </serviceCategory>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="TELEICRAPS"/>
+      <display value="Teleinterconsulta APOST RAPS"/>
+    </coding>
+  </serviceType>
+  <appointmentType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v2-0276"/>
+      <code value="ROUTINE"/>
+      <display value="Routine appointment - default if not valued"/>
+    </coding>
+  </appointmentType>
+  <start value="2026-12-10T08:00:00-03:00"/>
+  <end value="2026-12-10T08:45:00-03:00"/>
+  <minutesDuration value="45"/>
+  <slot>
+    <reference value="Slot/horario-livre"/>
+  </slot>
+  <created value="2026-11-20T15:05:00Z"/>
+  <participant>
+    <actor>
+      <reference value="HealthcareService/servico-teleinterconsulta"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="atendimento"/>
+        <display value="Profissional responsável pelo atendimento clínico Contato Assistencial"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="Practitioner/profissional-medico"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="atendimento"/>
+        <display value="Profissional responsável pelo atendimento clínico Contato Assistencial"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="PractitionerRole/vinculo-medico-ubs"/>
+    </actor>
+    <required value="required"/>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante"/>
+        <code value="PCT"/>
+        <display value="Paciente"/>
+      </coding>
+    </type>
+    <actor>
+      <reference value="Patient/paciente-indigena-aldeia"/>
+    </actor>
+    <required value="required"/>
+    <status value="declined"/>
+  </participant>
+</Appointment>

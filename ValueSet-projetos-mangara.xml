@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="projetos-mangara"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet projetos-mangara</b></p><a name="projetos-mangara"> </a><a name="hcprojetos-mangara"> </a><ul><li>Include all codes defined in <a href="CodeSystem-Mangara-Projetos.html"><code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://mangaradigital.org/fhir/mangara/ValueSet/projetos-mangara"/>
+  <version value="0.1.0"/>
+  <name value="ProjetosMangaraVS"/>
+  <title value="Projetos Mangará"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-03T10:15:30+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Projetos do Mangará Digital, para `Flag.category`."/>
+  <compose>
+    <include>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+    </include>
+  </compose>
+</ValueSet>

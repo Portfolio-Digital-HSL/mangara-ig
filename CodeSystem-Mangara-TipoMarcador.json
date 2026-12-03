@@ -1,0 +1,37 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "Mangara-TipoMarcador",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem Mangara-TipoMarcador</b></p><a name=\"Mangara-TipoMarcador\"> </a><a name=\"hcMangara-TipoMarcador\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">NPS<a name=\"Mangara-TipoMarcador-NPS\"> </a></td><td>Pesquisa NPS</td><td>Pesquisa de satisfação (NPS) enviada após o atendimento. Fica ativa enquanto está pendente.</td></tr><tr><td style=\"white-space:nowrap\">MAU-USO-PROJETO<a name=\"Mangara-TipoMarcador-MAU-USO-PROJETO\"> </a></td><td>Mau uso do projeto</td><td>Registro administrativo de uso do projeto fora das suas diretrizes, feito pelo profissional no atendimento.</td></tr></table></div>"
+  },
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador",
+  "version" : "0.1.0",
+  "name" : "Mangara_TipoMarcador",
+  "title" : "Tipos de Marcador Mangará",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-03T10:15:30+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Marcadores de pesquisa de satisfação e de registro administrativo do Mangará Digital. Usado em `Flag.code`.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "NPS",
+    "display" : "Pesquisa NPS",
+    "definition" : "Pesquisa de satisfação (NPS) enviada após o atendimento. Fica ativa enquanto está pendente."
+  },
+  {
+    "code" : "MAU-USO-PROJETO",
+    "display" : "Mau uso do projeto",
+    "definition" : "Registro administrativo de uso do projeto fora das suas diretrizes, feito pelo profissional no atendimento."
+  }]
+}

@@ -1,0 +1,69 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "conduta-teleinterconsulta"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem conduta-teleinterconsulta</b></p><a name=\"conduta-teleinterconsulta\"> </a><a name=\"hcconduta-teleinterconsulta\"> </a><p>This case-sensitive code system <code>https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">retorno-teleinterconsulta<a name=\"conduta-teleinterconsulta-retorno-teleinterconsulta\"> </a></td><td>Retorno para teleinterconsulta com especialista</td><td>O paciente volta para nova teleinterconsulta com o especialista.</td></tr><tr><td style=\"white-space:nowrap\">retorno-referencia<a name=\"conduta-teleinterconsulta-retorno-referencia\"> </a></td><td>Retorno para consulta presencial com profissional de referência</td><td>O paciente segue o cuidado com o profissional de referência que solicitou a teleinterconsulta.</td></tr><tr><td style=\"white-space:nowrap\">encaminhamento-especialista<a name=\"conduta-teleinterconsulta-encaminhamento-especialista\"> </a></td><td>Encaminhamento para consulta presencial com o especialista</td><td>O paciente é encaminhado para consulta presencial com o especialista.</td></tr><tr><td style=\"white-space:nowrap\">transferencia<a name=\"conduta-teleinterconsulta-transferencia\"> </a></td><td>Transferência</td><td>O paciente é transferido para outro serviço.</td></tr><tr><td style=\"white-space:nowrap\">alta<a name=\"conduta-teleinterconsulta-alta\"> </a></td><td>Alta clínica</td><td>Alta do acompanhamento pela teleinterconsulta.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CondutaTeleinterconsultaMangara"] ;
+  fhir:CodeSystem.title [ fhir:value "Conduta da Teleinterconsulta"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T10:15:30+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Conduta definida pelo especialista ao final de uma teleinterconsulta."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "5"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "retorno-teleinterconsulta" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Retorno para teleinterconsulta com especialista" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente volta para nova teleinterconsulta com o especialista." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "retorno-referencia" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Retorno para consulta presencial com profissional de referência" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente segue o cuidado com o profissional de referência que solicitou a teleinterconsulta." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "encaminhamento-especialista" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Encaminhamento para consulta presencial com o especialista" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente é encaminhado para consulta presencial com o especialista." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "transferencia" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Transferência" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente é transferido para outro serviço." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "alta" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alta clínica" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Alta do acompanhamento pela teleinterconsulta." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

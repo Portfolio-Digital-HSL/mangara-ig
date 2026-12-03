@@ -1,0 +1,2718 @@
+{
+  "date" : "Thu, 03 Dec, 2026 10:15:30 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-org.mangaradigital.fhir.mangara.json",
+    "size" : 32483,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 25,
+      "length" : 172
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 127
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 1969
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 45
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 83
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-HSL-Servicos.json",
+    "size" : 4266,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 30,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 41
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 84
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-Mangara-Marcadores.json",
+    "size" : 1670,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 58
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-Mangara-Projetos.json",
+    "size" : 957,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 47
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-Mangara-TipoMarcador.json",
+    "size" : 878,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "scan",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 42
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-conduta-teleinterconsulta.json",
+    "size" : 1447,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 37
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-motivo-cancelamento-agendamento.json",
+    "size" : 982,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 27
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-tipo-participante.json",
+    "size" : 669,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 26
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-FlagAuthorOrganization.json",
+    "size" : 1941,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 25,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 455
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 86
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 567
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2124
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-appointment-mangara.json",
+    "size" : 14600,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 25,
+      "length" : 34
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 38
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 274
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 40
+    },
+    {
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 383
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 189
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 8
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 79,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-duracao-consulta-mangara.json",
+    "size" : 2448,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 25,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 50
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 127
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 31
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-encounter-mangara.json",
+    "size" : 11927,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 25,
+      "length" : 43
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 27
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 249
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 22
+    },
+    {
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 312
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 111
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-flag-mangara.json",
+    "size" : 12562,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 25,
+      "length" : 33
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 224
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 44,
+      "length" : 290
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 76
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-healthcareservice-mangara.json",
+    "size" : 7693,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 25,
+      "length" : 33
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 49
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 178
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 44,
+      "length" : 249
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 82
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-location-mangara.json",
+    "size" : 7751,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 25,
+      "length" : 23
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 19
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 127
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 34
+    },
+    {
+      "activity" : "generate2",
+      "start" : 44,
+      "length" : 223
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 58
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-nps-flag-auto-expired.json",
+    "size" : 1484,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 18
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 73
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 13
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-organization-mangara.json",
+    "size" : 14678,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 65
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 47
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 364
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 58
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 444
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 138
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 11
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-patient-mangara.json",
+    "size" : 12897,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 106
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 58
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 402
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 40,
+      "length" : 40
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 513
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 174
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 11
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 79,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-practitioner-mangara.json",
+    "size" : 15230,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 79
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 96
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 422
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 70
+    },
+    {
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 762
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 232
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 13
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-practitioner-role-mangara.json",
+    "size" : 8192,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 34
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 28
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 126
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 28
+    },
+    {
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 230
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 63
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-schedule-mangara.json",
+    "size" : 8036,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 65
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 84
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 27
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-slot-mangara.json",
+    "size" : 5709,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 81
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 85
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 35
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-conduta-atendimento-mangara.json",
+    "size" : 907,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 77
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 446
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 162
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-marcadores-mangara.json",
+    "size" : 755,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 39
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-motivo-cancelamento-agendamento.json",
+    "size" : 568,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 23
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-participante-agendamento-mangara.json",
+    "size" : 1038,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 25,
+      "length" : 196
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 220
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 39
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 58
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-participante-atendimento-mangara.json",
+    "size" : 767,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 148
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-projetos-mangara.json",
+    "size" : 459,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 18
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-servico-atendimento-mangara.json",
+    "size" : 743,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 160
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-servicos-mangara.json",
+    "size" : 473,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-subtipo-estabelecimento-mangara.json",
+    "size" : 896,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 97
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 85
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 52
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-tipo-atendimento-mangara.json",
+    "size" : 759,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 88
+    }]
+  },
+  {
+    "name" : "input/examples/Appointment-agendamento-cancelado.json",
+    "size" : 3283,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 37,
+      "length" : 228
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "input/examples/Appointment-agendamento-grupo-terapeutico.json",
+    "size" : 2165,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 37,
+      "length" : 76
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Appointment-agendamento-teleinterconsulta.json",
+    "size" : 4541,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 37,
+      "length" : 217
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "input/examples/Encounter-atendimento-grupo-participante.json",
+    "size" : 2107,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 37,
+      "length" : 316
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "input/examples/Encounter-atendimento-grupo-sessao.json",
+    "size" : 2721,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 70
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 79,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "input/examples/Encounter-atendimento-teleinterconsulta.json",
+    "size" : 4073,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 311
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "input/examples/Flag-marcador-grupo-terapeutico.json",
+    "size" : 1461,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "input/examples/Flag-marcador-nps-expirada.json",
+    "size" : 1280,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Flag-marcador-triagem-apost.json",
+    "size" : 1047,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Group-grupo-terapeutico.json",
+    "size" : 532,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "input/examples/HealthcareService-servico-colposcopia.json",
+    "size" : 1563,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 106
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "input/examples/HealthcareService-servico-grupo-terapeutico.json",
+    "size" : 2046,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 176
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "input/examples/HealthcareService-servico-teleinterconsulta.json",
+    "size" : 1500,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Location-local-dsei.json",
+    "size" : 1532,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 72
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "input/examples/Location-local-polo-base.json",
+    "size" : 1582,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Location-local-ubs.json",
+    "size" : 1257,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Location-local-ubsi.json",
+    "size" : 1397,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "input/examples/Organization-organizacao-dsei.json",
+    "size" : 2541,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 152
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "input/examples/Organization-organizacao-polo-base.json",
+    "size" : 2166,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Organization-organizacao-ubs.json",
+    "size" : 2214,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 75
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Organization-organizacao-ubsi.json",
+    "size" : 1712,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Patient-paciente-cpf-cns.json",
+    "size" : 3160,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 274
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "input/examples/Patient-paciente-crianca-contatos.json",
+    "size" : 3319,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "input/examples/Patient-paciente-desativado-duplicidade.json",
+    "size" : 2184,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "input/examples/Patient-paciente-estrangeiro.json",
+    "size" : 1584,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Patient-paciente-indigena-aldeia.json",
+    "size" : 3643,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 426
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Patient-paciente-portal-nome-social.json",
+    "size" : 2379,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Patient-paciente-somente-cns.json",
+    "size" : 936,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Practitioner-profissional-enfermeira-nome-social.json",
+    "size" : 1933,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 246
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "input/examples/Practitioner-profissional-gestor-inativo.json",
+    "size" : 1592,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 36
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Practitioner-profissional-medico.json",
+    "size" : 2478,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 44
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/PractitionerRole-vinculo-enfermeira-agenda-dsei.json",
+    "size" : 1926,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 101
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "input/examples/PractitionerRole-vinculo-gestor-encerrado.json",
+    "size" : 1068,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/PractitionerRole-vinculo-medico-ubs.json",
+    "size" : 1144,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/RelatedPerson-responsavel-legal-mae.json",
+    "size" : 1397,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "input/examples/RelatedPerson-responsavel-legal-pai.json",
+    "size" : 1241,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Schedule-agenda-colposcopia.json",
+    "size" : 741,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "input/examples/Schedule-agenda-grupo-terapeutico.json",
+    "size" : 1322,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 69
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Schedule-agenda-profissional.json",
+    "size" : 1315,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 70
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "input/examples/Schedule-bloqueio-agenda.json",
+    "size" : 754,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/ServiceRequest-solicitacao-teleinterconsulta.json",
+    "size" : 1061,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 34
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "input/examples/Slot-horario-bloqueio-feriado.json",
+    "size" : 544,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "input/examples/Slot-horario-grupo-terapeutico.json",
+    "size" : 1278,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 70
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Slot-horario-livre.json",
+    "size" : 1263,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 69
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "input/examples/Slot-horario-ocupado.json",
+    "size" : 1286,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 40,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1535
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 4917
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-location-mangara-intro.md",
+    "size" : 1556,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-appointment-mangara-intro.md",
+    "size" : 4801
+  },
+  {
+    "name" : "/input/pagecontent/escopo-e-casos-de-uso.md",
+    "size" : 411,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/extensoes.md",
+    "size" : 879,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-healthcareservice-mangara-intro.md",
+    "size" : 3336
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-patient-mangara-intro.md",
+    "size" : 6327
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-encounter-mangara-intro.md",
+    "size" : 5142,
+    "processes" : [{
+      "activity" : "scan",
+      "start" : 30,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-flag-mangara-intro.md",
+    "size" : 4151
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-slot-mangara-intro.md",
+    "size" : 3694,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-practitioner-role-mangara-intro.md",
+    "size" : 2961
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-practitioner-mangara-intro.md",
+    "size" : 3577
+  },
+  {
+    "name" : "/input/pagecontent/perfis.md",
+    "size" : 2621
+  },
+  {
+    "name" : "/input/pagecontent/versionamento-e-mudancas.md",
+    "size" : 450
+  },
+  {
+    "name" : "/input/pagecontent/conformidade-e-validacao.md",
+    "size" : 424,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 518
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-schedule-mangara-intro.md",
+    "size" : 3552
+  },
+  {
+    "name" : "/input/pagecontent/exemplos.md",
+    "size" : 7797,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/sobre-o-guia.md",
+    "size" : 561
+  },
+  {
+    "name" : "/input/pagecontent/StructureDefinition-organization-mangara-intro.md",
+    "size" : 3533
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 36201,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 1
+    }]
+  }]
+}

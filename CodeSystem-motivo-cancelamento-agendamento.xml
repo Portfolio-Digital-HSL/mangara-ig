@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="motivo-cancelamento-agendamento"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem motivo-cancelamento-agendamento</b></p><a name="motivo-cancelamento-agendamento"> </a><a name="hcmotivo-cancelamento-agendamento"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">AG_INC<a name="motivo-cancelamento-agendamento-AG_INC"> </a></td><td>Agendamento incorreto</td><td>O agendamento foi feito por engano (paciente, serviço, profissional ou horário errado).</td></tr><tr><td style="white-space:nowrap">PROB_TEC<a name="motivo-cancelamento-agendamento-PROB_TEC"> </a></td><td>Problemas Técnicos na Localidade</td><td>Problema técnico no local do paciente ou do profissional impediu o atendimento.</td></tr><tr><td style="white-space:nowrap">OUT_MOT<a name="motivo-cancelamento-agendamento-OUT_MOT"> </a></td><td>Outros motivos</td><td>Outro motivo, descrito em `cancelationReason.text`.</td></tr></table></div>
+  </text>
+  <url value="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"/>
+  <version value="0.1.0"/>
+  <name value="ReasonAusenciaTele"/>
+  <title value="Motivo do Cancelamento do Agendamento"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-03T10:15:30+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Motivos de cancelamento de um agendamento no Mangará Digital."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="AG_INC"/>
+    <display value="Agendamento incorreto"/>
+    <definition value="O agendamento foi feito por engano (paciente, serviço, profissional ou horário errado)."/>
+  </concept>
+  <concept>
+    <code value="PROB_TEC"/>
+    <display value="Problemas Técnicos na Localidade"/>
+    <definition value="Problema técnico no local do paciente ou do profissional impediu o atendimento."/>
+  </concept>
+  <concept>
+    <code value="OUT_MOT"/>
+    <display value="Outros motivos"/>
+    <definition value="Outro motivo, descrito em `cancelationReason.text`."/>
+  </concept>
+</CodeSystem>

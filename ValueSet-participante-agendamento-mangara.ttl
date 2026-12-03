@@ -1,0 +1,61 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "participante-agendamento-mangara"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet participante-agendamento-mangara</b></p><a name=\"participante-agendamento-mangara\"> </a><a name=\"hcparticipante-agendamento-mangara\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include these codes as defined in <a href=\"https://terminologia.saude.gov.br/fhir/v1.1.0/CodeSystem-BRTipoParticipante.html\"><code>https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td>PCT</td><td>Paciente</td></tr></table></li><li>Import all the codes that are contained in <a href=\"https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRResponsabilidadeParticipante.html\">BR Responsabilidade Participante</a></li><li>Include all codes defined in <a href=\"CodeSystem-tipo-participante.html\"><code>https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.1.0</span></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara"] ;
+  fhir:ValueSet.version [ fhir:value "0.1.0"] ;
+  fhir:ValueSet.name [ fhir:value "ParticipanteAgendamentoMangaraVS"] ;
+  fhir:ValueSet.title [ fhir:value "Papel do Participante do Agendamento Mangará"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-03T10:15:30+00:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Papel do participante no agendamento: `PCT` (paciente) do `BRTipoParticipante`, os papéis de profissional do `BRResponsabilidadeParticipante` e os do CodeSystem Tipo de Participante Mangará."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "PCT" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Paciente" ]
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:ValueSet.compose.include.valueSet [
+         fhir:value "https://terminologia.saude.gov.br/fhir/ValueSet/BRResponsabilidadeParticipante" ;
+         fhir:index 0 ;
+         fhir:link <https://terminologia.saude.gov.br/fhir/ValueSet/BRResponsabilidadeParticipante>
+       ]
+     ], [
+       fhir:index 2 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

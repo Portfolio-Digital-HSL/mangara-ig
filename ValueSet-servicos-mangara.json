@@ -1,0 +1,29 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "servicos-mangara",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet servicos-mangara</b></p><a name=\"servicos-mangara\"> </a><a name=\"hcservicos-mangara\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-HSL-Servicos.html\"><code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span></li></ul></div>"
+  },
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara",
+  "version" : "0.1.0",
+  "name" : "ServicosMangaraVS",
+  "title" : "Serviços Mangará",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-03T10:15:30+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Todos os códigos do CodeSystem Serviços Mangará (`HSL_Servicos`).",
+  "compose" : {
+    "include" : [{
+      "system" : "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"
+    }]
+  }
+}

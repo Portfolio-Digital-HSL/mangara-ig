@@ -1,0 +1,1338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="1254b7ad-c4b6-4ca5-b203-881218ba3eb4"/>
+  <meta>
+    <lastUpdated value="2026-12-03T10:15:30.684+00:00"/>
+  </meta>
+  <type value="collection"/>
+  <entry>
+    <fullUrl value="https://mangaradigital.org/fhir/mangara/ValueSet/marcadores-mangara"/>
+    <resource>
+      <ValueSet>
+        <text>
+          <status value="generated"/>
+          <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
+            <p class="res-header-id"/>
+            <div style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">
+              <p>Expansion performed internally based on:</p>
+              <ul>
+                <li>
+                  <a href="CodeSystem-Mangara-Marcadores.html">codesystem Marcadores Mangará v0.1.0 (CodeSystem)</a>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores|0.1.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </li>
+                <li>
+                  <a href="CodeSystem-Mangara-TipoMarcador.html">codesystem Tipos de Marcador Mangará v0.1.0 (CodeSystem)</a>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador|0.1.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </li>
+              </ul>
+            </div>
+            <p>This value set contains 9 concepts</p>
+            <table class="codes" data-fhir="generated">
+              <tr>
+                <td>
+                  <b>System</b>
+                </td>
+                <td style="white-space:nowrap">
+                  <b>Code</b>
+                </td>
+                <td>
+                  <b>Display (en)</b>
+                </td>
+                <td>
+                  <b>Definition</b>
+                </td>
+                <td>
+                  <b>JSON</b>
+                </td>
+                <td>
+                  <b>XML</b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores-APOST-TRIAGEM"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Marcadores.html#Mangara-Marcadores-APOST-TRIAGEM">APOST-TRIAGEM</a>
+                </td>
+                <td>Triagem APOST respondida</td>
+                <td>O paciente respondeu à triagem do APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;APOST-TRIAGEM&quot;, &quot;display&quot;: &quot;Triagem APOST respondida&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;APOST-TRIAGEM&quot;/&gt;&lt;display value=&quot;Triagem APOST respondida&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores-ESJ-INICIAL"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Marcadores.html#Mangara-Marcadores-ESJ-INICIAL">ESJ-INICIAL</a>
+                </td>
+                <td>ESJ inicial respondida</td>
+                <td>O paciente respondeu ao questionário ESJ inicial.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;ESJ-INICIAL&quot;, &quot;display&quot;: &quot;ESJ inicial respondida&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;ESJ-INICIAL&quot;/&gt;&lt;display value=&quot;ESJ inicial respondida&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores-ESJ-ACOLHIMENTO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Marcadores.html#Mangara-Marcadores-ESJ-ACOLHIMENTO">ESJ-ACOLHIMENTO</a>
+                </td>
+                <td>ESJ de acolhimento respondida</td>
+                <td>O paciente respondeu ao questionário ESJ de acolhimento.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;ESJ-ACOLHIMENTO&quot;, &quot;display&quot;: &quot;ESJ de acolhimento respondida&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;ESJ-ACOLHIMENTO&quot;/&gt;&lt;display value=&quot;ESJ de acolhimento respondida&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores-ESJ-ACOMPANHAMENTO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Marcadores.html#Mangara-Marcadores-ESJ-ACOMPANHAMENTO">ESJ-ACOMPANHAMENTO</a>
+                </td>
+                <td>ESJ de acompanhamento respondida</td>
+                <td>O paciente respondeu a um questionário ESJ de acompanhamento.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;ESJ-ACOMPANHAMENTO&quot;, &quot;display&quot;: &quot;ESJ de acompanhamento respondida&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;ESJ-ACOMPANHAMENTO&quot;/&gt;&lt;display value=&quot;ESJ de acompanhamento respondida&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores-ESJ-ALTA"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Marcadores.html#Mangara-Marcadores-ESJ-ALTA">ESJ-ALTA</a>
+                </td>
+                <td>ESJ de alta respondida</td>
+                <td>O paciente respondeu ao questionário ESJ de alta.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;ESJ-ALTA&quot;, &quot;display&quot;: &quot;ESJ de alta respondida&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;ESJ-ALTA&quot;/&gt;&lt;display value=&quot;ESJ de alta respondida&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores-CICLOS-TRIAGEM"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Marcadores.html#Mangara-Marcadores-CICLOS-TRIAGEM">CICLOS-TRIAGEM</a>
+                </td>
+                <td>Triagem CICLOS respondida</td>
+                <td>O paciente respondeu à triagem do Acolhe Mais.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;CICLOS-TRIAGEM&quot;, &quot;display&quot;: &quot;Triagem CICLOS respondida&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;CICLOS-TRIAGEM&quot;/&gt;&lt;display value=&quot;Triagem CICLOS respondida&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores-AGSUS-MIGRAR"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Marcadores.html#Mangara-Marcadores-AGSUS-MIGRAR">AGSUS-MIGRAR</a>
+                </td>
+                <td>Elegível para migração ao atendimento AgSUS</td>
+                <td>O paciente é elegível para migrar ao atendimento da AgSUS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;AGSUS-MIGRAR&quot;, &quot;display&quot;: &quot;Elegível para migração ao atendimento AgSUS&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;AGSUS-MIGRAR&quot;/&gt;&lt;display value=&quot;Elegível para migração ao atendimento AgSUS&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador-NPS"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-TipoMarcador.html#Mangara-TipoMarcador-NPS">NPS</a>
+                </td>
+                <td>Pesquisa NPS</td>
+                <td>Pesquisa de satisfação (NPS) enviada após o atendimento. Fica ativa enquanto está pendente.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;NPS&quot;, &quot;display&quot;: &quot;Pesquisa NPS&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;NPS&quot;/&gt;&lt;display value=&quot;Pesquisa NPS&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador-MAU-USO-PROJETO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-TipoMarcador.html#Mangara-TipoMarcador-MAU-USO-PROJETO">MAU-USO-PROJETO</a>
+                </td>
+                <td>Mau uso do projeto</td>
+                <td>Registro administrativo de uso do projeto fora das suas diretrizes, feito pelo profissional no atendimento.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;MAU-USO-PROJETO&quot;, &quot;display&quot;: &quot;Mau uso do projeto&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;MAU-USO-PROJETO&quot;/&gt;&lt;display value=&quot;Mau uso do projeto&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </text>
+        <url value="https://mangaradigital.org/fhir/mangara/ValueSet/marcadores-mangara"/>
+        <version value="0.1.0"/>
+        <name value="MarcadoresMangaraVS"/>
+        <title value="Marcadores Mangará"/>
+        <status value="draft"/>
+        <experimental value="false"/>
+        <date value="2026-12-03T10:15:30+00:00"/>
+        <expansion>
+          <identifier value="urn:uuid:f03a306b-96eb-4cfa-880a-0f09f393196c"/>
+          <timestamp value="2026-12-03T10:16:18+00:00"/>
+          <total value="9"/>
+          <offset value="0"/>
+          <parameter>
+            <name value="displayLanguage"/>
+            <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="count"/>
+            <valueInteger value="1000"/>
+          </parameter>
+          <parameter>
+            <name value="offset"/>
+            <valueInteger value="0"/>
+          </parameter>
+          <parameter>
+            <name value="excludeNested"/>
+            <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores|0.1.0"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador|0.1.0"/>
+          </parameter>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+            <code value="APOST-TRIAGEM"/>
+            <display value="Triagem APOST respondida"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+            <code value="ESJ-INICIAL"/>
+            <display value="ESJ inicial respondida"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+            <code value="ESJ-ACOLHIMENTO"/>
+            <display value="ESJ de acolhimento respondida"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+            <code value="ESJ-ACOMPANHAMENTO"/>
+            <display value="ESJ de acompanhamento respondida"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+            <code value="ESJ-ALTA"/>
+            <display value="ESJ de alta respondida"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+            <code value="CICLOS-TRIAGEM"/>
+            <display value="Triagem CICLOS respondida"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+            <code value="AGSUS-MIGRAR"/>
+            <display value="Elegível para migração ao atendimento AgSUS"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador"/>
+            <code value="NPS"/>
+            <display value="Pesquisa NPS"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador"/>
+            <code value="MAU-USO-PROJETO"/>
+            <display value="Mau uso do projeto"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://mangaradigital.org/fhir/mangara/ValueSet/motivo-cancelamento-agendamento"/>
+    <resource>
+      <ValueSet>
+        <text>
+          <status value="generated"/>
+          <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
+            <p class="res-header-id"/>
+            <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
+              <a href="CodeSystem-motivo-cancelamento-agendamento.html">codesystem Motivo do Cancelamento do Agendamento v0.1.0 (CodeSystem)</a>
+              <span class="copy-text-inline">
+                <button data-clipboard-text="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele|0.1.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
+              </span>
+            </p>
+            <p>This value set contains 3 concepts</p>
+            <table class="codes" data-fhir="generated">
+              <tr>
+                <td>
+                  <b>System</b>
+                </td>
+                <td style="white-space:nowrap">
+                  <b>Code</b>
+                </td>
+                <td>
+                  <b>Display (en)</b>
+                </td>
+                <td>
+                  <b>Definition</b>
+                </td>
+                <td>
+                  <b>JSON</b>
+                </td>
+                <td>
+                  <b>XML</b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele-AG_INC"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-motivo-cancelamento-agendamento.html#motivo-cancelamento-agendamento-AG_INC">AG_INC</a>
+                </td>
+                <td>Agendamento incorreto</td>
+                <td>O agendamento foi feito por engano (paciente, serviço, profissional ou horário errado).</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;AG_INC&quot;, &quot;display&quot;: &quot;Agendamento incorreto&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;AG_INC&quot;/&gt;&lt;display value=&quot;Agendamento incorreto&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele-PROB_TEC"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-motivo-cancelamento-agendamento.html#motivo-cancelamento-agendamento-PROB_TEC">PROB_TEC</a>
+                </td>
+                <td>Problemas Técnicos na Localidade</td>
+                <td>Problema técnico no local do paciente ou do profissional impediu o atendimento.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;PROB_TEC&quot;, &quot;display&quot;: &quot;Problemas Técnicos na Localidade&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;PROB_TEC&quot;/&gt;&lt;display value=&quot;Problemas Técnicos na Localidade&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele-OUT_MOT"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-motivo-cancelamento-agendamento.html#motivo-cancelamento-agendamento-OUT_MOT">OUT_MOT</a>
+                </td>
+                <td>Outros motivos</td>
+                <td>Outro motivo, descrito em `cancelationReason.text`.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;OUT_MOT&quot;, &quot;display&quot;: &quot;Outros motivos&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;OUT_MOT&quot;/&gt;&lt;display value=&quot;Outros motivos&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </text>
+        <url value="https://mangaradigital.org/fhir/mangara/ValueSet/motivo-cancelamento-agendamento"/>
+        <version value="0.1.0"/>
+        <name value="CancelamentoAgendamentoMangaraVS"/>
+        <title value="Motivo do Cancelamento do Agendamento"/>
+        <status value="draft"/>
+        <experimental value="false"/>
+        <date value="2026-12-03T10:15:30+00:00"/>
+        <expansion>
+          <identifier value="urn:uuid:8fca8636-9c41-46e1-803e-2531b2048159"/>
+          <timestamp value="2026-12-03T10:16:18+00:00"/>
+          <total value="3"/>
+          <offset value="0"/>
+          <parameter>
+            <name value="displayLanguage"/>
+            <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="count"/>
+            <valueInteger value="1000"/>
+          </parameter>
+          <parameter>
+            <name value="offset"/>
+            <valueInteger value="0"/>
+          </parameter>
+          <parameter>
+            <name value="excludeNested"/>
+            <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele|0.1.0"/>
+          </parameter>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"/>
+            <code value="AG_INC"/>
+            <display value="Agendamento incorreto"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"/>
+            <code value="PROB_TEC"/>
+            <display value="Problemas Técnicos na Localidade"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"/>
+            <code value="OUT_MOT"/>
+            <display value="Outros motivos"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://mangaradigital.org/fhir/mangara/ValueSet/projetos-mangara"/>
+    <resource>
+      <ValueSet>
+        <text>
+          <status value="generated"/>
+          <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
+            <p class="res-header-id"/>
+            <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
+              <a href="CodeSystem-Mangara-Projetos.html">codesystem Projetos Mangará v0.1.0 (CodeSystem)</a>
+              <span class="copy-text-inline">
+                <button data-clipboard-text="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos|0.1.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
+              </span>
+            </p>
+            <p>This value set contains 4 concepts</p>
+            <table class="codes" data-fhir="generated">
+              <tr>
+                <td>
+                  <b>System</b>
+                </td>
+                <td style="white-space:nowrap">
+                  <b>Code</b>
+                </td>
+                <td>
+                  <b>Display (en)</b>
+                </td>
+                <td>
+                  <b>Definition</b>
+                </td>
+                <td>
+                  <b>JSON</b>
+                </td>
+                <td>
+                  <b>XML</b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos-APOST"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Projetos.html#Mangara-Projetos-APOST">APOST</a>
+                </td>
+                <td>APOST RAPS</td>
+                <td>Programa APOST RAPS, de atenção psicossocial.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;APOST&quot;, &quot;display&quot;: &quot;APOST RAPS&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;APOST&quot;/&gt;&lt;display value=&quot;APOST RAPS&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos-TELENORDESTE"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Projetos.html#Mangara-Projetos-TELENORDESTE">TELENORDESTE</a>
+                </td>
+                <td>Telenordeste</td>
+                <td>Projeto de telessaúde Telenordeste.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELENORDESTE&quot;, &quot;display&quot;: &quot;Telenordeste&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELENORDESTE&quot;/&gt;&lt;display value=&quot;Telenordeste&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos-CED"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Projetos.html#Mangara-Projetos-CED">CED</a>
+                </td>
+                <td>CED</td>
+                <td>Projeto de telessaúde CED.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;CED&quot;, &quot;display&quot;: &quot;CED&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;CED&quot;/&gt;&lt;display value=&quot;CED&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos-CICLOS"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-Mangara-Projetos.html#Mangara-Projetos-CICLOS">CICLOS</a>
+                </td>
+                <td>Acolhe Mais</td>
+                <td>Projeto Acolhe Mais.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;CICLOS&quot;, &quot;display&quot;: &quot;Acolhe Mais&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;CICLOS&quot;/&gt;&lt;display value=&quot;Acolhe Mais&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </text>
+        <url value="https://mangaradigital.org/fhir/mangara/ValueSet/projetos-mangara"/>
+        <version value="0.1.0"/>
+        <name value="ProjetosMangaraVS"/>
+        <title value="Projetos Mangará"/>
+        <status value="draft"/>
+        <experimental value="false"/>
+        <date value="2026-12-03T10:15:30+00:00"/>
+        <expansion>
+          <identifier value="urn:uuid:9e083ab1-b8b0-4c3b-a07c-2fa5658a2145"/>
+          <timestamp value="2026-12-03T10:16:18+00:00"/>
+          <total value="4"/>
+          <offset value="0"/>
+          <parameter>
+            <name value="displayLanguage"/>
+            <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="count"/>
+            <valueInteger value="1000"/>
+          </parameter>
+          <parameter>
+            <name value="offset"/>
+            <valueInteger value="0"/>
+          </parameter>
+          <parameter>
+            <name value="excludeNested"/>
+            <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos|0.1.0"/>
+          </parameter>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+            <code value="APOST"/>
+            <display value="APOST RAPS"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+            <code value="TELENORDESTE"/>
+            <display value="Telenordeste"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+            <code value="CED"/>
+            <display value="CED"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+            <code value="CICLOS"/>
+            <display value="Acolhe Mais"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara"/>
+    <resource>
+      <ValueSet>
+        <text>
+          <status value="generated"/>
+          <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
+            <p class="res-header-id"/>
+            <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
+              <a href="CodeSystem-HSL-Servicos.html">codesystem Serviços Mangará v0.1.0 (CodeSystem)</a>
+              <span class="copy-text-inline">
+                <button data-clipboard-text="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos|0.1.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
+              </span>
+            </p>
+            <p>This value set contains 23 concepts</p>
+            <table class="codes" data-fhir="generated">
+              <tr>
+                <td>
+                  <b>System</b>
+                </td>
+                <td style="white-space:nowrap">
+                  <b>Code</b>
+                </td>
+                <td>
+                  <b>Display (en)</b>
+                </td>
+                <td>
+                  <b>Definition</b>
+                </td>
+                <td>
+                  <b>JSON</b>
+                </td>
+                <td>
+                  <b>XML</b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-APOSTRI"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-APOSTRI">APOSTRI</a>
+                </td>
+                <td>Triagem APOST RAPS</td>
+                <td>Triagem inicial do programa APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;APOSTRI&quot;, &quot;display&quot;: &quot;Triagem APOST RAPS&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;APOSTRI&quot;/&gt;&lt;display value=&quot;Triagem APOST RAPS&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-APOSTACO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-APOSTACO">APOSTACO</a>
+                </td>
+                <td>Consulta de Acolhimento APOST RAPS</td>
+                <td>Acolhimento do programa APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;APOSTACO&quot;, &quot;display&quot;: &quot;Consulta de Acolhimento APOST RAPS&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;APOSTACO&quot;/&gt;&lt;display value=&quot;Consulta de Acolhimento APOST RAPS&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-INDIBREV"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-INDIBREV">INDIBREV</a>
+                </td>
+                <td>Atendimento Individual Breve</td>
+                <td>Consulta individual de terapia ocupacional no APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;INDIBREV&quot;, &quot;display&quot;: &quot;Atendimento Individual Breve&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;INDIBREV&quot;/&gt;&lt;display value=&quot;Atendimento Individual Breve&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-INDIPSICO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-INDIPSICO">INDIPSICO</a>
+                </td>
+                <td>Atendimento Individual Psicologia</td>
+                <td>Consulta individual de psicologia no APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;INDIPSICO&quot;, &quot;display&quot;: &quot;Atendimento Individual Psicologia&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;INDIPSICO&quot;/&gt;&lt;display value=&quot;Atendimento Individual Psicologia&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-ATENDSS"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-ATENDSS">ATENDSS</a>
+                </td>
+                <td>Atendimento de Serviço Social</td>
+                <td>Consulta individual de serviço social no APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;ATENDSS&quot;, &quot;display&quot;: &quot;Atendimento de Serviço Social&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;ATENDSS&quot;/&gt;&lt;display value=&quot;Atendimento de Serviço Social&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-MFC"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-MFC">MFC</a>
+                </td>
+                <td>Consulta de Medicina de Família e Comunidade</td>
+                <td>Consulta de medicina de família e comunidade no APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;MFC&quot;, &quot;display&quot;: &quot;Consulta de Medicina de Família e Comunidade&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;MFC&quot;/&gt;&lt;display value=&quot;Consulta de Medicina de Família e Comunidade&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-PSIQUI"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-PSIQUI">PSIQUI</a>
+                </td>
+                <td>Consulta de Psiquiatria</td>
+                <td>Consulta psiquiátrica.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;PSIQUI&quot;, &quot;display&quot;: &quot;Consulta de Psiquiatria&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;PSIQUI&quot;/&gt;&lt;display value=&quot;Consulta de Psiquiatria&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-ENCERRAMENTO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-ENCERRAMENTO">ENCERRAMENTO</a>
+                </td>
+                <td>Consulta de Encerramento</td>
+                <td>Último atendimento do roteiro APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;ENCERRAMENTO&quot;, &quot;display&quot;: &quot;Consulta de Encerramento&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;ENCERRAMENTO&quot;/&gt;&lt;display value=&quot;Consulta de Encerramento&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-PSICOEDU"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-PSICOEDU">PSICOEDU</a>
+                </td>
+                <td>Grupo Psicoeducativo</td>
+                <td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;PSICOEDU&quot;, &quot;display&quot;: &quot;Grupo Psicoeducativo&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;PSICOEDU&quot;/&gt;&lt;display value=&quot;Grupo Psicoeducativo&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-GRRUTERAP"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-GRRUTERAP">GRRUTERAP</a>
+                </td>
+                <td>Grupo Terapêutico</td>
+                <td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;GRRUTERAP&quot;, &quot;display&quot;: &quot;Grupo Terapêutico&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;GRRUTERAP&quot;/&gt;&lt;display value=&quot;Grupo Terapêutico&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-GRUFAM"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-GRUFAM">GRUFAM</a>
+                </td>
+                <td>Grupo Familiar</td>
+                <td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;GRUFAM&quot;, &quot;display&quot;: &quot;Grupo Familiar&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;GRUFAM&quot;/&gt;&lt;display value=&quot;Grupo Familiar&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-GRUMOTIV"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-GRUMOTIV">GRUMOTIV</a>
+                </td>
+                <td>Grupo Motivacional</td>
+                <td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;GRUMOTIV&quot;, &quot;display&quot;: &quot;Grupo Motivacional&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;GRUMOTIV&quot;/&gt;&lt;display value=&quot;Grupo Motivacional&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELCONSRAPS"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELCONSRAPS">TELCONSRAPS</a>
+                </td>
+                <td>Teleconsultoria APOST RAPS</td>
+                <td>Teleconsultoria do APOST RAPS, sem o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELCONSRAPS&quot;, &quot;display&quot;: &quot;Teleconsultoria APOST RAPS&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELCONSRAPS&quot;/&gt;&lt;display value=&quot;Teleconsultoria APOST RAPS&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELEICRAPS"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELEICRAPS">TELEICRAPS</a>
+                </td>
+                <td>Teleinterconsulta APOST RAPS</td>
+                <td>Teleinterconsulta do APOST RAPS, com o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELEICRAPS&quot;, &quot;display&quot;: &quot;Teleinterconsulta APOST RAPS&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELEICRAPS&quot;/&gt;&lt;display value=&quot;Teleinterconsulta APOST RAPS&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-CICLOSACO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-CICLOSACO">CICLOSACO</a>
+                </td>
+                <td>Consulta de Acolhimento Acolhe Mais</td>
+                <td>Acolhimento e triagem do Acolhe Mais.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;CICLOSACO&quot;, &quot;display&quot;: &quot;Consulta de Acolhimento Acolhe Mais&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;CICLOSACO&quot;/&gt;&lt;display value=&quot;Consulta de Acolhimento Acolhe Mais&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-INDCICLOS"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-INDCICLOS">INDCICLOS</a>
+                </td>
+                <td>Atendimento Individual Breve Acolhe Mais</td>
+                <td>Consulta individual do Acolhe Mais.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;INDCICLOS&quot;, &quot;display&quot;: &quot;Atendimento Individual Breve Acolhe Mais&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;INDCICLOS&quot;/&gt;&lt;display value=&quot;Atendimento Individual Breve Acolhe Mais&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELECONSACOLHE"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELECONSACOLHE">TELECONSACOLHE</a>
+                </td>
+                <td>Teleconsultoria Acolhe Mais</td>
+                <td>Teleconsultoria do Acolhe Mais, sem o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELECONSACOLHE&quot;, &quot;display&quot;: &quot;Teleconsultoria Acolhe Mais&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELECONSACOLHE&quot;/&gt;&lt;display value=&quot;Teleconsultoria Acolhe Mais&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELEICACOLHE"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELEICACOLHE">TELEICACOLHE</a>
+                </td>
+                <td>Teleinterconsulta Acolhe Mais</td>
+                <td>Teleinterconsulta do Acolhe Mais, com o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELEICACOLHE&quot;, &quot;display&quot;: &quot;Teleinterconsulta Acolhe Mais&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELEICACOLHE&quot;/&gt;&lt;display value=&quot;Teleinterconsulta Acolhe Mais&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELECONSTELENORDESTE"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELECONSTELENORDESTE">TELECONSTELENORDESTE</a>
+                </td>
+                <td>Teleconsultoria Telenordeste</td>
+                <td>Teleconsultoria do Telenordeste, sem o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELECONSTELENORDESTE&quot;, &quot;display&quot;: &quot;Teleconsultoria Telenordeste&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELECONSTELENORDESTE&quot;/&gt;&lt;display value=&quot;Teleconsultoria Telenordeste&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELEICTELENORDESTE"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELEICTELENORDESTE">TELEICTELENORDESTE</a>
+                </td>
+                <td>Teleinterconsulta Telenordeste</td>
+                <td>Teleinterconsulta do Telenordeste, com o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELEICTELENORDESTE&quot;, &quot;display&quot;: &quot;Teleinterconsulta Telenordeste&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELEICTELENORDESTE&quot;/&gt;&lt;display value=&quot;Teleinterconsulta Telenordeste&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELECONSCED"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELECONSCED">TELECONSCED</a>
+                </td>
+                <td>Teleconsultoria CED</td>
+                <td>Teleconsultoria do CED, sem o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELECONSCED&quot;, &quot;display&quot;: &quot;Teleconsultoria CED&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELECONSCED&quot;/&gt;&lt;display value=&quot;Teleconsultoria CED&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-TELEICCED"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-TELEICCED">TELEICCED</a>
+                </td>
+                <td>Teleinterconsulta CED</td>
+                <td>Teleinterconsulta do CED, com o paciente na chamada.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;TELEICCED&quot;, &quot;display&quot;: &quot;Teleinterconsulta CED&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;TELEICCED&quot;/&gt;&lt;display value=&quot;Teleinterconsulta CED&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos-NAVEGACAO"> </a>
+                  <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-HSL-Servicos.html#HSL-Servicos-NAVEGACAO">NAVEGACAO</a>
+                </td>
+                <td>Navegação de Cuidado</td>
+                <td>Navegação do cuidado do paciente.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;NAVEGACAO&quot;, &quot;display&quot;: &quot;Navegação de Cuidado&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;NAVEGACAO&quot;/&gt;&lt;display value=&quot;Navegação de Cuidado&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </text>
+        <url value="https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara"/>
+        <version value="0.1.0"/>
+        <name value="ServicosMangaraVS"/>
+        <title value="Serviços Mangará"/>
+        <status value="draft"/>
+        <experimental value="false"/>
+        <date value="2026-12-03T10:15:30+00:00"/>
+        <expansion>
+          <identifier value="urn:uuid:312efa0a-382e-4742-a9ec-7cdd732e1e04"/>
+          <timestamp value="2026-12-03T10:16:18+00:00"/>
+          <total value="23"/>
+          <offset value="0"/>
+          <parameter>
+            <name value="displayLanguage"/>
+            <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="count"/>
+            <valueInteger value="1000"/>
+          </parameter>
+          <parameter>
+            <name value="offset"/>
+            <valueInteger value="0"/>
+          </parameter>
+          <parameter>
+            <name value="excludeNested"/>
+            <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos|0.1.0"/>
+          </parameter>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="APOSTRI"/>
+            <display value="Triagem APOST RAPS"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="APOSTACO"/>
+            <display value="Consulta de Acolhimento APOST RAPS"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="INDIBREV"/>
+            <display value="Atendimento Individual Breve"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="INDIPSICO"/>
+            <display value="Atendimento Individual Psicologia"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="ATENDSS"/>
+            <display value="Atendimento de Serviço Social"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="MFC"/>
+            <display value="Consulta de Medicina de Família e Comunidade"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="PSIQUI"/>
+            <display value="Consulta de Psiquiatria"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="ENCERRAMENTO"/>
+            <display value="Consulta de Encerramento"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="PSICOEDU"/>
+            <display value="Grupo Psicoeducativo"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="GRRUTERAP"/>
+            <display value="Grupo Terapêutico"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="GRUFAM"/>
+            <display value="Grupo Familiar"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="GRUMOTIV"/>
+            <display value="Grupo Motivacional"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELCONSRAPS"/>
+            <display value="Teleconsultoria APOST RAPS"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELEICRAPS"/>
+            <display value="Teleinterconsulta APOST RAPS"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="CICLOSACO"/>
+            <display value="Consulta de Acolhimento Acolhe Mais"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="INDCICLOS"/>
+            <display value="Atendimento Individual Breve Acolhe Mais"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELECONSACOLHE"/>
+            <display value="Teleconsultoria Acolhe Mais"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELEICACOLHE"/>
+            <display value="Teleinterconsulta Acolhe Mais"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELECONSTELENORDESTE"/>
+            <display value="Teleconsultoria Telenordeste"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELEICTELENORDESTE"/>
+            <display value="Teleinterconsulta Telenordeste"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELECONSCED"/>
+            <display value="Teleconsultoria CED"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="TELEICCED"/>
+            <display value="Teleinterconsulta CED"/>
+          </contains>
+          <contains>
+            <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+            <code value="NAVEGACAO"/>
+            <display value="Navegação de Cuidado"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+  </entry>
+</Bundle>

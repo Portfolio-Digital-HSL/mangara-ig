@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<HealthcareService xmlns="http://hl7.org/fhir">
+  <id value="servico-grupo-terapeutico"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Grupo terapêutico presencial da UBS CENTRO, às terças-feiras.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnes"/>
+    <value value="9990045"/>
+  </identifier>
+  <active value="true"/>
+  <providedBy>
+    <reference value="Organization/organizacao-ubs"/>
+    <display value="UBS CENTRO"/>
+  </providedBy>
+  <category>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="05"/>
+      <display value="Atenção Psicossocial"/>
+    </coding>
+  </category>
+  <type>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="GRRUTERAP"/>
+      <display value="Grupo Terapêutico"/>
+    </coding>
+  </type>
+  <specialty>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"/>
+      <code value="251510"/>
+      <display value="Psicólogo clínico"/>
+    </coding>
+  </specialty>
+  <location>
+    <reference value="Location/local-ubs"/>
+    <display value="UBS CENTRO"/>
+  </location>
+  <name value="Grupo Terapêutico - Terça"/>
+  <telecom>
+    <system value="phone"/>
+    <value value="8533330000"/>
+    <use value="work"/>
+  </telecom>
+  <appointmentRequired value="true"/>
+  <availableTime>
+    <daysOfWeek value="tue"/>
+    <availableStartTime value="14:00:00"/>
+    <availableEndTime value="16:00:00"/>
+  </availableTime>
+  <availabilityExceptions value="Não há atendimento em feriados nacionais."/>
+</HealthcareService>

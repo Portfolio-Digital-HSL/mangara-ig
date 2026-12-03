@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="paciente-crianca-contatos"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Criança de 7 anos com a mãe e dois contatos de emergência (a avó e uma vizinha). Os responsáveis legais (mãe e pai) são os RelatedPerson responsavel-legal-mae e responsavel-legal-pai.</p></div>
+  </text>
+  <extension url="https://ips.saude.gov.br/fhir/StructureDefinition/raca-br-ips">
+    <valueCodeableConcept>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRRacaCor"/>
+        <code value="03"/>
+        <display value="Parda"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="TAX"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cpf"/>
+    <value value="52998224725"/>
+  </identifier>
+  <name>
+    <use value="official"/>
+    <text value="Ana Clara Souza Lima"/>
+    <family value="Lima"/>
+    <given value="Ana"/>
+    <given value="Clara"/>
+    <given value="Souza"/>
+  </name>
+  <gender value="female"/>
+  <birthDate value="2019-03-10"/>
+  <address>
+    <use value="home"/>
+    <type value="physical"/>
+    <city value="Caruaru"/>
+    <state value="PE"/>
+    <postalCode value="55000000"/>
+    <country value="BR"/>
+  </address>
+  <contact>
+    <relationship>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+        <code value="MTH"/>
+        <display value="mother"/>
+      </coding>
+    </relationship>
+    <name>
+      <text value="Mariana Souza Lima"/>
+    </name>
+  </contact>
+  <contact>
+    <relationship>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0131"/>
+        <code value="C"/>
+        <display value="Emergency Contact"/>
+      </coding>
+    </relationship>
+    <relationship>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+        <code value="GRMTH"/>
+        <display value="grandmother"/>
+      </coding>
+    </relationship>
+    <name>
+      <text value="Helena Souza"/>
+    </name>
+    <telecom>
+      <system value="phone"/>
+      <value value="81988887777"/>
+      <use value="mobile"/>
+    </telecom>
+  </contact>
+  <contact>
+    <relationship>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0131"/>
+        <code value="C"/>
+        <display value="Emergency Contact"/>
+      </coding>
+    </relationship>
+    <relationship>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+        <code value="NBOR"/>
+        <display value="neighbor"/>
+      </coding>
+    </relationship>
+    <name>
+      <text value="Joana Ferreira"/>
+    </name>
+    <telecom>
+      <system value="phone"/>
+      <value value="81977776666"/>
+      <use value="mobile"/>
+    </telecom>
+  </contact>
+</Patient>
