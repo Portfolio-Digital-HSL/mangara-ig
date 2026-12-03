@@ -26,14 +26,6 @@
     },
     {
       "use": "official",
-      "type": {
-        "coding": [
-          {
-            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
-            "code": "RNE"
-          }
-        ]
-      },
       "system": "https://saude.gov.br/fhir/sid/rne",
       "value": "V1234567"
     },

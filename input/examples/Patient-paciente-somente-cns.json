@@ -28,6 +28,7 @@
   "active": true,
   "name": [
     {
+      "use": "official",
       "text": "Francisca Helena Moura Araújo"
     }
   ],

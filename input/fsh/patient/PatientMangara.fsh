@@ -19,7 +19,7 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 // Documentos de estrangeiro: fatias do BR Core, complementares ao CPF/CNS.
 * identifier[registroEstrangeiro] MS
 * identifier[registroEstrangeiro] ^short = "RNE/CRNM do estrangeiro (complementar ao CPF/CNS)"
-* identifier[registroEstrangeiro] ^comment = "Registro Nacional de Estrangeiro ou Carteira de Registro Nacional Migratório, para estrangeiros com residência no Brasil. `system = https://saude.gov.br/fhir/sid/rne`, `use = official` e `type = v2-0203#RNE`. Não substitui o CPF ou o CNS, que continuam obrigatórios."
+* identifier[registroEstrangeiro] ^comment = "Registro Nacional de Estrangeiro ou Carteira de Registro Nacional Migratório, para estrangeiros com residência no Brasil. `system = https://saude.gov.br/fhir/sid/rne` e `use = official`. O `type` é omitido: o BR Core o fixa em `v2-0203#RNE`, código que não existe nesse CodeSystem nem no ValueSet ao qual o próprio BR Core vincula o elemento, de modo que nenhum `type` preenchido valida. Como `type` é opcional, omiti-lo é a única forma válida, e o `system` já identifica o documento. Ver a nota de conformidade. Não substitui o CPF ou o CNS, que continuam obrigatórios."
 * identifier[passaporte] MS
 * identifier[passaporte] ^short = "Passaporte do estrangeiro (complementar ao CPF/CNS)"
 * identifier[passaporte] ^comment = "Número do passaporte, para estrangeiros sem RNE/CRNM. `system = http://hl7.org/fhir/sid/passport-BRA`, `use = official` e `type = v2-0203#PPN`, conforme o BR Core. Não substitui o CPF ou o CNS, que continuam obrigatórios."
@@ -34,7 +34,7 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 // instância é http://hl7.org/fhir/StructureDefinition/patient-genderIdentity.
 * extension[identidadeGenero] MS
 * extension[identidadeGenero] ^short = "Identidade de gênero (CodeSystem nacional BRIdentidadeGenero)"
-* extension[identidadeGenero] ^comment = "URL na instância: `http://hl7.org/fhir/StructureDefinition/patient-genderIdentity`. Código do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero` (mulher-cisgenero, homem-cisgenero, mulher-transgenero, homem-transgenero, nao-binario, travesti, nao_declarar), com `display` e `text` iguais ao display oficial. Ver a nota de conformidade com o BR Core na página do perfil."
+* extension[identidadeGenero] ^comment = "URL na instância: `http://hl7.org/fhir/StructureDefinition/patient-genderIdentity`. Código do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero` (mulher-cisgenero, homem-cisgenero, mulher-transgenero, homem-transgenero, nao-binario, travesti, nao_declarar), com `display` e `text` iguais ao display oficial. A invariante exige ao menos uma codificação desse CodeSystem; uma segunda codificação, por exemplo em SNOMED CT, é permitida ao lado dela. Ver a nota de conformidade com o BR Core na página do perfil."
 * obeys mangara-pat-identidade-genero
 
 // Nome: só o texto é obrigatório. O nome social vai num segundo nome com use = usual.
@@ -82,8 +82,8 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 * link MS
 
 Invariant: mangara-pat-identidade-genero
-Description: "A identidade de gênero usa o CodeSystem nacional BRIdentidadeGenero."
-Expression: "extension.where(url = 'http://hl7.org/fhir/StructureDefinition/patient-genderIdentity').all(value.ofType(CodeableConcept).coding.all(system = 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero'))"
+Description: "Ao menos uma codificação da identidade de gênero usa o CodeSystem nacional BRIdentidadeGenero."
+Expression: "extension.where(url = 'http://hl7.org/fhir/StructureDefinition/patient-genderIdentity').all(value.ofType(CodeableConcept).coding.exists(system = 'https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero'))"
 Severity: #error
 
 Invariant: mangara-pat-cpf-formato
