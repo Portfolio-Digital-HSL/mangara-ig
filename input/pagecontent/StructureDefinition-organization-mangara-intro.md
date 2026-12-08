@@ -10,7 +10,7 @@ O cadastro segue o CNES. Nome fantasia, razão social, tipo de estabelecimento, 
 
 Um CNES identifica uma única organização. Quando duas organizações têm o mesmo CNES, permanece ativa a que confere com o CNES. Antes de inativar a outra (`active = false`):
 
-- todas as referências a ela passam para a que permanece: `Encounter.serviceProvider`, `Location.managingOrganization`, `PractitionerRole.organization`, `Patient.managingOrganization`, `partOf`, `memberOf` e as demais; a referência por `identifier` leva o CNES da que permanece;
+- todas as referências a ela passam para a que permanece: `Encounter.serviceProvider`, `Location.managingOrganization`, `PractitionerRole.organization`, `Patient.managingOrganization`, `memberOf` e as demais; a referência por `identifier` leva o CNES da que permanece;
 - a sua Location passa para a que permanece, se esta não tiver Location; senão, fica com `status = inactive` e as referências a ela passam para a Location da que permanece.
 
 ### Regras
@@ -33,10 +33,10 @@ A rede da saúde indígena é uma hierarquia de três níveis: DSEI, Polo Base e
 | Nível | Subtipo (`br-core-organization-subtype`) | Identificador próprio | Vínculo |
 |---|---|---|---|
 | DSEI | `DSEI` | `https://saude.gov.br/fhir/sid/dsei` (obrigatório) | — |
-| Polo Base | `PoloBase` | `https://saude.gov.br/fhir/sid/polo-base` (obrigatório) | `partOf` para o DSEI (obrigatório) |
-| Unidade indígena (UBSI, posto, CASAI) | sem subtipo | — | extensão `br-core-organization-memberof` para o Polo Base, uma por Polo Base; a unidade que não pertence a um Polo Base aponta para o DSEI |
+| Polo Base | `PoloBase` | `https://saude.gov.br/fhir/sid/polo-base` (obrigatório) | extensão `br-core-organization-memberof` para o DSEI (exatamente uma) |
+| Unidade indígena (UBSI, posto, CASAI) | sem subtipo | — | extensão `br-core-organization-memberof` para o Polo Base, uma por Polo Base; nunca direto para o DSEI |
 
-O subtipo usa o ValueSet [Subtipo de Estabelecimento Mangará](ValueSet-subtipo-estabelecimento-mangara.html) (binding *required*), com os códigos `DSEI` e `PoloBase` do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento`. As invariantes `mangara-org-dsei` e `mangara-org-polo-base` exigem o identificador próprio e, no Polo Base, o `partOf`. Os demais estabelecimentos não têm subtipo nem `partOf`.
+O subtipo usa o ValueSet [Subtipo de Estabelecimento Mangará](ValueSet-subtipo-estabelecimento-mangara.html) (binding *required*), com os códigos `DSEI` e `PoloBase` do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento`. Todo vínculo da hierarquia usa a extensão `memberOf`: a unidade pertence ao Polo Base, e o Polo Base pertence ao DSEI. O `memberOf` do Polo Base aponta para uma organização com o identificador `dsei`, e o da unidade para uma com o identificador `polo-base`. As invariantes `mangara-org-dsei` e `mangara-org-polo-base` exigem o identificador próprio, o `memberOf` único no Polo Base e nenhum `memberOf` no DSEI. `partOf` não é usado.
 
 ### Conformidade com o BR Core
 
