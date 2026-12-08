@@ -4,18 +4,24 @@ Este perfil define como um estabelecimento de saúde do Mangará Digital é repr
 
 Cada organização tem exatamente uma [Location](StructureDefinition-location-mangara.html), que é o seu local físico.
 
+### Fonte dos dados
+
+O cadastro segue o CNES. Nome fantasia, razão social, tipo de estabelecimento, CNPJ, endereço, telefone e e-mail são os que constam no CNES; a Location recebe do CNES as coordenadas (latitude e longitude), quando ele as tiver. O DSEI e o Polo Base sem CNES são cadastrados com os dados da gestão da saúde indígena.
+
+Um CNES identifica uma única organização. Quando duas organizações têm o mesmo CNES, permanece ativa a que confere com o CNES; a outra fica com `active = false`, a sua Location com `status = inactive`, e as referências a ela (por exemplo, `Encounter.serviceProvider`) passam para a que permanece.
+
 ### Regras
 
 | Elemento | Regra |
 |---|---|
-| `identifier` | CNES obrigatório, com 7 dígitos (zeros à esquerda), `use = official` e `type = v2-0203#PRN`. Só o DSEI e o Polo Base podem não ter CNES: nesse caso são identificados pelo código próprio (invariante `mangara-org-identificador`). CNPJ opcional, com 14 dígitos e `type = v2-0203#TAX`. Outros identificadores não são previstos: os do NamingSystem da RNDS, gravados por integrações antigas, são mantidos ao lado dos de `saude.gov.br`, mas não devem ser criados. |
+| `identifier` | CNES obrigatório, com 7 dígitos (zeros à esquerda), `use = official` e `type = v2-0203#PRN`. Só o DSEI e o Polo Base podem não ter CNES: nesse caso são identificados pelo código próprio (invariante `mangara-org-identificador`). CNPJ opcional, com 14 dígitos e `type = v2-0203#TAX`. Cada identificador aparece uma vez, só com o system de `saude.gov.br`. Outros identificadores não são previstos: os do NamingSystem da RNDS (`http://rnds.saude.gov.br/fhir/r4/NamingSystem/...`), gravados por integrações antigas, não são usados (invariante `mangara-org-sem-rnds`, de aviso). |
 | `active` | Obrigatório. A organização inativa fica com `active = false`. |
-| `type` | Obrigatório: um código do ValueSet `BRTipoEstabelecimentoSaude` com o `display` oficial. DSEI, Polo Base e unidades indígenas usam `72` (Unidade de Atenção à Saúde Indígena). |
-| `name` | Nome fantasia. |
-| `alias` | Razão social. Obrigatório (BR Core). |
-| `telecom` | `use = work`. Telefone só com dígitos e com DDD (10 ou 11 dígitos). A invariante `mangara-telefone` é um aviso: as cargas trouxeram telefones incompletos do CNES, que não têm correção automática. |
-| `address` | Obrigatório (BR Core), com `use = work` e `type = physical`. `state` com a sigla da UF, `city` com o nome do município (código IBGE na extensão `br-core-address-municipio`), `postalCode` com 8 dígitos e `country = BR`. |
-| `contact` | No máximo um: o responsável administrativo, com `purpose = contactentity-type#ADMIN` e nome. |
+| `type` | Obrigatório: o tipo de estabelecimento do CNES, um código do ValueSet `BRTipoEstabelecimentoSaude` com o `display` oficial (em maiúsculas e sem acento). DSEI e Polo Base sem CNES usam `72` (UNIDADE DE ATENCAO A SAUDE INDIGENA). |
+| `name` | Nome fantasia do CNES. |
+| `alias` | Razão social do CNES (ou da mantenedora). Obrigatório (BR Core). O Polo Base sem razão social própria repete o nome. |
+| `telecom` | `use = work`. Telefone só com dígitos e com DDD (10 ou 11 dígitos). Telefone e e-mail do CNES. A invariante `mangara-telefone` é um aviso: as cargas trouxeram telefones incompletos, que se corrigem pelo CNES. |
+| `address` | Obrigatório (BR Core): o endereço do CNES, com `use = work` e `type = physical`. `state` com a sigla da UF, `city` com o nome do município (código IBGE na extensão `br-core-address-municipio`), `postalCode` com 8 dígitos e `country = BR`. |
+| `contact` | No máximo um: o responsável administrativo, com `purpose = contactentity-type#ADMIN` (`display = Administrative`) e nome. |
 
 ### Saúde indígena
 
@@ -25,7 +31,7 @@ A rede da saúde indígena é uma hierarquia de três níveis: DSEI, Polo Base e
 |---|---|---|---|
 | DSEI | `DSEI` | `https://saude.gov.br/fhir/sid/dsei` (obrigatório) | — |
 | Polo Base | `PoloBase` | `https://saude.gov.br/fhir/sid/polo-base` (obrigatório) | `partOf` para o DSEI (obrigatório) |
-| Unidade indígena (UBSI, posto, CASAI) | sem subtipo | — | extensão `br-core-organization-memberof` para o Polo Base, uma por Polo Base |
+| Unidade indígena (UBSI, posto, CASAI) | sem subtipo | — | extensão `br-core-organization-memberof` para o Polo Base, uma por Polo Base; a unidade que não pertence a um Polo Base aponta para o DSEI |
 
 O subtipo usa o ValueSet [Subtipo de Estabelecimento Mangará](ValueSet-subtipo-estabelecimento-mangara.html) (binding *required*), com os códigos `DSEI` e `PoloBase` do CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento`. As invariantes `mangara-org-dsei` e `mangara-org-polo-base` exigem o identificador próprio e, no Polo Base, o `partOf`. Os demais estabelecimentos não têm subtipo nem `partOf`.
 

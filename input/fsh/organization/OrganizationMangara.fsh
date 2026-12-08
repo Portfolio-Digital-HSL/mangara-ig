@@ -7,10 +7,10 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 * ^experimental = false
 
 // Identificadores: os slices são do BR Core; aqui se acrescentam o tipo e o formato.
-* obeys mangara-org-identificador
+* obeys mangara-org-identificador and mangara-org-sem-rnds
 * identifier MS
 * identifier ^short = "CNES (ou código do DSEI / Polo Base)"
-* identifier ^comment = "Todo estabelecimento tem o CNES. DSEI e Polo Base sem CNES são identificados pelo código próprio (`dsei` ou `polo-base`). Outros identificadores não são previstos; os do NamingSystem da RNDS (`http://rnds.saude.gov.br/fhir/r4/NamingSystem/cnes` e `.../cnpj`), gravados por integrações antigas, são mantidos ao lado dos de `saude.gov.br`, mas não devem ser criados."
+* identifier ^comment = "Todo estabelecimento tem o CNES. DSEI e Polo Base sem CNES são identificados pelo código próprio (`dsei` ou `polo-base`). Outros identificadores não são previstos. Cada identificador aparece uma vez, só com o system de `saude.gov.br`: os do NamingSystem da RNDS (`http://rnds.saude.gov.br/fhir/r4/NamingSystem/cnes` e `.../cnpj`), gravados por integrações antigas, não são usados (invariante `mangara-org-sem-rnds`, de aviso). Um CNES identifica uma única organização."
 * identifier[cnes] MS
 * identifier[cnes].type 1..1 MS
 * identifier[cnes].value obeys mangara-cnes-formato
@@ -20,7 +20,7 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 * identifier[cnpj].type 1..1 MS
 * identifier[cnpj].type = $v2-0203#TAX
 * identifier[cnpj].value obeys mangara-org-cnpj-formato
-* identifier[cnpj] ^comment = "14 dígitos, sem máscara. `use = official` e `type = v2-0203#TAX`. Opcional."
+* identifier[cnpj] ^comment = "14 dígitos, sem máscara. `use = official` e `type = v2-0203#TAX`. Opcional; quando informado, é o CNPJ que consta no CNES."
 * identifier[dsei] MS
 * identifier[dsei].type 1..1 MS
 * identifier[dsei].type = $v2-0203#PRN
@@ -33,17 +33,19 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 * identifier[poloBase] ^comment = "Código do Polo Base, só dígitos. Obrigatório quando o subtipo é `PoloBase`. `use = official` e `type = v2-0203#PRN`."
 
 * active 1..1 MS
-* active ^comment = "Sempre informado. A organização inativa continua no cadastro com `active = false`; sua Location fica com `status = inactive`."
+* active ^comment = "Sempre informado. A organização inativa continua no cadastro com `active = false`; sua Location fica com `status = inactive`. Quando duas organizações têm o mesmo CNES, permanece ativa a que confere com o CNES; a outra é inativada e as referências a ela (por exemplo, `Encounter.serviceProvider`) passam para a que permanece."
 
 * type 1..1 MS
 * type from $BRTipoEstabelecimentoSaude (required)
 * type ^short = "Tipo de estabelecimento (CNES)"
-* type ^comment = "Um código do ValueSet `BRTipoEstabelecimentoSaude`, com o `display` oficial. DSEI, Polo Base e unidades indígenas usam `72` (Unidade de Atenção à Saúde Indígena)."
+* type ^comment = "O tipo de estabelecimento que consta no CNES: um código do ValueSet `BRTipoEstabelecimentoSaude`, com o `display` oficial (em maiúsculas e sem acento, como no ValueSet). DSEI e Polo Base sem CNES usam `72` (UNIDADE DE ATENCAO A SAUDE INDIGENA)."
 
 * name MS
 * name ^short = "Nome fantasia"
+* name ^comment = "O nome fantasia que consta no CNES."
 * alias MS
 * alias ^short = "Razão social"
+* alias ^comment = "A razão social que consta no CNES (ou, na falta dela, a da mantenedora). Obrigatória (BR Core). O Polo Base sem razão social própria repete o nome."
 
 // Saúde indígena: subtipo e vínculos.
 * extension[subType] MS
@@ -55,16 +57,16 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 * partOf ^short = "DSEI do Polo Base"
 * partOf ^comment = "Obrigatório no Polo Base, apontando para a organização do DSEI a que ele pertence. Não é usado nos demais estabelecimentos."
 * extension[memberOf] MS
-* extension[memberOf] ^short = "Polo Base da unidade indígena"
-* extension[memberOf] ^comment = "Na unidade de saúde indígena (UBSI, posto, CASAI), aponta para o Polo Base a que ela está vinculada. Uma unidade pode estar vinculada a mais de um Polo Base."
+* extension[memberOf] ^short = "Polo Base (ou DSEI) da unidade indígena"
+* extension[memberOf] ^comment = "Na unidade de saúde indígena (UBSI, posto, CASAI), aponta para o Polo Base a que ela está vinculada; a unidade que não pertence a um Polo Base aponta direto para o DSEI. Uma unidade pode estar vinculada a mais de um Polo Base. Não é usado no DSEI nem no Polo Base."
 
 * telecom MS
 * telecom obeys mangara-telefone
-* telecom ^comment = "`use = work`. Telefone só com dígitos, com DDD (10 ou 11 dígitos). A regra é um aviso, não um erro: as cargas trouxeram telefones incompletos do CNES (sem DDD ou com dígitos a menos), que não têm correção automática."
+* telecom ^comment = "`use = work`. Telefone e e-mail do CNES. Telefone só com dígitos, com DDD (10 ou 11 dígitos). A regra é um aviso, não um erro: as cargas trouxeram telefones incompletos (sem DDD ou com dígitos a menos), que se corrigem pelo CNES."
 
 // Endereço: como no Patient — UF na sigla, município pelo nome, código IBGE na extensão.
 * address MS
-* address ^comment = "Endereço físico do estabelecimento: `use = work` e `type = physical`."
+* address ^comment = "Endereço físico do estabelecimento, como consta no CNES: `use = work` e `type = physical`. É o mesmo endereço da Location."
 * address.extension[municipio] MS
 * address.city MS
 * address.city ^comment = "Nome do município. O código IBGE vai na extensão `municipio`, nunca em `city`."
@@ -81,6 +83,7 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 * contact ^short = "Responsável administrativo"
 * contact.purpose 1..1 MS
 * contact.purpose = $contactentity-type#ADMIN
+* contact.purpose ^comment = "`contactentity-type#ADMIN`, com `display = Administrative`."
 * contact.name 1..1 MS
 * contact.name.text 1..1 MS
 
@@ -88,6 +91,11 @@ Invariant: mangara-org-identificador
 Description: "O estabelecimento tem CNES. Só o DSEI e o Polo Base podem não ter CNES."
 Expression: "identifier.where(system = 'https://saude.gov.br/fhir/sid/cnes').exists() or extension.where(url = 'https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-subtype').value.ofType(CodeableConcept).coding.where(code = 'DSEI' or code = 'PoloBase').exists()"
 Severity: #error
+
+Invariant: mangara-org-sem-rnds
+Description: "Os identificadores usam os systems de saude.gov.br, não os do NamingSystem da RNDS."
+Expression: "identifier.where(system.startsWith('http://rnds.saude.gov.br/')).empty()"
+Severity: #warning
 
 Invariant: mangara-org-dsei
 Description: "O DSEI tem o identificador dsei."
