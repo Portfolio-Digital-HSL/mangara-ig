@@ -8,7 +8,10 @@ Cada organização tem exatamente uma [Location](StructureDefinition-location-ma
 
 O cadastro segue o CNES. Nome fantasia, razão social, tipo de estabelecimento, CNPJ, endereço, telefone e e-mail são os que constam no CNES; a Location recebe do CNES as coordenadas (latitude e longitude), quando ele as tiver. O DSEI e o Polo Base sem CNES são cadastrados com os dados da gestão da saúde indígena.
 
-Um CNES identifica uma única organização. Quando duas organizações têm o mesmo CNES, permanece ativa a que confere com o CNES; a outra fica com `active = false`, a sua Location com `status = inactive`, e as referências a ela (por exemplo, `Encounter.serviceProvider`) passam para a que permanece.
+Um CNES identifica uma única organização. Quando duas organizações têm o mesmo CNES, permanece ativa a que confere com o CNES. Antes de inativar a outra (`active = false`):
+
+- todas as referências a ela passam para a que permanece: `Encounter.serviceProvider`, `Location.managingOrganization`, `PractitionerRole.organization`, `Patient.managingOrganization`, `partOf`, `memberOf` e as demais; a referência por `identifier` leva o CNES da que permanece;
+- a sua Location passa para a que permanece, se esta não tiver Location; senão, fica com `status = inactive` e as referências a ela passam para a Location da que permanece.
 
 ### Regras
 

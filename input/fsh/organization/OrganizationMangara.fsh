@@ -33,7 +33,7 @@ Description: "Estabelecimento de saúde ou unidade de gestão da saúde indígen
 * identifier[poloBase] ^comment = "Código do Polo Base, só dígitos. Obrigatório quando o subtipo é `PoloBase`. `use = official` e `type = v2-0203#PRN`."
 
 * active 1..1 MS
-* active ^comment = "Sempre informado. A organização inativa continua no cadastro com `active = false`; sua Location fica com `status = inactive`. Quando duas organizações têm o mesmo CNES, permanece ativa a que confere com o CNES; a outra é inativada e as referências a ela (por exemplo, `Encounter.serviceProvider`) passam para a que permanece."
+* active ^comment = "Sempre informado. A organização inativa continua no cadastro com `active = false`; sua Location fica com `status = inactive`. Quando duas organizações têm o mesmo CNES, permanece ativa a que confere com o CNES. Antes de inativar a outra, todas as referências a ela (`Encounter.serviceProvider`, `Location.managingOrganization`, `PractitionerRole.organization`, `Patient.managingOrganization`, `partOf`, `memberOf` e as demais) passam para a que permanece, e a referência por `identifier` leva o CNES da que permanece. A Location da inativada passa para a que permanece, se esta não tiver Location; senão, fica com `status = inactive` e as referências a ela passam para a Location da que permanece."
 
 * type 1..1 MS
 * type from $BRTipoEstabelecimentoSaude (required)
