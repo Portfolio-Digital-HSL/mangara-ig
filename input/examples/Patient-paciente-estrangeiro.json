@@ -74,7 +74,10 @@
       "city": "Boa Vista",
       "state": "RR",
       "postalCode": "69300000",
-      "country": "BR"
+      "country": "BR",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ]
 }
