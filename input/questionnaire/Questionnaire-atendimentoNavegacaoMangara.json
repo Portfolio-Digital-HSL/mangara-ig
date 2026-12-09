@@ -594,7 +594,7 @@
           "text": "Motivo de não ter conseguido contato",
           "type": "choice",
           "required": true,
-          "answerValueSet": "https://mangara.hsl.org.br/fhir/ValueSet/MotivoInsucessoContato",
+          "answerValueSet": "http://terminology.hl7.org/ValueSet/communication-not-done-reason",
           "enableWhen": [
             {
               "question": "conseguiuContato",
