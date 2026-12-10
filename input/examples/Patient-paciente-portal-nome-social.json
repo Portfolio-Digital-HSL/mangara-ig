@@ -82,11 +82,17 @@
   "telecom": [
     {
       "system": "phone",
-      "value": "85999990000"
+      "value": "85999990000",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     },
     {
       "system": "email",
-      "value": "paciente1@exemplo.com.br"
+      "value": "paciente1@exemplo.com.br",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ],
   "gender": "female",
@@ -95,7 +101,10 @@
     {
       "city": "Baturité",
       "state": "CE",
-      "postalCode": "62000000"
+      "postalCode": "62000000",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ],
   "managingOrganization": {

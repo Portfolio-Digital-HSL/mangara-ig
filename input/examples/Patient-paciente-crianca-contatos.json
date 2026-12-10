@@ -60,7 +60,10 @@
       "city": "Caruaru",
       "state": "PE",
       "postalCode": "55000000",
-      "country": "BR"
+      "country": "BR",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ],
   "contact": [

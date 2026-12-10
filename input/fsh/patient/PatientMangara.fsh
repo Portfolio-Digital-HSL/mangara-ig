@@ -56,11 +56,21 @@ Description: "Paciente atendido no Mangará Digital. Especializa o BR Core Patie
 * active ^comment = "A ausência de `active` indica paciente ativo. `active = false` é usado apenas em cadastros desativados por duplicidade, sempre com `link` do tipo `replaced-by` apontando para o cadastro que permanece."
 
 * birthDate MS
+
+// Vigência do contato e do endereço: nada é sobrescrito nem removido; a entrada
+// alterada ou apagada é encerrada em period.end e o novo valor entra com
+// period.start. Vigente é a entrada sem period.end.
 * telecom MS
+* telecom ^comment = "Telefone e e-mail com vigência em `period`. A entrada nasce com `period.start` (data do cadastro). Ao ser alterada ou apagada, não é sobrescrita nem removida: recebe `period.end` (data da atualização), e o novo valor entra numa nova entrada com `period.start` nesse mesmo instante. Vigente é a entrada sem `period.end`, e é a única exibida pelo Mangará Digital. As vigentes vêm antes das encerradas."
+* telecom.period MS
+* telecom.period ^short = "Vigência: início = cadastro; fim = atualização"
 
 // Endereço: como sugere o BR Core — UF na sigla, município por nome em city e,
 // opcionalmente, o código IBGE na extensão br-core-address-municipio.
 * address MS
+* address ^comment = "Endereço com vigência em `period`, como o `telecom`: o vigente (sem `period.end`) vem primeiro; qualquer mudança encerra o vigente com `period.end` (data da atualização) e grava um novo endereço completo com `period.start`."
+* address.period MS
+* address.period ^short = "Vigência: início = cadastro; fim = atualização"
 * address.extension[municipio] MS
 * address.city ^comment = "Nome do município. O código IBGE vai na extensão `municipio`, nunca em `city`."
 * address.city obeys mangara-end-cidade-nome

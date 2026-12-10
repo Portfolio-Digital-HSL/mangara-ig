@@ -8,7 +8,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Paciente identificado por CPF e CNS, com sexo ao nascer, identidade de gênero, raça/cor e a mãe como contato.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Paciente identificado por CPF e CNS, com sexo ao nascer, identidade de gênero, raça/cor e a mãe como contato. O telefone foi trocado: o anterior está encerrado em <code>period.end</code> e o atual é o que não tem fim.</p></div>"
   },
   "extension": [
     {
@@ -90,11 +90,25 @@
   "telecom": [
     {
       "system": "phone",
-      "value": "85999990000"
+      "value": "85988887777",
+      "period": {
+        "start": "2026-12-08T10:30:00-03:00"
+      }
     },
     {
       "system": "email",
-      "value": "paciente2@exemplo.com.br"
+      "value": "paciente2@exemplo.com.br",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
+    },
+    {
+      "system": "phone",
+      "value": "85999990000",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00",
+        "end": "2026-12-08T10:30:00-03:00"
+      }
     }
   ],
   "gender": "male",
@@ -106,7 +120,10 @@
       "city": "Maranguape",
       "state": "CE",
       "postalCode": "61000000",
-      "country": "BR"
+      "country": "BR",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ],
   "contact": [

@@ -64,7 +64,10 @@
       "use": "home",
       "type": "physical",
       "state": "AM",
-      "country": "BR"
+      "country": "BR",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ],
   "contact": [

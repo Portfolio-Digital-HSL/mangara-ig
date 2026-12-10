@@ -106,11 +106,17 @@
   "telecom": [
     {
       "system": "phone",
-      "value": "48999990000"
+      "value": "48999990000",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     },
     {
       "system": "email",
-      "value": "paciente3@exemplo.com.br"
+      "value": "paciente3@exemplo.com.br",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ],
   "gender": "female",
@@ -137,7 +143,10 @@
       "city": "Biguaçu",
       "state": "SC",
       "postalCode": "88000000",
-      "country": "BR"
+      "country": "BR",
+      "period": {
+        "start": "2025-03-01T08:00:00-03:00"
+      }
     }
   ],
   "managingOrganization": {

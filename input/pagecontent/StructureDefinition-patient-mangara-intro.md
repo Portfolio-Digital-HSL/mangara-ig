@@ -15,7 +15,34 @@ Este perfil define como um paciente atendido no Mangará Digital é representado
 | `name` | Obrigatório, com `text` obrigatório. O nome civil tem `use = official`. O nome social é um segundo nome com `use = usual` (nunca `nickname`). |
 | `active` | A ausência indica paciente ativo. `false` apenas em cadastros desativados por duplicidade, com `link` do tipo `replaced-by`. |
 | `contact` | Dois tipos, distinguidos pelo `relationship` (ver [Contatos e responsável legal](#contatos-e-responsável-legal)): a **mãe** (`v3-RoleCode#MTH`, no máximo uma) e os **contatos de emergência** (`v2-0131#C`, vários, com telefone). Outros contatos não são registrados em `Patient.contact`. |
-| `address` | Conforme o BR Core. `state` com a **sigla da UF** em 2 letras maiúsculas (SP, PE, RJ). `city` com o nome do município; o código IBGE, quando informado, vai na extensão `br-core-address-municipio`. `postalCode` com 8 dígitos e `country` com o código ISO `BR`. |
+| `telecom` | Telefone e e-mail com vigência em `period` (ver [Histórico de endereço e contato](#histórico-de-endereço-e-contato)). |
+| `address` | Com vigência em `period` (ver [Histórico de endereço e contato](#histórico-de-endereço-e-contato)). Conforme o BR Core. `state` com a **sigla da UF** em 2 letras maiúsculas (SP, PE, RJ). `city` com o nome do município; o código IBGE, quando informado, vai na extensão `br-core-address-municipio`. `postalCode` com 8 dígitos e `country` com o código ISO `BR`. |
+
+### Histórico de endereço e contato
+
+O endereço (`address`) e o telefone e o e-mail (`telecom`) do paciente guardam o histórico em `period`. Nenhum valor é sobrescrito nem removido.
+
+| Situação | Como fica |
+|---|---|
+| Endereço, telefone ou e-mail informado pela primeira vez | Nova entrada com `period.start` = data e hora do cadastro |
+| Valor alterado | A entrada vigente recebe `period.end` = data e hora da atualização, e o novo valor entra numa nova entrada com `period.start` igual a esse instante |
+| Valor apagado | A entrada vigente recebe `period.end`; nenhuma entrada nova |
+| Valor igual ao vigente | Nada muda |
+
+- **Vigente** é a entrada sem `period.end`. O Mangará Digital exibe e edita apenas o endereço, o telefone e o e-mail vigentes.
+- Qualquer mudança no endereço, mesmo de um só campo (por exemplo, o CEP ou a aldeia), encerra o endereço vigente e grava um novo endereço completo.
+- As entradas vigentes vêm **antes** das encerradas, para que quem lê o primeiro endereço ou o primeiro telefone/e-mail receba o atual.
+- `period.start` e `period.end` são `dateTime` com o fuso da plataforma (ex.: `2026-12-08T10:30:00-03:00`).
+- Registros gravados antes desta regra receberam `period.start` igual à data de cadastro do paciente (`meta.lastUpdated` da versão 1 do recurso).
+- A regra vale para `Patient.address` e `Patient.telecom`. Os telefones de `Patient.contact` e de `RelatedPerson` não usam vigência.
+
+```json
+"telecom": [
+  { "system": "phone", "use": "mobile", "value": "81988887777", "period": { "start": "2026-12-08T10:30:00-03:00" } },
+  { "system": "email", "value": "ana@exemplo.org", "period": { "start": "2025-03-01T08:00:00-03:00" } },
+  { "system": "phone", "use": "mobile", "value": "81911112222", "period": { "start": "2025-03-01T08:00:00-03:00", "end": "2026-12-08T10:30:00-03:00" } }
+]
+```
 
 ### Contatos e responsável legal
 
