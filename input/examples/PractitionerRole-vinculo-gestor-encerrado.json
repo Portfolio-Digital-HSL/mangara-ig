@@ -8,7 +8,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo encerrado (active = false, com period.end) do profissional de gestão.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo encerrado (active = false, com period.end) do profissional de gestão, com a ocupação (CBO) informada só no vínculo.</p></div>"
   },
   "active": false,
   "period": {
@@ -37,7 +37,8 @@
   ],
   "healthcareService": [
     {
-      "display": "Teleconsultoria"
+      "reference": "HealthcareService/servico-teleinterconsulta",
+      "display": "Teleinterconsulta APOST RAPS"
     }
   ]
 }

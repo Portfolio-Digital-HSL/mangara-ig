@@ -8,7 +8,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo ativo do médico com a unidade básica, com os serviços de teleconsultoria e teleinterconsulta.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo ativo do médico com a unidade básica, com os serviços de teleinterconsulta e de grupo terapêutico da própria unidade.</p></div>"
   },
   "active": true,
   "period": {
@@ -36,10 +36,12 @@
   ],
   "healthcareService": [
     {
-      "display": "Teleconsultoria"
+      "reference": "HealthcareService/servico-teleinterconsulta",
+      "display": "Teleinterconsulta APOST RAPS"
     },
     {
-      "display": "Teleinterconsulta"
+      "reference": "HealthcareService/servico-grupo-terapeutico",
+      "display": "Grupo Terapêutico - Terça"
     }
   ]
 }

@@ -8,7 +8,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo com agenda: enfermeira no DSEI, com local, horários, bloqueio e duração da consulta.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo com agenda: enfermeira no DSEI, com local, horários, bloqueio e duração da consulta. Presta a colposcopia do DSEI e participa da teleinterconsulta prestada por outra organização.</p></div>"
   },
   "extension": [
     {
@@ -53,7 +53,12 @@
   ],
   "healthcareService": [
     {
-      "display": "Teleinterconsulta"
+      "reference": "HealthcareService/servico-colposcopia",
+      "display": "Colposcopia"
+    },
+    {
+      "reference": "HealthcareService/servico-teleinterconsulta",
+      "display": "Teleinterconsulta APOST RAPS"
     }
   ],
   "availableTime": [
