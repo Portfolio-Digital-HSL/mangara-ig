@@ -2,7 +2,7 @@ Profile: PractitionerMangara
 Parent: $BRCorePractitioner
 Id: practitioner-mangara
 Title: "Profissional Mangará"
-Description: "Profissional de saúde ou de gestão que atua no Mangará Digital. Especializa o BR Core Practitioner: exige o CPF, o sexo, um telefone e um e-mail, define o formato do CNS, do registro no conselho profissional e da ocupação (CBO) e prevê o nome social."
+Description: "Profissional de saúde ou de gestão que atua no Mangará Digital. Especializa o BR Core Practitioner: exige o CPF, o sexo, a ocupação (CBO), um telefone e um e-mail, define o formato do CNS e do registro no conselho profissional e prevê o nome social."
 * ^status = #draft
 * ^experimental = false
 
@@ -93,9 +93,9 @@ Description: "Profissional de saúde ou de gestão que atua no Mangará Digital.
 * address.country obeys mangara-end-pais
 
 // Ocupação: o CBO em qualification. O conselho não vai aqui: fica em identifier.
-* qualification 0..1 MS
-* qualification ^short = "Ocupação principal (CBO)"
-* qualification ^comment = "Opcional; quando informada, é uma só (o BR Core admite no máximo uma), com a ocupação principal do profissional. A ocupação exercida em cada estabelecimento é obrigatória no vínculo (`PractitionerRole.code`). O registro no conselho fica em `identifier`, não em `qualification`."
+* qualification 1..1 MS
+* qualification ^short = "Ocupação (CBO), obrigatória"
+* qualification ^comment = "Exatamente uma (o BR Core admite no máximo uma), com a ocupação principal do profissional. O registro no conselho fica em `identifier`, não em `qualification`."
 * qualification.code 1..1 MS
 * qualification.code.coding 1..1 MS
 * qualification.code.coding.system 1..1 MS

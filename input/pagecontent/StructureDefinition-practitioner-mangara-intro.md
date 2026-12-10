@@ -16,7 +16,7 @@ O vínculo do profissional com um estabelecimento, a ocupação nesse vínculo e
 | `gender` | Obrigatório. Quando o profissional não informa, o sexo pode ser obtido no CADSUS pelo CPF. |
 | `birthDate` | Opcional. |
 | `address` | Opcional. Endereço profissional com `use = work`. `state` tem a sigla da UF, `city` o nome do município (o código IBGE vai na extensão `br-core-address-municipio`), `postalCode` 8 dígitos e `country = BR`. |
-| `qualification` | Opcional; quando informada, é uma só (o BR Core admite no máximo uma). Traz a ocupação principal: um código CBO de 6 dígitos no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`, com o `display` oficial. A ocupação exercida em cada estabelecimento é obrigatória no [vínculo](StructureDefinition-practitioner-role-mangara.html) (`PractitionerRole.code`). O registro no conselho não vai em `qualification`. |
+| `qualification` | Obrigatória, exatamente uma (o BR Core admite no máximo uma). Traz a ocupação principal: um código CBO de 6 dígitos no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`, com o `display` oficial. O registro no conselho não vai em `qualification`. |
 | `communication` | Idioma de atendimento: `urn:ietf:bcp:47#pt-BR`. |
 
 ### Conselho profissional

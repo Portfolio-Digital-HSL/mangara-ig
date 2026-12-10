@@ -13,7 +13,7 @@ Cada vínculo registra a ocupação (CBO) do profissional naquele estabeleciment
 | `practitioner` | Obrigatório (BR Core): referência a um [Profissional Mangará](StructureDefinition-practitioner-mangara.html). |
 | `organization` | Obrigatório (BR Core): referência a uma [Organização Mangará](StructureDefinition-organization-mangara.html), com o nome em `display`. |
 | `code` | Obrigatório (BR Core): exatamente um código CBO de 6 dígitos no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`, com o `display` oficial: a ocupação exercida neste vínculo. Quando o vínculo não informa outra, usa-se a ocupação principal do profissional (`Practitioner.qualification`). Vale também para os vínculos com agenda. |
-| `healthcareService` | Obrigatório: ao menos uma referência aos [serviços](StructureDefinition-healthcareservice-mangara.html) que o profissional presta ou de que participa no vínculo. O serviço pode ser do próprio estabelecimento ou de outra organização: nos serviços de telessaúde (Teleconsultoria e Teleinterconsulta), o profissional do estabelecimento solicitante aponta para o serviço da organização que presta a telessaúde. Vale também para os vínculos com agenda. |
+| `healthcareService` | Obrigatório: ao menos uma referência a um [serviço](StructureDefinition-healthcareservice-mangara.html) (HealthcareService) do vínculo. Vale também para os vínculos com agenda. |
 | `location` | Local de atendimento da agenda, quando houver: referência a um [Local Mangará](StructureDefinition-location-mangara.html). |
 
 ### Agenda

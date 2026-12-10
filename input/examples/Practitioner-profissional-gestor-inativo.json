@@ -8,7 +8,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Profissional de gestão sem conselho, identificado só pelo CPF, inativo. A ocupação (CBO) está só no vínculo.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Profissional de gestão sem conselho, identificado só pelo CPF, inativo.</p></div>"
   },
   "identifier": [
     {
@@ -50,6 +50,20 @@
     }
   ],
   "gender": "male",
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO",
+            "code": "252105",
+            "display": "ADMINISTRADOR"
+          }
+        ],
+        "text": "ADMINISTRADOR"
+      }
+    }
+  ],
   "communication": [
     {
       "coding": [

@@ -37,7 +37,7 @@ Description: "Vínculo de um profissional com um estabelecimento no Mangará Dig
 
 * healthcareService 1..* MS
 * healthcareService ^short = "Serviços que o profissional presta no vínculo (obrigatório)"
-* healthcareService ^comment = "Ao menos uma referência a um HealthcareService que o profissional presta ou de que participa no vínculo. Pode ser um serviço do próprio estabelecimento ou de outra organização: nos serviços de telessaúde (Teleconsultoria e Teleinterconsulta), o profissional do estabelecimento solicitante aponta para o serviço da organização que presta a telessaúde. Vale também para os vínculos com agenda."
+* healthcareService ^comment = "Ao menos uma referência a um HealthcareService do vínculo. Vale também para os vínculos com agenda."
 
 * location MS
 * location only Reference(LocationMangara)
