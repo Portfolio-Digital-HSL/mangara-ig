@@ -35,7 +35,7 @@ Description: "Serviço de saúde oferecido por uma organização do Mangará Dig
 * type 1..1 MS
 * type from ServicosMangaraVS (extensible)
 * type ^short = "Tipo de serviço"
-* type ^comment = "Um código do CodeSystem Serviços Mangará (`https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos`). Procedimentos sem código no catálogo usam a Tabela SUS (`BRTabelaSUS`), por exemplo `0211040029` (Colposcopia). O código não muda depois de criado: outro tipo é outro serviço. É copiado para o `serviceType` de Schedule, Slot e Appointment."
+* type ^comment = "Um código do CodeSystem Serviços Mangará (`https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos`). Procedimentos sem código no catálogo usam a Tabela SUS (`BRTabelaSUS`), por exemplo `0211040029` (Colposcopia). O serviço que reúne os procedimentos de uma forma de organização da Tabela SUS usa a forma (`BRFormaOrganizacaoTabelaSUS`), por exemplo `021104` (Diagnóstico em ginecologia-obstetrícia). O código não muda depois de criado: outro tipo é outro serviço. É copiado para o `serviceType` de Schedule, Slot e Appointment."
 * type.coding 1..1 MS
 * type.coding.system 1..1 MS
 * type.coding.code 1..1 MS

@@ -28,7 +28,7 @@
         {
           "system": "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos",
           "code": "TELEICRAPS",
-          "display": "Teleinterconsulta APOST RAPS"
+          "display": "Teleinterconsulta APOST Raps"
         }
       ]
     }

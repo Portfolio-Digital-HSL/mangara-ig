@@ -24,7 +24,7 @@
     }
   ],
   "code": {
-    "coding": [ { "system": "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos", "code": "GRRUTERAP", "display": "Grupo Terapêutico" } ],
+    "coding": [ { "system": "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos", "code": "GRRUTERAP", "display": "Grupo Terapêutico APOST Raps" } ],
     "text": "Grupo Terapêutico"
   },
   "subject": { "reference": "Patient/paciente-portal-nome-social" },
