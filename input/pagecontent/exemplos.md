@@ -34,7 +34,7 @@ Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem 
 | Exemplo | O que mostra |
 |---|---|
 | [DSEI](Organization-organizacao-dsei.html) / [local](Location-local-dsei.html) | Subtipo `DSEI` com CNES e código do DSEI. |
-| [Polo Base](Organization-organizacao-polo-base.html) / [local](Location-local-polo-base.html) | Subtipo `PoloBase`, código do Polo Base e `partOf` para o DSEI. |
+| [Polo Base](Organization-organizacao-polo-base.html) / [local](Location-local-polo-base.html) | Subtipo `PoloBase`, código do Polo Base e `memberOf` para o DSEI. |
 | [Unidade indígena](Organization-organizacao-ubsi.html) / [local](Location-local-ubsi.html) | UBSI vinculada ao Polo Base pela extensão `memberof`, com posição geográfica no local. |
 | [Unidade básica](Organization-organizacao-ubs.html) / [local](Location-local-ubs.html) | Estabelecimento com CNES, CNPJ, telefone e responsável administrativo. |
 

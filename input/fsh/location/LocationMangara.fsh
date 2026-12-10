@@ -50,12 +50,12 @@ Description: "Local físico de um estabelecimento de saúde do Mangará Digital.
 * address.country obeys mangara-end-pais
 
 * position MS
-* position ^comment = "Latitude e longitude do estabelecimento (WGS84), quando conhecidas."
+* position ^comment = "Latitude e longitude do estabelecimento (WGS84), como constam no CNES. Opcional: gravado sempre que o CNES tiver as coordenadas."
 
 * managingOrganization 1..1 MS
 * managingOrganization only Reference(OrganizationMangara)
 * managingOrganization ^short = "Organização do local"
-* managingOrganization ^comment = "A organização de que esta Location é o local físico. Cada organização tem uma única Location."
+* managingOrganization ^comment = "A organização de que esta Location é o local físico. Cada organização tem uma única Location; a organização que ainda não tem Location ganha uma, com o nome, o endereço e as coordenadas do CNES."
 
 Invariant: mangara-loc-identificador
 Description: "O identificador é o CNES (7 dígitos) ou, sem CNES, o código do DSEI ou do Polo Base."

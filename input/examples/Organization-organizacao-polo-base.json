@@ -8,7 +8,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Polo Base vinculado ao DSEI por partOf.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Polo Base vinculado ao DSEI pela extensão memberof.</p></div>"
   },
   "extension": [
     {
@@ -21,6 +21,13 @@
             "display": "Polo-base Saúde Indígena"
           }
         ]
+      }
+    },
+    {
+      "url": "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-memberof",
+      "valueReference": {
+        "reference": "Organization/organizacao-dsei",
+        "display": "DSEI RIO VERDE"
       }
     }
   ],
@@ -82,9 +89,5 @@
       "postalCode": "69750000",
       "country": "BR"
     }
-  ],
-  "partOf": {
-    "reference": "Organization/organizacao-dsei",
-    "display": "DSEI RIO VERDE"
-  }
+  ]
 }
