@@ -594,7 +594,7 @@
           "text": "Motivo de não ter conseguido contato",
           "type": "choice",
           "required": true,
-          "answerValueSet": "https://mangara.hsl.org.br/fhir/ValueSet/MotivoInsucessoContato",
+          "answerValueSet": "http://terminology.hl7.org/ValueSet/communication-not-done-reason",
           "enableWhen": [
             {
               "question": "conseguiuContato",
@@ -747,10 +747,10 @@
             },
             {
               "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-              "valueMarkdown": "→ Task.statusReason.coding (mesmo CS MotivoInsucessoContato usado em Communication.statusReason; A CRIAR no OCL). Se 'outro', descrever em resumoEncerramento."
+              "valueMarkdown": "→ Task.statusReason.coding (mesmo CS  HL7 communication-not-done-reason). Se 'outro', descrever em resumoEncerramento."
             }
           ],
-          "answerValueSet": "https://mangara.hsl.org.br/fhir/ValueSet/MotivoInsucessoContato"
+          "answerValueSet": "http://hl7.org/fhir/ValueSet/communication-not-done-reason"
         },
         {
           "linkId": "resumoEncerramento",
