@@ -1,0 +1,80 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Flag/marcador-grupo-terapeutico> a fhir:Flag ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "marcador-grupo-terapeutico"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Participação do paciente no grupo terapêutico 00100 do APOST RAPS, encerrada.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubs> ;
+       fhir:Reference.reference [ fhir:value "Organization/organizacao-ubs" ] ;
+       fhir:Reference.display [ fhir:value "UBS CENTRO" ]
+     ]
+  ] ;
+  fhir:Flag.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+     fhir:Identifier.value [ fhir:value "GRRUTERAP" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.system [ fhir:value "https://mangara.hsl.org.br/fhir/sid/group-number" ] ;
+     fhir:Identifier.value [ fhir:value "00100" ]
+  ] ;
+  fhir:Flag.status [ fhir:value "inactive"] ;
+  fhir:Flag.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos" ] ;
+       fhir:Coding.code [ fhir:value "APOST" ] ;
+       fhir:Coding.display [ fhir:value "APOST RAPS" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "APOST RAPS" ]
+  ] ;
+  fhir:Flag.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+       fhir:Coding.code [ fhir:value "GRRUTERAP" ] ;
+       fhir:Coding.display [ fhir:value "Grupo Terapêutico APOST Raps" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Grupo Terapêutico" ]
+  ] ;
+  fhir:Flag.subject [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-portal-nome-social> ;
+     fhir:Reference.reference [ fhir:value "Patient/paciente-portal-nome-social" ]
+  ] ;
+  fhir:Flag.period [
+     fhir:Period.start [ fhir:value "2026-10-05T09:00:00-03:00"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2026-12-07T10:30:00-03:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Flag.author [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubs> ;
+     fhir:Reference.reference [ fhir:value "Organization/organizacao-ubs" ] ;
+     fhir:Reference.display [ fhir:value "UBS CENTRO" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Flag/marcador-grupo-terapeutico.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

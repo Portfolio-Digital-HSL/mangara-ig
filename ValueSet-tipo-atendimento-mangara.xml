@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="tipo-atendimento-mangara"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet tipo-atendimento-mangara</b></p><a name="tipo-atendimento-mangara"> </a><a name="hctipo-atendimento-mangara"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href="https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRModalidadeTelessaude.html">BRModalidadeTelessaude</a></li><li>Import all the codes that are contained in <a href="https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRAtendimentoPrestado.html">BR Atendimento Prestado</a></li></ul></div>
+  </text>
+  <url value="https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara"/>
+  <version value="0.1.0"/>
+  <name value="TipoAtendimentoMangaraVS"/>
+  <title value="Modalidade do Atendimento Mangará"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-11T12:25:28+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Modalidade do atendimento: as modalidades de telessaúde (`BRModalidadeTelessaude`) e os tipos de atendimento prestado (`BRAtendimentoPrestado`)."/>
+  <compose>
+    <include>
+      <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeTelessaude"/>
+    </include>
+    <include>
+      <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRAtendimentoPrestado"/>
+    </include>
+  </compose>
+</ValueSet>

@@ -1,0 +1,1262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="org.mangaradigital.fhir.mangara"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide org.mangaradigital.fhir.mangara</b></p><a name="org.mangaradigital.fhir.mangara"> </a><a name="hcorg.mangaradigital.fhir.mangara"> </a><h2>MangaraIG</h2><p>The official URL for this implementation guide is: </p><pre>https://mangaradigital.org/fhir/mangara/ImplementationGuide/org.mangaradigital.fhir.mangara</pre></div>
+  </text>
+  <url value="https://mangaradigital.org/fhir/mangara/ImplementationGuide/org.mangaradigital.fhir.mangara"/>
+  <version value="0.1.0"/>
+  <name value="MangaraIG"/>
+  <status value="draft"/>
+  <date value="2026-12-11T12:25:28+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <packageId value="org.mangaradigital.fhir.mangara"/>
+  <license value="CC0-1.0"/>
+  <fhirVersion value="4.0.1"/>
+  <dependsOn id="hl7tx">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology"/>
+    </extension>
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r4"/>
+    <version value="7.5.0"/>
+  </dependsOn>
+  <dependsOn id="hl7ext">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"/>
+    </extension>
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
+    <packageId value="hl7.fhir.uv.extensions.r4"/>
+    <version value="5.4.1"/>
+  </dependsOn>
+  <dependsOn id="br_gov_saude_br_core_fhir">
+    <uri value="https://br-core.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.br-core.fhir"/>
+    <packageId value="br.gov.saude.br-core.fhir"/>
+    <version value="1.7.1"/>
+  </dependsOn>
+  <dependsOn id="br_gov_saude_ips_fhir">
+    <uri value="https://ips.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.ips.fhir"/>
+    <packageId value="br.gov.saude.ips.fhir"/>
+    <version value="1.0.0"/>
+  </dependsOn>
+  <dependsOn id="br_gov_saude_terminologia_fhir">
+    <uri value="https://terminologia.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.terminologia.fhir"/>
+    <packageId value="br.gov.saude.terminologia.fhir"/>
+    <version value="1.1.0"/>
+  </dependsOn>
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="copyrightyear"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2026+"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="releaselabel"/>
+      </extension>
+      <extension url="value">
+        <valueString value="ci-build"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="autoload-resources"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-qa"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/qa"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-temp"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/pages"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-output"/>
+      </extension>
+      <extension url="value">
+        <valueString value="output"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-suppressed-warnings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/ignoreWarnings.txt"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-history"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://mangaradigital.org/fhir/mangara/history.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-md"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page-md.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-contact"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-context"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-copyright"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-jurisdiction"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-license"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-publisher"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-version"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-wg"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="active-tables"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="fmm-definition"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="propagate-status"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludelogbinaryformat"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="tabbed-snapshots"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Schedule"/>
+      </extension>
+      <reference>
+        <reference value="Schedule/agenda-grupo-terapeutico"/>
+      </reference>
+      <name value="Agenda do grupo terapêutico"/>
+      <description value="Agenda de um grupo terapêutico: HealthcareService, Practitioner e PractitionerRole, na Atenção Psicossocial."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Schedule"/>
+      </extension>
+      <reference>
+        <reference value="Schedule/agenda-colposcopia"/>
+      </reference>
+      <name value="Agenda do local"/>
+      <description value="Agenda de colposcopia em uma unidade de saúde indígena: HealthcareService e Location."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Schedule"/>
+      </extension>
+      <reference>
+        <reference value="Schedule/agenda-profissional"/>
+      </reference>
+      <name value="Agenda do profissional"/>
+      <description value="Agenda de consulta de um profissional: HealthcareService, Practitioner e PractitionerRole, com serviceType e serviceCategory."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/schedule-mangara"/>
+      </reference>
+      <name value="Agenda Mangará"/>
+      <description value="Agenda de um serviço de saúde, de um profissional ou de um local no Mangará Digital. Define quem a agenda atende (serviço, profissional e local), o período coberto e o serviço oferecido. Segue o BR Core Schedule, exceto por aceitar profissional e local em `actor`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/agendamento-cancelado"/>
+      </reference>
+      <name value="Agendamento cancelado"/>
+      <description value="Teleinterconsulta cancelada com o motivo codificado e em texto; o horário volta a ficar livre."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/agendamento-grupo-terapeutico"/>
+      </reference>
+      <name value="Agendamento de grupo terapêutico"/>
+      <description value="Sessão de grupo atendida com dois pacientes, a profissional e o seu vínculo."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/agendamento-teleinterconsulta"/>
+      </reference>
+      <name value="Agendamento de teleinterconsulta"/>
+      <description value="Teleinterconsulta agendada com especialista, solicitante e paciente, solicitação de origem, link da sala e motivo em CIAP-2."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/appointment-mangara"/>
+      </reference>
+      <name value="Agendamento Mangará"/>
+      <description value="Agendamento de um atendimento no Mangará Digital: consulta individual, sessão de grupo, teleinterconsulta, teleconsultoria ou procedimento. Exige o serviço, a modalidade assistencial, o tipo de agendamento, o horário, o serviço de saúde e o paciente (exceto na teleconsultoria), o horário de agenda reservado e o motivo do cancelamento."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/atendimento-grupo-sessao"/>
+      </reference>
+      <name value="Atendimento da sessão de grupo"/>
+      <description value="Sessão de grupo terapêutico por teleconsulta, com subject para o Group dos participantes."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/atendimento-teleinterconsulta"/>
+      </reference>
+      <name value="Atendimento de teleinterconsulta"/>
+      <description value="Teleinterconsulta com o profissional de referência, o especialista e um teleconsultor secundário, com motivo em CIAP-2 e conduta."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/atendimento-grupo-participante"/>
+      </reference>
+      <name value="Atendimento do participante do grupo"/>
+      <description value="Atendimento de um paciente na sessão de grupo, com partOf para o atendimento da sessão."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/encounter-mangara"/>
+      </reference>
+      <name value="Atendimento Mangará"/>
+      <description value="Atendimento (contato assistencial) realizado no Mangará Digital: teleconsulta, teleinterconsulta, teleconsultoria, sessão de grupo terapêutico ou atendimento psicossocial acompanhado pela equipe. Especializa o BR Core Encounter: fixa a modalidade assistencial em `class`, a modalidade do atendimento em `type`, o serviço do catálogo Mangará em `serviceType` e a conduta ao final do atendimento."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Schedule"/>
+      </extension>
+      <reference>
+        <reference value="Schedule/bloqueio-agenda"/>
+      </reference>
+      <name value="Bloqueio de agenda"/>
+      <description value="Bloqueio da agenda de um profissional: Practitioner e PractitionerRole, sem HealthcareService."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Slot"/>
+      </extension>
+      <reference>
+        <reference value="Slot/horario-bloqueio-feriado"/>
+      </reference>
+      <name value="Bloqueio de feriado"/>
+      <description value="Bloqueio da agenda (busy-unavailable) no feriado, sem serviço, com o motivo em comment."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/conduta-teleinterconsulta"/>
+      </reference>
+      <name value="Conduta da Teleinterconsulta"/>
+      <description value="Conduta definida pelo especialista ao final de uma teleinterconsulta."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/conduta-atendimento-mangara"/>
+      </reference>
+      <name value="Conduta do Atendimento Mangará"/>
+      <description value="Conduta ao final do atendimento: o motivo de desfecho nacional (`BRMotivoDesfecho`), a conduta da teleconsultoria (`BRCondutaTeleconsultoria`) e a conduta da teleinterconsulta."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/duracao-consulta-mangara"/>
+      </reference>
+      <name value="Duração da consulta Mangará"/>
+      <description value="Duração padrão de cada consulta da agenda do profissional, em minutos (UCUM)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/profissional-enfermeira-nome-social"/>
+      </reference>
+      <name value="Enfermeira com nome social"/>
+      <description value="Enfermeira com COREN e nome social (use = usual)."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Group"/>
+      </extension>
+      <reference>
+        <reference value="Group/grupo-terapeutico"/>
+      </reference>
+      <name value="Grupo terapêutico"/>
+      <description value="Grupo de participantes de uma sessão de grupo terapêutico, apontado pelo atendimento da sessão."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/slot-mangara"/>
+      </reference>
+      <name value="Horário de Agenda Mangará"/>
+      <description value="Horário de uma agenda do Mangará Digital: vaga de atendimento (livre ou ocupada) ou bloqueio (feriado, ausência, outra demanda). Exige, fora dos bloqueios, o serviço do catálogo Mangará, a modalidade assistencial e o tipo de agendamento."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/local-ubs"/>
+      </reference>
+      <name value="Local da unidade básica"/>
+      <description value="Location da unidade básica de saúde."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/local-ubsi"/>
+      </reference>
+      <name value="Local da unidade indígena"/>
+      <description value="Location da UBSI, com posição geográfica."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/local-dsei"/>
+      </reference>
+      <name value="Local do DSEI"/>
+      <description value="Location do DSEI, com o serviço especializado 152."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/local-polo-base"/>
+      </reference>
+      <name value="Local do Polo Base"/>
+      <description value="Location do Polo Base, com o serviço especializado 152."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/location-mangara"/>
+      </reference>
+      <name value="Local Mangará"/>
+      <description value="Local físico de um estabelecimento de saúde do Mangará Digital. Especializa o BR Core Location: cada Organização Mangará tem exatamente uma Location, que repete o nome, o CNES, o endereço e a situação da organização."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Flag"/>
+      </extension>
+      <reference>
+        <reference value="Flag/marcador-grupo-terapeutico"/>
+      </reference>
+      <name value="Marcador de grupo encerrado"/>
+      <description value="Marcador de serviço: participação em grupo terapêutico, com o número do grupo, o autor e a organização do autor."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Flag"/>
+      </extension>
+      <reference>
+        <reference value="Flag/marcador-nps-expirada"/>
+      </reference>
+      <name value="Marcador de pesquisa NPS expirada"/>
+      <description value="Marcador de pesquisa NPS encerrado por prazo, com o token da pesquisa."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Flag"/>
+      </extension>
+      <reference>
+        <reference value="Flag/marcador-triagem-apost"/>
+      </reference>
+      <name value="Marcador de triagem respondida"/>
+      <description value="Marcador de questionário: triagem do APOST RAPS respondida pelo paciente."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/flag-mangara"/>
+      </reference>
+      <name value="Marcador Mangará"/>
+      <description value="Marcador da jornada do paciente nos projetos do Mangará Digital: questionário respondido, elegibilidade, consulta ou grupo do serviço, pesquisa de satisfação pendente ou registro administrativo. Especializa o Flag do FHIR R4, pois o BR Core não define perfil de Flag."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/marcadores-mangara"/>
+      </reference>
+      <name value="Marcadores Mangará"/>
+      <description value="Marcadores de questionário, elegibilidade, pesquisa de satisfação e registro administrativo, para `Flag.code`. Os marcadores de serviço usam o catálogo Serviços Mangará (`https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos`)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/Mangara-Marcadores"/>
+      </reference>
+      <name value="Marcadores Mangará"/>
+      <description value="Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em `Flag.code`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/tipo-atendimento-mangara"/>
+      </reference>
+      <name value="Modalidade do Atendimento Mangará"/>
+      <description value="Modalidade do atendimento: as modalidades de telessaúde (`BRModalidadeTelessaude`) e os tipos de atendimento prestado (`BRAtendimentoPrestado`)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/motivo-cancelamento-agendamento"/>
+      </reference>
+      <name value="Motivo do Cancelamento do Agendamento"/>
+      <description value="Todos os códigos do CodeSystem Motivo do Cancelamento do Agendamento (`ReasonAusenciaTele`)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/motivo-cancelamento-agendamento"/>
+      </reference>
+      <name value="Motivo do Cancelamento do Agendamento"/>
+      <description value="Motivos de cancelamento de um agendamento no Mangará Digital."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/profissional-medico"/>
+      </reference>
+      <name value="Médico"/>
+      <description value="Médico com CPF, CNS, CRM com UF e CBO, telefone e endereço profissional."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/FlagAuthorOrganization"/>
+      </reference>
+      <name value="Organização do autor do marcador"/>
+      <description value="Organização em nome da qual o marcador foi registrado: a unidade do profissional ou a instituição responsável pelo projeto."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/organizacao-dsei"/>
+      </reference>
+      <name value="Organização DSEI"/>
+      <description value="Distrito Sanitário Especial Indígena com CNES e código do DSEI."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/organization-mangara"/>
+      </reference>
+      <name value="Organização Mangará"/>
+      <description value="Estabelecimento de saúde ou unidade de gestão da saúde indígena (DSEI e Polo Base) no Mangará Digital. Especializa o BR Core Organization: exige o CNES (ou, no DSEI e no Polo Base, o código próprio), o tipo de estabelecimento e a situação, e define os vínculos da saúde indígena."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/organizacao-polo-base"/>
+      </reference>
+      <name value="Organização Polo Base"/>
+      <description value="Polo Base com código próprio e partOf para o DSEI."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/organizacao-ubs"/>
+      </reference>
+      <name value="Organização unidade básica"/>
+      <description value="Unidade básica de saúde com CNES, CNPJ, telefone e responsável administrativo."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/organizacao-ubsi"/>
+      </reference>
+      <name value="Organização unidade indígena"/>
+      <description value="Unidade básica de saúde indígena vinculada ao Polo Base pela extensão memberof."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/paciente-cpf-cns"/>
+      </reference>
+      <name value="Paciente com CPF e CNS"/>
+      <description value="Paciente identificado por CPF e CNS, com sexo ao nascer, identidade de gênero, raça/cor e a mãe em contact."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/paciente-portal-nome-social"/>
+      </reference>
+      <name value="Paciente com nome social"/>
+      <description value="Paciente com nome civil e nome social (use = usual), raça/cor e identidade de gênero."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/paciente-desativado-duplicidade"/>
+      </reference>
+      <name value="Paciente desativado por duplicidade"/>
+      <description value="Registro duplicado desativado (active = false) com link replaced-by para o cadastro que permanece."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/paciente-estrangeiro"/>
+      </reference>
+      <name value="Paciente estrangeiro"/>
+      <description value="Paciente estrangeiro residente no Brasil, identificado pelo CNS, com RNE/CRNM e passaporte como documentos complementares."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/paciente-somente-cns"/>
+      </reference>
+      <name value="Paciente identificado só pelo CNS"/>
+      <description value="Paciente sem CPF, identificado apenas pelo CNS."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/paciente-indigena-aldeia"/>
+      </reference>
+      <name value="Paciente indígena com aldeia"/>
+      <description value="Paciente indígena com etnia (povo-indigena-br-ips) e aldeia (br-core-address-aldeia) codificadas."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/patient-mangara"/>
+      </reference>
+      <name value="Paciente Mangará"/>
+      <description value="Paciente atendido no Mangará Digital. Especializa o BR Core Patient: exige CPF ou CNS, sexo administrativo e nome em texto; registra a identidade de gênero com o CodeSystem nacional BRIdentidadeGenero; e prevê como contatos a mãe e os contatos de emergência."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/paciente-crianca-contatos"/>
+      </reference>
+      <name value="paciente-crianca-contatos"/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/participante-agendamento-mangara"/>
+      </reference>
+      <name value="Papel do Participante do Agendamento Mangará"/>
+      <description value="Papel do participante no agendamento: `PCT` (paciente) do `BRTipoParticipante`, os papéis de profissional do `BRResponsabilidadeParticipante` e os do CodeSystem Tipo de Participante Mangará."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/participante-atendimento-mangara"/>
+      </reference>
+      <name value="Papel do Participante do Atendimento Mangará"/>
+      <description value="Papel do profissional no atendimento: os códigos nacionais (`BRResponsabilidadeParticipante`) e os do CodeSystem Tipo de Participante Mangará."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/nps-flag-auto-expired"/>
+      </reference>
+      <name value="Pesquisa NPS expirada automaticamente"/>
+      <description value="Indica que o marcador da pesquisa NPS foi encerrado (`status = inactive`) por prazo, sem resposta."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/profissional-gestor-inativo"/>
+      </reference>
+      <name value="Profissional de gestão inativo"/>
+      <description value="Profissional de gestão sem conselho, identificado só pelo CPF, com active = false."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/practitioner-mangara"/>
+      </reference>
+      <name value="Profissional Mangará"/>
+      <description value="Profissional de saúde ou de gestão que atua no Mangará Digital. Especializa o BR Core Practitioner: exige o CPF, o sexo, a ocupação (CBO), um telefone e um e-mail, define o formato do CNS e do registro no conselho profissional e prevê o nome social."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/projetos-mangara"/>
+      </reference>
+      <name value="Projetos Mangará"/>
+      <description value="Projetos do Mangará Digital, para `Flag.category`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/Mangara-Projetos"/>
+      </reference>
+      <name value="Projetos Mangará"/>
+      <description value="Projetos assistenciais do Mangará Digital. Usado em `Flag.category` para indicar o projeto a que o marcador pertence."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="RelatedPerson"/>
+      </extension>
+      <reference>
+        <reference value="RelatedPerson/responsavel-legal-mae"/>
+      </reference>
+      <name value="responsavel-legal-mae"/>
+      <exampleCanonical value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="RelatedPerson"/>
+      </extension>
+      <reference>
+        <reference value="RelatedPerson/responsavel-legal-pai"/>
+      </reference>
+      <name value="responsavel-legal-pai"/>
+      <exampleCanonical value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="HealthcareService"/>
+      </extension>
+      <reference>
+        <reference value="HealthcareService/servico-colposcopia"/>
+      </reference>
+      <name value="Serviço de colposcopia"/>
+      <description value="Procedimento da Tabela SUS prestado pelo DSEI em mais de um local."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="HealthcareService"/>
+      </extension>
+      <reference>
+        <reference value="HealthcareService/servico-grupo-terapeutico"/>
+      </reference>
+      <name value="Serviço de grupo terapêutico"/>
+      <description value="Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/healthcareservice-mangara"/>
+      </reference>
+      <name value="Serviço de Saúde Mangará"/>
+      <description value="Serviço de saúde oferecido por uma organização do Mangará Digital, como uma consulta, um grupo, uma modalidade de telessaúde ou um procedimento. Especializa o BR Core HealthcareService: exige a organização que presta o serviço, a situação, o nome, a modalidade assistencial e o tipo de serviço."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="HealthcareService"/>
+      </extension>
+      <reference>
+        <reference value="HealthcareService/servico-teleinterconsulta"/>
+      </reference>
+      <name value="Serviço de teleinterconsulta"/>
+      <description value="Serviço de telessaúde sem local, com o CNES da organização e e-mail."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/servico-atendimento-mangara"/>
+      </reference>
+      <name value="Serviço do Atendimento Mangará"/>
+      <description value="Serviço do atendimento: o catálogo de serviços Mangará e os serviços especializados nacionais (`BRServicoEspecializado`)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/servicos-mangara"/>
+      </reference>
+      <name value="Serviços Mangará"/>
+      <description value="Todos os códigos do CodeSystem Serviços Mangará (`HSL_Servicos`)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/HSL-Servicos"/>
+      </reference>
+      <name value="Serviços Mangará"/>
+      <description value="Serviços oferecidos no Mangará Digital: atendimentos e grupos do APOST RAPS e do Acolhe Mais, telessaúde e navegação do cuidado. Usado em `HealthcareService.type` e copiado para o `serviceType` de Schedule, Slot e Appointment."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/solicitacao-teleinterconsulta"/>
+      </reference>
+      <name value="Solicitação de teleinterconsulta"/>
+      <description value="Solicitação que origina o agendamento de teleinterconsulta (Appointment.basedOn)."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/subtipo-estabelecimento-mangara"/>
+      </reference>
+      <name value="Subtipo de Estabelecimento Mangará"/>
+      <description value="Subtipos de estabelecimento usados no Mangará Digital: o Distrito Sanitário Especial Indígena e o Polo-base, do CodeSystem nacional SubtipoEstabelecimento."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/tipo-participante"/>
+      </reference>
+      <name value="Tipo de Participante Mangará"/>
+      <description value="Papéis de profissionais no atendimento que não constam do ValueSet nacional `BRResponsabilidadeParticipante`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/Mangara-TipoMarcador"/>
+      </reference>
+      <name value="Tipos de Marcador Mangará"/>
+      <description value="Marcadores de pesquisa de satisfação e de registro administrativo do Mangará Digital. Usado em `Flag.code`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Slot"/>
+      </extension>
+      <reference>
+        <reference value="Slot/horario-grupo-terapeutico"/>
+      </reference>
+      <name value="Vaga do grupo terapêutico"/>
+      <description value="Vaga ocupada pela sessão do grupo terapêutico (status busy)."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Slot"/>
+      </extension>
+      <reference>
+        <reference value="Slot/horario-livre"/>
+      </reference>
+      <name value="Vaga livre"/>
+      <description value="Vaga livre de teleinterconsulta, com serviço, modalidade assistencial e tipo de agendamento."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Slot"/>
+      </extension>
+      <reference>
+        <reference value="Slot/horario-ocupado"/>
+      </reference>
+      <name value="Vaga ocupada"/>
+      <description value="Vaga ocupada por um agendamento (status busy)."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="PractitionerRole"/>
+      </extension>
+      <reference>
+        <reference value="PractitionerRole/vinculo-enfermeira-agenda-dsei"/>
+      </reference>
+      <name value="Vínculo com agenda no DSEI"/>
+      <description value="Vínculo com local, horários, bloqueio com fuso horário e duração da consulta."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="PractitionerRole"/>
+      </extension>
+      <reference>
+        <reference value="PractitionerRole/vinculo-medico-ubs"/>
+      </reference>
+      <name value="Vínculo do médico na unidade básica"/>
+      <description value="Vínculo ativo com CBO, início do vínculo e serviços de teleconsultoria e teleinterconsulta."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/practitioner-role-mangara"/>
+      </reference>
+      <name value="Vínculo do Profissional Mangará"/>
+      <description value="Vínculo de um profissional com um estabelecimento no Mangará Digital: a ocupação (CBO) exercida, os serviços que presta (obrigatórios) e, quando houver, a agenda de atendimento. Especializa o BR Core PractitionerRole."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="PractitionerRole"/>
+      </extension>
+      <reference>
+        <reference value="PractitionerRole/vinculo-gestor-encerrado"/>
+      </reference>
+      <name value="Vínculo encerrado"/>
+      <description value="Vínculo inativo (active = false) com a data de encerramento em period.end."/>
+      <exampleCanonical value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara"/>
+    </resource>
+    <page>
+      <nameUrl value="toc.html"/>
+      <title value="Table of Contents"/>
+      <generation value="html"/>
+      <page>
+        <nameUrl value="index.html"/>
+        <title value="Home"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="conformidade-e-validacao.html"/>
+        <title value="Conformidade E Validacao"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="escopo-e-casos-de-uso.html"/>
+        <title value="Escopo E Casos De Uso"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="exemplos.html"/>
+        <title value="Exemplos"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="extensoes.html"/>
+        <title value="Extensoes"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="perfis.html"/>
+        <title value="Perfis"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="sobre-o-guia.html"/>
+        <title value="Sobre O Guia"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="versionamento-e-mudancas.html"/>
+        <title value="Versionamento E Mudancas"/>
+        <generation value="markdown"/>
+      </page>
+    </page>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/capabilities"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/examples"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/extensions"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/models"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/operations"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/profiles"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/vocabulary"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/maps"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/testing"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/history"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="fsh-generated/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="template/config"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/images"/>
+    </parameter>
+    <parameter>
+      <code value="path-tx-cache"/>
+      <value value="input-cache/txcache"/>
+    </parameter>
+  </definition>
+</ImplementationGuide>

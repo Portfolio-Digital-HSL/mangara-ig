@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "motivo-cancelamento-agendamento",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem motivo-cancelamento-agendamento</b></p><a name=\"motivo-cancelamento-agendamento\"> </a><a name=\"hcmotivo-cancelamento-agendamento\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">AG_INC<a name=\"motivo-cancelamento-agendamento-AG_INC\"> </a></td><td>Agendamento incorreto</td><td>O agendamento foi feito por engano (paciente, serviço, profissional ou horário errado).</td></tr><tr><td style=\"white-space:nowrap\">PROB_TEC<a name=\"motivo-cancelamento-agendamento-PROB_TEC\"> </a></td><td>Problemas Técnicos na Localidade</td><td>Problema técnico no local do paciente ou do profissional impediu o atendimento.</td></tr><tr><td style=\"white-space:nowrap\">OUT_MOT<a name=\"motivo-cancelamento-agendamento-OUT_MOT\"> </a></td><td>Outros motivos</td><td>Outro motivo, descrito em `cancelationReason.text`.</td></tr></table></div>"
+  },
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele",
+  "version" : "0.1.0",
+  "name" : "ReasonAusenciaTele",
+  "title" : "Motivo do Cancelamento do Agendamento",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-11T12:25:28+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Motivos de cancelamento de um agendamento no Mangará Digital.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "AG_INC",
+    "display" : "Agendamento incorreto",
+    "definition" : "O agendamento foi feito por engano (paciente, serviço, profissional ou horário errado)."
+  },
+  {
+    "code" : "PROB_TEC",
+    "display" : "Problemas Técnicos na Localidade",
+    "definition" : "Problema técnico no local do paciente ou do profissional impediu o atendimento."
+  },
+  {
+    "code" : "OUT_MOT",
+    "display" : "Outros motivos",
+    "definition" : "Outro motivo, descrito em `cancelationReason.text`."
+  }]
+}

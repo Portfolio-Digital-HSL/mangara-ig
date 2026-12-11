@@ -1,0 +1,81 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubsi> a fhir:Organization ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "organizacao-ubsi"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Unidade básica de saúde indígena vinculada ao Polo Base pela extensão memberof.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-memberof" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-polo-base> ;
+       fhir:Reference.reference [ fhir:value "Organization/organizacao-polo-base" ] ;
+       fhir:Reference.display [ fhir:value "POLO BASE SAO JERONIMO" ]
+     ]
+  ] ;
+  fhir:Organization.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "PRN" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "https://saude.gov.br/fhir/sid/cnes" ] ;
+     fhir:Identifier.value [ fhir:value "9990037" ]
+  ] ;
+  fhir:Organization.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Organization.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude" ] ;
+       fhir:Coding.code [ fhir:value "72" ] ;
+       fhir:Coding.display [ fhir:value "UNIDADE DE ATENCAO A SAUDE INDIGENA" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "UNIDADE DE ATENCAO A SAUDE INDIGENA" ]
+  ] ;
+  fhir:Organization.name [ fhir:value "UBSI ALDEIA BOA ESPERANCA"] ;
+  fhir:Organization.alias [
+     fhir:value "UNIDADE BASICA DE SAUDE INDIGENA ALDEIA BOA ESPERANCA" ;
+     fhir:index 0
+  ] ;
+  fhir:Organization.address [
+     fhir:index 0 ;
+     fhir:Address.use [ fhir:value "work" ] ;
+     fhir:Address.type [ fhir:value "physical" ] ;
+     fhir:Address.line [
+       fhir:value "ALDEIA BOA ESPERANCA, S/N" ;
+       fhir:index 0
+     ] ;
+     fhir:Address.city [ fhir:value "SAO GABRIEL DA CACHOEIRA" ] ;
+     fhir:Address.district [ fhir:value "ZONA RURAL" ] ;
+     fhir:Address.state [ fhir:value "AM" ] ;
+     fhir:Address.postalCode [ fhir:value "69750000" ] ;
+     fhir:Address.country [ fhir:value "BR" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubsi.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

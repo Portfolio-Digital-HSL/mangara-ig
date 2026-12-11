@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "tipo-atendimento-mangara",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet tipo-atendimento-mangara</b></p><a name=\"tipo-atendimento-mangara\"> </a><a name=\"hctipo-atendimento-mangara\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href=\"https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRModalidadeTelessaude.html\">BRModalidadeTelessaude</a></li><li>Import all the codes that are contained in <a href=\"https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRAtendimentoPrestado.html\">BR Atendimento Prestado</a></li></ul></div>"
+  },
+  "url" : "https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara",
+  "version" : "0.1.0",
+  "name" : "TipoAtendimentoMangaraVS",
+  "title" : "Modalidade do Atendimento Mangará",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-11T12:25:28+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Modalidade do atendimento: as modalidades de telessaúde (`BRModalidadeTelessaude`) e os tipos de atendimento prestado (`BRAtendimentoPrestado`).",
+  "compose" : {
+    "include" : [{
+      "valueSet" : ["https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeTelessaude"]
+    },
+    {
+      "valueSet" : ["https://terminologia.saude.gov.br/fhir/ValueSet/BRAtendimentoPrestado"]
+    }]
+  }
+}

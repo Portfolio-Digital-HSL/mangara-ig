@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="atendimento-teleinterconsulta"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Teleinterconsulta do Telenordeste, com o médico de referência da UBS, o especialista e um teleconsultor secundário; conduta: retorno com o profissional de referência.</p></div>
+  </text>
+  <status value="finished"/>
+  <class>
+    <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+    <code value="07"/>
+    <display value="Ambulatorial Especializada"/>
+  </class>
+  <type>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude"/>
+      <code value="Teleinterconsulta"/>
+      <display value="Teleinterconsulta"/>
+    </coding>
+  </type>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="TELEICTELENORDESTE"/>
+      <display value="Teleinterconsulta Telenordeste"/>
+    </coding>
+  </serviceType>
+  <priority>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento"/>
+      <code value="03"/>
+      <display value="Consulta agendada"/>
+    </coding>
+  </priority>
+  <subject>
+    <reference value="Patient/paciente-cpf-cns"/>
+  </subject>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="atendimento"/>
+        <display value="Profissional responsável pelo atendimento clínico Contato Assistencial"/>
+      </coding>
+    </type>
+    <individual>
+      <identifier>
+        <system value="https://saude.gov.br/fhir/sid/cns"/>
+        <value value="700000000000101"/>
+      </identifier>
+      <display value="CARLA MENDES ROCHA"/>
+    </individual>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="solicitante"/>
+        <display value="Profissional que solicitou o Contato Assistencial"/>
+      </coding>
+    </type>
+    <individual>
+      <identifier>
+        <system value="https://saude.gov.br/fhir/sid/cns"/>
+        <value value="700000000000202"/>
+      </identifier>
+      <display value="PAULO HENRIQUE LIMA"/>
+    </individual>
+  </participant>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante"/>
+        <code value="TECSEC"/>
+        <display value="Teleconsultor secundário"/>
+      </coding>
+    </type>
+    <individual>
+      <identifier>
+        <system value="https://saude.gov.br/fhir/sid/cns"/>
+        <value value="700000000000303"/>
+      </identifier>
+      <display value="RENATA SOUZA PRADO"/>
+    </individual>
+  </participant>
+  <period>
+    <start value="2026-10-14T09:00:00-03:00"/>
+    <end value="2026-10-14T09:40:00-03:00"/>
+  </period>
+  <reasonCode>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2"/>
+      <code value="T90"/>
+      <display value="Diabetes não insulino-dependente"/>
+    </coding>
+  </reasonCode>
+  <hospitalization>
+    <admitSource>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia"/>
+        <code value="12"/>
+        <display value="Demanda referenciada"/>
+      </coding>
+    </admitSource>
+    <dischargeDisposition>
+      <coding>
+        <system value="https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta"/>
+        <code value="retorno-referencia"/>
+        <display value="Retorno para consulta presencial com profissional de referência"/>
+      </coding>
+    </dischargeDisposition>
+  </hospitalization>
+  <serviceProvider>
+    <reference value="Organization/organizacao-ubs"/>
+    <display value="UBS CENTRO"/>
+  </serviceProvider>
+</Encounter>

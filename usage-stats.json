@@ -1,0 +1,203 @@
+{
+  "package": "org.mangaradigital.fhir.mangara",
+  "version": "0.1.0",
+  "fhirVersion": "4.0.1",
+  "extensions": [
+    {
+      "url": "https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization",
+      "title": "Organização do autor do marcador",
+      "types": [
+        "Reference",
+        "string",
+        "Extension",
+        "string",
+        "uri",
+        "Identifier",
+        "string"
+      ]
+    },
+    {
+      "url": "https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired",
+      "title": "Pesquisa NPS expirada automaticamente",
+      "types": [
+        "boolean"
+      ]
+    },
+    {
+      "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/duracao-consulta-mangara",
+      "title": "Duração da consulta Mangará",
+      "types": [
+        "Quantity",
+        "string",
+        "Extension",
+        "decimal",
+        "code",
+        "string",
+        "uri",
+        "code"
+      ]
+    }
+  ],
+  "profiles": {
+    "Appointment": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara",
+        "title": "Agendamento Mangará"
+      }
+    ],
+    "Encounter": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara",
+        "title": "Atendimento Mangará"
+      }
+    ],
+    "Flag": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara",
+        "title": "Marcador Mangará"
+      }
+    ],
+    "HealthcareService": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara",
+        "title": "Serviço de Saúde Mangará"
+      }
+    ],
+    "Location": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara",
+        "title": "Local Mangará"
+      }
+    ],
+    "Organization": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara",
+        "title": "Organização Mangará"
+      }
+    ],
+    "Patient": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara",
+        "title": "Paciente Mangará"
+      }
+    ],
+    "Practitioner": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara",
+        "title": "Profissional Mangará"
+      }
+    ],
+    "PractitionerRole": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara",
+        "title": "Vínculo do Profissional Mangará"
+      }
+    ],
+    "Schedule": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara",
+        "title": "Agenda Mangará"
+      }
+    ],
+    "Slot": [
+      {
+        "url": "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara",
+        "title": "Horário de Agenda Mangará"
+      }
+    ]
+  },
+  "usage": {
+    "http://hl7.org/fhir/StructureDefinition/data-absent-reason": [
+      "Patient.name.family"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice-explanation": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
+      "StructureDefinition.snapshot.element"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/patient-birthPlace": [
+      "Patient"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/patient-genderIdentity": [
+      "Patient"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-hierarchy": [
+      "StructureDefinition.differential.element.type",
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/additional-binding": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
+      "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
+      "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
+      "ImplementationGuide.dependsOn"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
+      "ImplementationGuide.definition.resource"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
+      "StructureDefinition.snapshot"
+    ],
+    "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-address-aldeia": [
+      "Organization.address",
+      "Patient.address",
+      "Practitioner.address"
+    ],
+    "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-address-municipio": [
+      "Organization.address",
+      "Patient.address",
+      "Practitioner.address"
+    ],
+    "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-memberof": [
+      "Organization"
+    ],
+    "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-subtype": [
+      "Organization"
+    ],
+    "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-populacaotradicional": [
+      "Patient"
+    ],
+    "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-povoitinerante": [
+      "Patient"
+    ],
+    "https://ips.saude.gov.br/fhir/StructureDefinition/identidade-genero-br-ips": [
+      "Patient"
+    ],
+    "https://ips.saude.gov.br/fhir/StructureDefinition/povo-indigena-br-ips": [
+      "Patient"
+    ],
+    "https://ips.saude.gov.br/fhir/StructureDefinition/raca-br-ips": [
+      "Patient"
+    ],
+    "https://ips.saude.gov.br/fhir/StructureDefinition/sexo-nascimento-br-ips": [
+      "Patient"
+    ],
+    "https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization": [
+      "Flag"
+    ],
+    "https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired": [
+      "Flag"
+    ],
+    "https://mangaradigital.org/fhir/mangara/StructureDefinition/duracao-consulta-mangara": [
+      "PractitionerRole"
+    ]
+  }
+}

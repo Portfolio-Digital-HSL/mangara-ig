@@ -1,0 +1,1800 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ImplementationGuide/org.mangaradigital.fhir.mangara> a fhir:ImplementationGuide ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "org.mangaradigital.fhir.mangara"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide org.mangaradigital.fhir.mangara</b></p><a name=\"org.mangaradigital.fhir.mangara\"> </a><a name=\"hcorg.mangaradigital.fhir.mangara\"> </a><h2>MangaraIG</h2><p>The official URL for this implementation guide is: </p><pre>https://mangaradigital.org/fhir/mangara/ImplementationGuide/org.mangaradigital.fhir.mangara</pre></div>"
+  ] ;
+  fhir:ImplementationGuide.url [ fhir:value "https://mangaradigital.org/fhir/mangara/ImplementationGuide/org.mangaradigital.fhir.mangara"] ;
+  fhir:ImplementationGuide.version [ fhir:value "0.1.0"] ;
+  fhir:ImplementationGuide.name [ fhir:value "MangaraIG"] ;
+  fhir:ImplementationGuide.status [ fhir:value "draft"] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-11T12:25:28+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:ImplementationGuide.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:ImplementationGuide.packageId [ fhir:value "org.mangaradigital.fhir.mangara"] ;
+  fhir:ImplementationGuide.license [ fhir:value "CC0-1.0"] ;
+  fhir:ImplementationGuide.fhirVersion [
+     fhir:value "4.0.1" ;
+     fhir:index 0
+  ] ;
+  fhir:ImplementationGuide.dependsOn [
+     fhir:index 0 ;
+     fhir:Element.id [ fhir:value "hl7tx" ] ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on HL7 Terminology" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://terminology.hl7.org/ImplementationGuide/hl7.terminology" ;
+       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.5.0" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Element.id [ fhir:value "hl7ext" ] ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" ;
+       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Element.id [ fhir:value "br_gov_saude_br_core_fhir" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "https://br-core.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.br-core.fhir" ;
+       fhir:link <https://br-core.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.br-core.fhir>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "br.gov.saude.br-core.fhir" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "1.7.1" ]
+  ], [
+     fhir:index 3 ;
+     fhir:Element.id [ fhir:value "br_gov_saude_ips_fhir" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "https://ips.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.ips.fhir" ;
+       fhir:link <https://ips.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.ips.fhir>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "br.gov.saude.ips.fhir" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "1.0.0" ]
+  ], [
+     fhir:index 4 ;
+     fhir:Element.id [ fhir:value "br_gov_saude_terminologia_fhir" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "https://terminologia.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.terminologia.fhir" ;
+       fhir:link <https://terminologia.saude.gov.br/fhir/ImplementationGuide/br.gov.saude.terminologia.fhir>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "br.gov.saude.terminologia.fhir" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "1.1.0" ]
+  ] ;
+  fhir:ImplementationGuide.definition [
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency" ] ;
+       fhir:Extension.valueCode [ fhir:value "hl7.fhir.uv.tools.r4#1.3.1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "copyrightyear" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "2026+" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 2 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "releaselabel" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "ci-build" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 3 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 4 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 5 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 6 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 7 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 8 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 9 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 10 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "special-url" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 11 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "autoload-resources" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 12 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 13 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 14 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-qa" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/qa" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 15 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-temp" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/pages" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 16 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-output" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "output" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 17 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-suppressed-warnings" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/ignoreWarnings.txt" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 18 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-history" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://mangaradigital.org/fhir/mangara/history.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 19 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-html" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 20 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-md" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page-md.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 21 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-contact" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 22 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-context" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 23 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-copyright" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 24 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-jurisdiction" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 25 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-license" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 26 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-publisher" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 27 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-version" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 28 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-wg" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 29 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "active-tables" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 30 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "fmm-definition" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "http://hl7.org/fhir/versions.html#maturity" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 31 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "propagate-status" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 32 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "excludelogbinaryformat" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 33 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "tabbed-snapshots" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ] ;
+     fhir:ImplementationGuide.definition.resource [
+       fhir:index 0 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Schedule" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Schedule/agenda-grupo-terapeutico> ;
+         fhir:Reference.reference [ fhir:value "Schedule/agenda-grupo-terapeutico" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agenda do grupo terapêutico" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Agenda de um grupo terapêutico: HealthcareService, Practitioner e PractitionerRole, na Atenção Psicossocial." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara>
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Schedule" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Schedule/agenda-colposcopia> ;
+         fhir:Reference.reference [ fhir:value "Schedule/agenda-colposcopia" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agenda do local" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Agenda de colposcopia em uma unidade de saúde indígena: HealthcareService e Location." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara>
+       ]
+     ], [
+       fhir:index 2 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Schedule" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Schedule/agenda-profissional> ;
+         fhir:Reference.reference [ fhir:value "Schedule/agenda-profissional" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agenda do profissional" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Agenda de consulta de um profissional: HealthcareService, Practitioner e PractitionerRole, com serviceType e serviceCategory." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara>
+       ]
+     ], [
+       fhir:index 3 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/schedule-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agenda Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Agenda de um serviço de saúde, de um profissional ou de um local no Mangará Digital. Define quem a agenda atende (serviço, profissional e local), o período coberto e o serviço oferecido. Segue o BR Core Schedule, exceto por aceitar profissional e local em `actor`." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 4 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Appointment/agendamento-cancelado> ;
+         fhir:Reference.reference [ fhir:value "Appointment/agendamento-cancelado" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agendamento cancelado" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Teleinterconsulta cancelada com o motivo codificado e em texto; o horário volta a ficar livre." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara>
+       ]
+     ], [
+       fhir:index 5 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Appointment/agendamento-grupo-terapeutico> ;
+         fhir:Reference.reference [ fhir:value "Appointment/agendamento-grupo-terapeutico" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agendamento de grupo terapêutico" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sessão de grupo atendida com dois pacientes, a profissional e o seu vínculo." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara>
+       ]
+     ], [
+       fhir:index 6 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Appointment/agendamento-teleinterconsulta> ;
+         fhir:Reference.reference [ fhir:value "Appointment/agendamento-teleinterconsulta" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agendamento de teleinterconsulta" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Teleinterconsulta agendada com especialista, solicitante e paciente, solicitação de origem, link da sala e motivo em CIAP-2." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara>
+       ]
+     ], [
+       fhir:index 7 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/appointment-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Agendamento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Agendamento de um atendimento no Mangará Digital: consulta individual, sessão de grupo, teleinterconsulta, teleconsultoria ou procedimento. Exige o serviço, a modalidade assistencial, o tipo de agendamento, o horário, o serviço de saúde e o paciente (exceto na teleconsultoria), o horário de agenda reservado e o motivo do cancelamento." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 8 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Encounter/atendimento-grupo-sessao> ;
+         fhir:Reference.reference [ fhir:value "Encounter/atendimento-grupo-sessao" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Atendimento da sessão de grupo" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sessão de grupo terapêutico por teleconsulta, com subject para o Group dos participantes." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara>
+       ]
+     ], [
+       fhir:index 9 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Encounter/atendimento-teleinterconsulta> ;
+         fhir:Reference.reference [ fhir:value "Encounter/atendimento-teleinterconsulta" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Atendimento de teleinterconsulta" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Teleinterconsulta com o profissional de referência, o especialista e um teleconsultor secundário, com motivo em CIAP-2 e conduta." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara>
+       ]
+     ], [
+       fhir:index 10 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Encounter/atendimento-grupo-participante> ;
+         fhir:Reference.reference [ fhir:value "Encounter/atendimento-grupo-participante" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Atendimento do participante do grupo" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Atendimento de um paciente na sessão de grupo, com partOf para o atendimento da sessão." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara>
+       ]
+     ], [
+       fhir:index 11 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Atendimento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Atendimento (contato assistencial) realizado no Mangará Digital: teleconsulta, teleinterconsulta, teleconsultoria, sessão de grupo terapêutico ou atendimento psicossocial acompanhado pela equipe. Especializa o BR Core Encounter: fixa a modalidade assistencial em `class`, a modalidade do atendimento em `type`, o serviço do catálogo Mangará em `serviceType` e a conduta ao final do atendimento." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 12 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Schedule" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Schedule/bloqueio-agenda> ;
+         fhir:Reference.reference [ fhir:value "Schedule/bloqueio-agenda" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Bloqueio de agenda" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Bloqueio da agenda de um profissional: Practitioner e PractitionerRole, sem HealthcareService." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara>
+       ]
+     ], [
+       fhir:index 13 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Slot" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Slot/horario-bloqueio-feriado> ;
+         fhir:Reference.reference [ fhir:value "Slot/horario-bloqueio-feriado" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Bloqueio de feriado" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Bloqueio da agenda (busy-unavailable) no feriado, sem serviço, com o motivo em comment." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara>
+       ]
+     ], [
+       fhir:index 14 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/conduta-teleinterconsulta" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Conduta da Teleinterconsulta" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Conduta definida pelo especialista ao final de uma teleinterconsulta." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 15 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/conduta-atendimento-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/conduta-atendimento-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Conduta do Atendimento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Conduta ao final do atendimento: o motivo de desfecho nacional (`BRMotivoDesfecho`), a conduta da teleconsultoria (`BRCondutaTeleconsultoria`) e a conduta da teleinterconsulta." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 16 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/duracao-consulta-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/duracao-consulta-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Duração da consulta Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Duração padrão de cada consulta da agenda do profissional, em minutos (UCUM)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 17 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Practitioner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Practitioner/profissional-enfermeira-nome-social> ;
+         fhir:Reference.reference [ fhir:value "Practitioner/profissional-enfermeira-nome-social" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Enfermeira com nome social" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Enfermeira com COREN e nome social (use = usual)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara>
+       ]
+     ], [
+       fhir:index 18 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Group" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Group/grupo-terapeutico> ;
+         fhir:Reference.reference [ fhir:value "Group/grupo-terapeutico" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Grupo terapêutico" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Grupo de participantes de uma sessão de grupo terapêutico, apontado pelo atendimento da sessão." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 19 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/slot-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Horário de Agenda Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Horário de uma agenda do Mangará Digital: vaga de atendimento (livre ou ocupada) ou bloqueio (feriado, ausência, outra demanda). Exige, fora dos bloqueios, o serviço do catálogo Mangará, a modalidade assistencial e o tipo de agendamento." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 20 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Location/local-ubs> ;
+         fhir:Reference.reference [ fhir:value "Location/local-ubs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Local da unidade básica" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Location da unidade básica de saúde." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara>
+       ]
+     ], [
+       fhir:index 21 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Location/local-ubsi> ;
+         fhir:Reference.reference [ fhir:value "Location/local-ubsi" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Local da unidade indígena" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Location da UBSI, com posição geográfica." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara>
+       ]
+     ], [
+       fhir:index 22 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Location/local-dsei> ;
+         fhir:Reference.reference [ fhir:value "Location/local-dsei" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Local do DSEI" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Location do DSEI, com o serviço especializado 152." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara>
+       ]
+     ], [
+       fhir:index 23 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Location/local-polo-base> ;
+         fhir:Reference.reference [ fhir:value "Location/local-polo-base" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Local do Polo Base" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Location do Polo Base, com o serviço especializado 152." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara>
+       ]
+     ], [
+       fhir:index 24 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/location-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Local Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Local físico de um estabelecimento de saúde do Mangará Digital. Especializa o BR Core Location: cada Organização Mangará tem exatamente uma Location, que repete o nome, o CNES, o endereço e a situação da organização." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 25 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Flag" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Flag/marcador-grupo-terapeutico> ;
+         fhir:Reference.reference [ fhir:value "Flag/marcador-grupo-terapeutico" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Marcador de grupo encerrado" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Marcador de serviço: participação em grupo terapêutico, com o número do grupo, o autor e a organização do autor." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara>
+       ]
+     ], [
+       fhir:index 26 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Flag" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Flag/marcador-nps-expirada> ;
+         fhir:Reference.reference [ fhir:value "Flag/marcador-nps-expirada" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Marcador de pesquisa NPS expirada" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Marcador de pesquisa NPS encerrado por prazo, com o token da pesquisa." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara>
+       ]
+     ], [
+       fhir:index 27 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Flag" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Flag/marcador-triagem-apost> ;
+         fhir:Reference.reference [ fhir:value "Flag/marcador-triagem-apost" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Marcador de triagem respondida" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Marcador de questionário: triagem do APOST RAPS respondida pelo paciente." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara>
+       ]
+     ], [
+       fhir:index 28 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/flag-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Marcador Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Marcador da jornada do paciente nos projetos do Mangará Digital: questionário respondido, elegibilidade, consulta ou grupo do serviço, pesquisa de satisfação pendente ou registro administrativo. Especializa o Flag do FHIR R4, pois o BR Core não define perfil de Flag." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 29 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/marcadores-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/marcadores-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Marcadores Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Marcadores de questionário, elegibilidade, pesquisa de satisfação e registro administrativo, para `Flag.code`. Os marcadores de serviço usam o catálogo Serviços Mangará (`https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos`)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 30 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-Marcadores> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/Mangara-Marcadores" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Marcadores Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em `Flag.code`." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 31 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/tipo-atendimento-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Modalidade do Atendimento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Modalidade do atendimento: as modalidades de telessaúde (`BRModalidadeTelessaude`) e os tipos de atendimento prestado (`BRAtendimentoPrestado`)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 32 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/motivo-cancelamento-agendamento> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/motivo-cancelamento-agendamento" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Motivo do Cancelamento do Agendamento" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Todos os códigos do CodeSystem Motivo do Cancelamento do Agendamento (`ReasonAusenciaTele`)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 33 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/CodeSystem/motivo-cancelamento-agendamento> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/motivo-cancelamento-agendamento" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Motivo do Cancelamento do Agendamento" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Motivos de cancelamento de um agendamento no Mangará Digital." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 34 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Practitioner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Practitioner/profissional-medico> ;
+         fhir:Reference.reference [ fhir:value "Practitioner/profissional-medico" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Médico" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Médico com CPF, CNS, CRM com UF e CBO, telefone e endereço profissional." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara>
+       ]
+     ], [
+       fhir:index 35 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/FlagAuthorOrganization> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/FlagAuthorOrganization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Organização do autor do marcador" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Organização em nome da qual o marcador foi registrado: a unidade do profissional ou a instituição responsável pelo projeto." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 36 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-dsei> ;
+         fhir:Reference.reference [ fhir:value "Organization/organizacao-dsei" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Organização DSEI" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Distrito Sanitário Especial Indígena com CNES e código do DSEI." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara>
+       ]
+     ], [
+       fhir:index 37 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/organization-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Organização Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Estabelecimento de saúde ou unidade de gestão da saúde indígena (DSEI e Polo Base) no Mangará Digital. Especializa o BR Core Organization: exige o CNES (ou, no DSEI e no Polo Base, o código próprio), o tipo de estabelecimento e a situação, e define os vínculos da saúde indígena." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 38 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-polo-base> ;
+         fhir:Reference.reference [ fhir:value "Organization/organizacao-polo-base" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Organização Polo Base" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Polo Base com código próprio e partOf para o DSEI." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara>
+       ]
+     ], [
+       fhir:index 39 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubs> ;
+         fhir:Reference.reference [ fhir:value "Organization/organizacao-ubs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Organização unidade básica" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Unidade básica de saúde com CNES, CNPJ, telefone e responsável administrativo." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara>
+       ]
+     ], [
+       fhir:index 40 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubsi> ;
+         fhir:Reference.reference [ fhir:value "Organization/organizacao-ubsi" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Organização unidade indígena" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Unidade básica de saúde indígena vinculada ao Polo Base pela extensão memberof." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara>
+       ]
+     ], [
+       fhir:index 41 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-cpf-cns> ;
+         fhir:Reference.reference [ fhir:value "Patient/paciente-cpf-cns" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Paciente com CPF e CNS" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Paciente identificado por CPF e CNS, com sexo ao nascer, identidade de gênero, raça/cor e a mãe em contact." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara>
+       ]
+     ], [
+       fhir:index 42 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-portal-nome-social> ;
+         fhir:Reference.reference [ fhir:value "Patient/paciente-portal-nome-social" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Paciente com nome social" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Paciente com nome civil e nome social (use = usual), raça/cor e identidade de gênero." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara>
+       ]
+     ], [
+       fhir:index 43 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-desativado-duplicidade> ;
+         fhir:Reference.reference [ fhir:value "Patient/paciente-desativado-duplicidade" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Paciente desativado por duplicidade" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Registro duplicado desativado (active = false) com link replaced-by para o cadastro que permanece." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara>
+       ]
+     ], [
+       fhir:index 44 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-estrangeiro> ;
+         fhir:Reference.reference [ fhir:value "Patient/paciente-estrangeiro" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Paciente estrangeiro" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Paciente estrangeiro residente no Brasil, identificado pelo CNS, com RNE/CRNM e passaporte como documentos complementares." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara>
+       ]
+     ], [
+       fhir:index 45 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-somente-cns> ;
+         fhir:Reference.reference [ fhir:value "Patient/paciente-somente-cns" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Paciente identificado só pelo CNS" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Paciente sem CPF, identificado apenas pelo CNS." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara>
+       ]
+     ], [
+       fhir:index 46 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-indigena-aldeia> ;
+         fhir:Reference.reference [ fhir:value "Patient/paciente-indigena-aldeia" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Paciente indígena com aldeia" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Paciente indígena com etnia (povo-indigena-br-ips) e aldeia (br-core-address-aldeia) codificadas." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara>
+       ]
+     ], [
+       fhir:index 47 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/patient-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Paciente Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Paciente atendido no Mangará Digital. Especializa o BR Core Patient: exige CPF ou CNS, sexo administrativo e nome em texto; registra a identidade de gênero com o CodeSystem nacional BRIdentidadeGenero; e prevê como contatos a mãe e os contatos de emergência." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 48 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-crianca-contatos> ;
+         fhir:Reference.reference [ fhir:value "Patient/paciente-crianca-contatos" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "paciente-crianca-contatos" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/patient-mangara>
+       ]
+     ], [
+       fhir:index 49 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/participante-agendamento-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Papel do Participante do Agendamento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Papel do participante no agendamento: `PCT` (paciente) do `BRTipoParticipante`, os papéis de profissional do `BRResponsabilidadeParticipante` e os do CodeSystem Tipo de Participante Mangará." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 50 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/participante-atendimento-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/participante-atendimento-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Papel do Participante do Atendimento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Papel do profissional no atendimento: os códigos nacionais (`BRResponsabilidadeParticipante`) e os do CodeSystem Tipo de Participante Mangará." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 51 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/nps-flag-auto-expired> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/nps-flag-auto-expired" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Pesquisa NPS expirada automaticamente" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Indica que o marcador da pesquisa NPS foi encerrado (`status = inactive`) por prazo, sem resposta." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 52 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Practitioner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Practitioner/profissional-gestor-inativo> ;
+         fhir:Reference.reference [ fhir:value "Practitioner/profissional-gestor-inativo" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Profissional de gestão inativo" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Profissional de gestão sem conselho, identificado só pelo CPF, com active = false." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara>
+       ]
+     ], [
+       fhir:index 53 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/practitioner-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Profissional Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Profissional de saúde ou de gestão que atua no Mangará Digital. Especializa o BR Core Practitioner: exige o CPF, o sexo, a ocupação (CBO), um telefone e um e-mail, define o formato do CNS e do registro no conselho profissional e prevê o nome social." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 54 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/projetos-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/projetos-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Projetos Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Projetos do Mangará Digital, para `Flag.category`." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 55 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-Projetos> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/Mangara-Projetos" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Projetos Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Projetos assistenciais do Mangará Digital. Usado em `Flag.category` para indicar o projeto a que o marcador pertence." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 56 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "RelatedPerson" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/RelatedPerson/responsavel-legal-mae> ;
+         fhir:Reference.reference [ fhir:value "RelatedPerson/responsavel-legal-mae" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "responsavel-legal-mae" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson" ;
+         fhir:link <https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson>
+       ]
+     ], [
+       fhir:index 57 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "RelatedPerson" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/RelatedPerson/responsavel-legal-pai> ;
+         fhir:Reference.reference [ fhir:value "RelatedPerson/responsavel-legal-pai" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "responsavel-legal-pai" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson" ;
+         fhir:link <https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson>
+       ]
+     ], [
+       fhir:index 58 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "HealthcareService" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/HealthcareService/servico-colposcopia> ;
+         fhir:Reference.reference [ fhir:value "HealthcareService/servico-colposcopia" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Serviço de colposcopia" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Procedimento da Tabela SUS prestado pelo DSEI em mais de um local." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara>
+       ]
+     ], [
+       fhir:index 59 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "HealthcareService" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/HealthcareService/servico-grupo-terapeutico> ;
+         fhir:Reference.reference [ fhir:value "HealthcareService/servico-grupo-terapeutico" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Serviço de grupo terapêutico" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara>
+       ]
+     ], [
+       fhir:index 60 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/healthcareservice-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Serviço de Saúde Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Serviço de saúde oferecido por uma organização do Mangará Digital, como uma consulta, um grupo, uma modalidade de telessaúde ou um procedimento. Especializa o BR Core HealthcareService: exige a organização que presta o serviço, a situação, o nome, a modalidade assistencial e o tipo de serviço." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 61 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "HealthcareService" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/HealthcareService/servico-teleinterconsulta> ;
+         fhir:Reference.reference [ fhir:value "HealthcareService/servico-teleinterconsulta" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Serviço de teleinterconsulta" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Serviço de telessaúde sem local, com o CNES da organização e e-mail." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara>
+       ]
+     ], [
+       fhir:index 62 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/servico-atendimento-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/servico-atendimento-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Serviço do Atendimento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Serviço do atendimento: o catálogo de serviços Mangará e os serviços especializados nacionais (`BRServicoEspecializado`)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 63 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/servicos-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/servicos-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Serviços Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Todos os códigos do CodeSystem Serviços Mangará (`HSL_Servicos`)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 64 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/CodeSystem/HSL-Servicos> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/HSL-Servicos" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Serviços Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Serviços oferecidos no Mangará Digital: atendimentos e grupos do APOST RAPS e do Acolhe Mais, telessaúde e navegação do cuidado. Usado em `HealthcareService.type` e copiado para o `serviceType` de Schedule, Slot e Appointment." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 65 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ServiceRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ServiceRequest/solicitacao-teleinterconsulta> ;
+         fhir:Reference.reference [ fhir:value "ServiceRequest/solicitacao-teleinterconsulta" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Solicitação de teleinterconsulta" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Solicitação que origina o agendamento de teleinterconsulta (Appointment.basedOn)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 66 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/ValueSet/subtipo-estabelecimento-mangara> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/subtipo-estabelecimento-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Subtipo de Estabelecimento Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Subtipos de estabelecimento usados no Mangará Digital: o Distrito Sanitário Especial Indígena e o Polo-base, do CodeSystem nacional SubtipoEstabelecimento." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 67 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/CodeSystem/tipo-participante> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/tipo-participante" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Tipo de Participante Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Papéis de profissionais no atendimento que não constam do ValueSet nacional `BRResponsabilidadeParticipante`." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 68 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-TipoMarcador> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/Mangara-TipoMarcador" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Tipos de Marcador Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Marcadores de pesquisa de satisfação e de registro administrativo do Mangará Digital. Usado em `Flag.code`." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 69 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Slot" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Slot/horario-grupo-terapeutico> ;
+         fhir:Reference.reference [ fhir:value "Slot/horario-grupo-terapeutico" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Vaga do grupo terapêutico" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vaga ocupada pela sessão do grupo terapêutico (status busy)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara>
+       ]
+     ], [
+       fhir:index 70 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Slot" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Slot/horario-livre> ;
+         fhir:Reference.reference [ fhir:value "Slot/horario-livre" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Vaga livre" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vaga livre de teleinterconsulta, com serviço, modalidade assistencial e tipo de agendamento." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara>
+       ]
+     ], [
+       fhir:index 71 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Slot" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/Slot/horario-ocupado> ;
+         fhir:Reference.reference [ fhir:value "Slot/horario-ocupado" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Vaga ocupada" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vaga ocupada por um agendamento (status busy)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara>
+       ]
+     ], [
+       fhir:index 72 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "PractitionerRole" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-enfermeira-agenda-dsei> ;
+         fhir:Reference.reference [ fhir:value "PractitionerRole/vinculo-enfermeira-agenda-dsei" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Vínculo com agenda no DSEI" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vínculo com local, horários, bloqueio com fuso horário e duração da consulta." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara>
+       ]
+     ], [
+       fhir:index 73 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "PractitionerRole" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-medico-ubs> ;
+         fhir:Reference.reference [ fhir:value "PractitionerRole/vinculo-medico-ubs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Vínculo do médico na unidade básica" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vínculo ativo com CBO, início do vínculo e serviços de teleconsultoria e teleinterconsulta." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara>
+       ]
+     ], [
+       fhir:index 74 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/practitioner-role-mangara" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Vínculo do Profissional Mangará" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vínculo de um profissional com um estabelecimento no Mangará Digital: a ocupação (CBO) exercida, os serviços que presta (obrigatórios) e, quando houver, a agenda de atendimento. Especializa o BR Core PractitionerRole." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 75 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "PractitionerRole" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-gestor-encerrado> ;
+         fhir:Reference.reference [ fhir:value "PractitionerRole/vinculo-gestor-encerrado" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Vínculo encerrado" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vínculo inativo (active = false) com a data de encerramento em period.end." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara" ;
+         fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara>
+       ]
+     ] ;
+     fhir:ImplementationGuide.definition.page [
+       fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "toc.html" ] ;
+       fhir:ImplementationGuide.definition.page.title [ fhir:value "Table of Contents" ] ;
+       fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ] ;
+       fhir:ImplementationGuide.definition.page.page [
+         fhir:index 0 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Home" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "conformidade-e-validacao.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Conformidade E Validacao" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "escopo-e-casos-de-uso.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Escopo E Casos De Uso" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "exemplos.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Exemplos" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "extensoes.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Extensoes" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "perfis.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Perfis" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "sobre-o-guia.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Sobre O Guia" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "versionamento-e-mudancas.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Versionamento E Mudancas" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ]
+     ] ;
+     fhir:ImplementationGuide.definition.parameter [
+       fhir:index 0 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/capabilities" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/examples" ]
+     ], [
+       fhir:index 2 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/extensions" ]
+     ], [
+       fhir:index 3 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/models" ]
+     ], [
+       fhir:index 4 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/operations" ]
+     ], [
+       fhir:index 5 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/profiles" ]
+     ], [
+       fhir:index 6 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/resources" ]
+     ], [
+       fhir:index 7 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/vocabulary" ]
+     ], [
+       fhir:index 8 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/maps" ]
+     ], [
+       fhir:index 9 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/testing" ]
+     ], [
+       fhir:index 10 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/history" ]
+     ], [
+       fhir:index 11 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "fsh-generated/resources" ]
+     ], [
+       fhir:index 12 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "template/config" ]
+     ], [
+       fhir:index 13 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/images" ]
+     ], [
+       fhir:index 14 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-tx-cache" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input-cache/txcache" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ImplementationGuide/org.mangaradigital.fhir.mangara.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

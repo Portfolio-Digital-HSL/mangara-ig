@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Exemplos -  v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"4"}
+    h3,h4,h5,h6{--heading-prefix:"4"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold"></span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="sobre-o-guia.html">Sobre o Guia</a>
+  </li>
+  <li>
+    <a href="escopo-e-casos-de-uso.html">Escopo e Casos de Uso</a>
+  </li>
+  <li>
+    <a href="perfis.html">Perfis</a>
+  </li>
+  <li>
+    <a href="extensoes.html">Extensões</a>
+  </li>
+  <li>
+    <a href="exemplos.html">Exemplos</a>
+  </li>
+  <li>
+    <a href="conformidade-e-validacao.html">Conformidade e Validação</a>
+  </li>
+  <li>
+    <a href="versionamento-e-mudancas.html">Versionamento e Mudanças</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Exemplos</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">MangaraIG - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://mangaradigital.org/fhir/mangara/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Exemplos</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="exemplos">Exemplos</h3>
+
+<h4 id="objetivo">Objetivo</h4>
+
+<p>Demonstrar instâncias válidas para apoiar implementação e testes.</p>
+
+<h4 id="paciente-mangará">Paciente Mangará</h4>
+
+<p>Todos os dados pessoais dos exemplos (nomes, CPF, CNS, contatos e endereço) são fictícios.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Patient-paciente-portal-nome-social.html">Paciente com nome social</a></td>
+      <td>Nome social (<code class="language-plaintext highlighter-rouge">use = usual</code>), raça/cor e identidade de gênero.</td>
+    </tr>
+    <tr>
+      <td><a href="Patient-paciente-cpf-cns.html">Paciente com CPF e CNS</a></td>
+      <td>CPF, CNS, sexo ao nascer, identidade de gênero e a mãe em <code class="language-plaintext highlighter-rouge">contact</code>.</td>
+    </tr>
+    <tr>
+      <td><a href="Patient-paciente-indigena-aldeia.html">Indígena com aldeia</a></td>
+      <td>Povo indígena codificado e aldeia no endereço.</td>
+    </tr>
+    <tr>
+      <td><a href="Patient-paciente-somente-cns.html">Somente CNS</a></td>
+      <td>Paciente sem CPF, identificado só pelo CNS.</td>
+    </tr>
+    <tr>
+      <td><a href="Patient-paciente-estrangeiro.html">Estrangeiro</a></td>
+      <td>Estrangeiro com CNS, RNE/CRNM e passaporte.</td>
+    </tr>
+    <tr>
+      <td><a href="Patient-paciente-crianca-contatos.html">Criança com contatos</a></td>
+      <td>Menor de 12 anos com a mãe e dois contatos de emergência (<code class="language-plaintext highlighter-rouge">v2-0131#C</code> + parentesco).</td>
+    </tr>
+    <tr>
+      <td><a href="Patient-paciente-desativado-duplicidade.html">Desativado por duplicidade</a></td>
+      <td><code class="language-plaintext highlighter-rouge">active = false</code> com <code class="language-plaintext highlighter-rouge">link</code> <code class="language-plaintext highlighter-rouge">replaced-by</code> para o cadastro que permanece.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="responsável-legal">Responsável legal</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="RelatedPerson-responsavel-legal-mae.html">Mãe e responsável legal</a></td>
+      <td><code class="language-plaintext highlighter-rouge">RelatedPerson</code> com <code class="language-plaintext highlighter-rouge">GUARD</code> e <code class="language-plaintext highlighter-rouge">MTH</code>: a mãe que também é responsável legal.</td>
+    </tr>
+    <tr>
+      <td><a href="RelatedPerson-responsavel-legal-pai.html">Pai e responsável legal</a></td>
+      <td><code class="language-plaintext highlighter-rouge">RelatedPerson</code> com <code class="language-plaintext highlighter-rouge">GUARD</code> e <code class="language-plaintext highlighter-rouge">FTH</code>, nome e CPF.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Os exemplos com identidade de gênero, sexo ao nascer ou RNE/CRNM acusam as divergências dos pacotes nacionais descritas em <a href="StructureDefinition-patient-mangara.html#conformidade-com-o-br-core">Conformidade com o BR Core</a>.</p>
+
+<h4 id="organização-e-local-mangará">Organização e Local Mangará</h4>
+
+<p>Nomes, códigos e contatos dos exemplos são fictícios. Cada organização tem a sua Location.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Organization-organizacao-dsei.html">DSEI</a> / <a href="Location-local-dsei.html">local</a></td>
+      <td>Subtipo <code class="language-plaintext highlighter-rouge">DSEI</code> com CNES e código do DSEI.</td>
+    </tr>
+    <tr>
+      <td><a href="Organization-organizacao-polo-base.html">Polo Base</a> / <a href="Location-local-polo-base.html">local</a></td>
+      <td>Subtipo <code class="language-plaintext highlighter-rouge">PoloBase</code>, código do Polo Base e <code class="language-plaintext highlighter-rouge">memberOf</code> para o DSEI.</td>
+    </tr>
+    <tr>
+      <td><a href="Organization-organizacao-ubsi.html">Unidade indígena</a> / <a href="Location-local-ubsi.html">local</a></td>
+      <td>UBSI vinculada ao Polo Base pela extensão <code class="language-plaintext highlighter-rouge">memberof</code>, com posição geográfica no local.</td>
+    </tr>
+    <tr>
+      <td><a href="Organization-organizacao-ubs.html">Unidade básica</a> / <a href="Location-local-ubs.html">local</a></td>
+      <td>Estabelecimento com CNES, CNPJ, telefone e responsável administrativo.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Os exemplos com subtipo acusam o aviso descrito em <a href="StructureDefinition-organization-mangara.html#conformidade-com-o-br-core">Conformidade com o BR Core</a>.</p>
+
+<h4 id="profissional-mangará">Profissional Mangará</h4>
+
+<p>Nomes, documentos e contatos dos exemplos são fictícios.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Practitioner-profissional-medico.html">Médico</a></td>
+      <td>CPF, CNS, CRM com UF, CBO, telefone, e-mail e endereço profissional.</td>
+    </tr>
+    <tr>
+      <td><a href="Practitioner-profissional-enfermeira-nome-social.html">Enfermeira com nome social</a></td>
+      <td>COREN com UF e nome social (<code class="language-plaintext highlighter-rouge">use = usual</code>).</td>
+    </tr>
+    <tr>
+      <td><a href="Practitioner-profissional-gestor-inativo.html">Profissional de gestão inativo</a></td>
+      <td>CPF sem conselho, com <code class="language-plaintext highlighter-rouge">active = false</code>.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="vínculo-do-profissional-mangará">Vínculo do Profissional Mangará</h4>
+
+<p>Os vínculos usam os profissionais, as organizações e os locais dos exemplos acima.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="PractitionerRole-vinculo-medico-ubs.html">Médico na unidade básica</a></td>
+      <td>Vínculo ativo com CBO, início e serviços de telessaúde.</td>
+    </tr>
+    <tr>
+      <td><a href="PractitionerRole-vinculo-enfermeira-agenda-dsei.html">Enfermeira com agenda no DSEI</a></td>
+      <td>Agenda: local, horários, bloqueio com fuso e duração da consulta.</td>
+    </tr>
+    <tr>
+      <td><a href="PractitionerRole-vinculo-gestor-encerrado.html">Vínculo encerrado</a></td>
+      <td><code class="language-plaintext highlighter-rouge">active = false</code> com <code class="language-plaintext highlighter-rouge">period.end</code>.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="serviço-de-saúde-mangará">Serviço de Saúde Mangará</h4>
+
+<p>Nomes, códigos e contatos dos exemplos são fictícios.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="HealthcareService-servico-teleinterconsulta.html">Teleinterconsulta</a></td>
+      <td>Serviço de telessaúde, sem local, com o CNES da organização e e-mail.</td>
+    </tr>
+    <tr>
+      <td><a href="HealthcareService-servico-grupo-terapeutico.html">Grupo terapêutico</a></td>
+      <td>Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário.</td>
+    </tr>
+    <tr>
+      <td><a href="HealthcareService-servico-colposcopia.html">Colposcopia</a></td>
+      <td>Procedimento da Tabela SUS prestado pelo DSEI em mais de um local.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="agenda-mangará">Agenda Mangará</h4>
+
+<p>Nomes e identificadores dos exemplos são fictícios.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Schedule-agenda-profissional.html">Agenda do profissional</a></td>
+      <td>HealthcareService, Practitioner e PractitionerRole, com <code class="language-plaintext highlighter-rouge">serviceType</code> e <code class="language-plaintext highlighter-rouge">serviceCategory</code>.</td>
+    </tr>
+    <tr>
+      <td><a href="Schedule-agenda-colposcopia.html">Agenda do local</a></td>
+      <td>Colposcopia em uma unidade indígena: HealthcareService e Location.</td>
+    </tr>
+    <tr>
+      <td><a href="Schedule-agenda-grupo-terapeutico.html">Agenda do grupo terapêutico</a></td>
+      <td>Grupo na Atenção Psicossocial: HealthcareService, Practitioner e PractitionerRole.</td>
+    </tr>
+    <tr>
+      <td><a href="Schedule-bloqueio-agenda.html">Bloqueio de agenda</a></td>
+      <td>Practitioner e PractitionerRole, sem HealthcareService, com <code class="language-plaintext highlighter-rouge">comment = 'Bloqueio de Agenda'</code>.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="horário-de-agenda-mangará">Horário de Agenda Mangará</h4>
+
+<p>Agendas e horários dos exemplos são fictícios.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Slot-horario-livre.html">Vaga livre</a></td>
+      <td><code class="language-plaintext highlighter-rouge">free</code>, com serviço, modalidade assistencial e <code class="language-plaintext highlighter-rouge">appointmentType</code> <code class="language-plaintext highlighter-rouge">ROUTINE</code>.</td>
+    </tr>
+    <tr>
+      <td><a href="Slot-horario-ocupado.html">Vaga ocupada</a></td>
+      <td><code class="language-plaintext highlighter-rouge">busy</code>: vaga com agendamento ativo.</td>
+    </tr>
+    <tr>
+      <td><a href="Slot-horario-grupo-terapeutico.html">Vaga do grupo terapêutico</a></td>
+      <td><code class="language-plaintext highlighter-rouge">busy</code>: vaga ocupada pela sessão do grupo.</td>
+    </tr>
+    <tr>
+      <td><a href="Slot-horario-bloqueio-feriado.html">Bloqueio de feriado</a></td>
+      <td><code class="language-plaintext highlighter-rouge">busy-unavailable</code>, sem serviço, com o motivo em <code class="language-plaintext highlighter-rouge">comment</code>.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="agendamento-mangará">Agendamento Mangará</h4>
+
+<p>Os profissionais, serviços, horários e solicitações referenciados nos exemplos são fictícios.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Appointment-agendamento-teleinterconsulta.html">Teleinterconsulta</a></td>
+      <td>Agendamento <code class="language-plaintext highlighter-rouge">booked</code> com especialista e solicitante, paciente <code class="language-plaintext highlighter-rouge">PCT</code>, solicitação em <code class="language-plaintext highlighter-rouge">basedOn</code>, link da sala em <code class="language-plaintext highlighter-rouge">patientInstruction</code> e motivo em CIAP-2.</td>
+    </tr>
+    <tr>
+      <td><a href="Appointment-agendamento-grupo-terapeutico.html">Grupo terapêutico</a></td>
+      <td>Sessão de grupo <code class="language-plaintext highlighter-rouge">fulfilled</code> com dois pacientes, a profissional e o seu vínculo.</td>
+    </tr>
+    <tr>
+      <td><a href="Appointment-agendamento-cancelado.html">Cancelado</a></td>
+      <td>Teleinterconsulta <code class="language-plaintext highlighter-rouge">cancelled</code> com o motivo codificado e em texto; o horário volta a <code class="language-plaintext highlighter-rouge">free</code>.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="atendimento-mangará">Atendimento Mangará</h4>
+
+<p>Nomes e números dos profissionais são fictícios. Os atendimentos apontam para os pacientes e a organização de exemplo.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Encounter-atendimento-teleinterconsulta.html">Teleinterconsulta</a></td>
+      <td>Modalidade <code class="language-plaintext highlighter-rouge">07</code>, <code class="language-plaintext highlighter-rouge">type = Teleinterconsulta</code>, profissionais <code class="language-plaintext highlighter-rouge">atendimento</code>, <code class="language-plaintext highlighter-rouge">solicitante</code> e <code class="language-plaintext highlighter-rouge">TECSEC</code>, motivo em CIAP-2 e conduta da teleinterconsulta.</td>
+    </tr>
+    <tr>
+      <td><a href="Encounter-atendimento-grupo-sessao.html">Sessão de grupo</a> / <a href="Group-grupo-terapeutico.html">grupo</a></td>
+      <td>Grupo terapêutico: <code class="language-plaintext highlighter-rouge">subject</code> para o <code class="language-plaintext highlighter-rouge">Group</code> dos participantes.</td>
+    </tr>
+    <tr>
+      <td><a href="Encounter-atendimento-grupo-participante.html">Participante do grupo</a></td>
+      <td>Atendimento do paciente na sessão, com <code class="language-plaintext highlighter-rouge">partOf</code> para o atendimento da sessão.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="marcador-mangará">Marcador Mangará</h4>
+
+<p>Os pacientes e as organizações citados são os dos exemplos acima.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Exemplo</th>
+      <th>O que mostra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Flag-marcador-triagem-apost.html">Triagem respondida</a></td>
+      <td>Marcador de questionário (<code class="language-plaintext highlighter-rouge">APOST-TRIAGEM</code>) com o período do preenchimento.</td>
+    </tr>
+    <tr>
+      <td><a href="Flag-marcador-grupo-terapeutico.html">Grupo encerrado</a></td>
+      <td>Marcador de serviço (<code class="language-plaintext highlighter-rouge">HSL_Servicos</code>) com o número do grupo, <code class="language-plaintext highlighter-rouge">status = inactive</code>, autor e organização do autor.</td>
+    </tr>
+    <tr>
+      <td><a href="Flag-marcador-nps-expirada.html">Pesquisa NPS expirada</a></td>
+      <td>Pesquisa NPS com o token, encerrada por prazo (<code class="language-plaintext highlighter-rouge">nps-flag-auto-expired</code>).</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="boas-práticas">Boas práticas</h4>
+
+<ul>
+  <li>Manter exemplos coerentes com as cardinalidades dos perfis</li>
+  <li>Usar valores terminológicos válidos</li>
+  <li>Garantir que exemplos passem em validação</li>
+</ul>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.hsl.org.br">Hospital Sírio-Libanês</a>.  Package org.mangaradigital.fhir.mangara#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Dec 11, 2026 12:25+0000">2026-12-11</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -1,0 +1,62 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "Mangara-Marcadores",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem Mangara-Marcadores</b></p><a name=\"Mangara-Marcadores\"> </a><a name=\"hcMangara-Marcadores\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">APOST-TRIAGEM<a name=\"Mangara-Marcadores-APOST-TRIAGEM\"> </a></td><td>Triagem APOST respondida</td><td>O paciente respondeu à triagem do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-INICIAL<a name=\"Mangara-Marcadores-ESJ-INICIAL\"> </a></td><td>ESJ inicial respondida</td><td>O paciente respondeu ao questionário ESJ inicial.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-ACOLHIMENTO<a name=\"Mangara-Marcadores-ESJ-ACOLHIMENTO\"> </a></td><td>ESJ de acolhimento respondida</td><td>O paciente respondeu ao questionário ESJ de acolhimento.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-ACOMPANHAMENTO<a name=\"Mangara-Marcadores-ESJ-ACOMPANHAMENTO\"> </a></td><td>ESJ de acompanhamento respondida</td><td>O paciente respondeu a um questionário ESJ de acompanhamento.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-ALTA<a name=\"Mangara-Marcadores-ESJ-ALTA\"> </a></td><td>ESJ de alta respondida</td><td>O paciente respondeu ao questionário ESJ de alta.</td></tr><tr><td style=\"white-space:nowrap\">CICLOS-TRIAGEM<a name=\"Mangara-Marcadores-CICLOS-TRIAGEM\"> </a></td><td>Triagem CICLOS respondida</td><td>O paciente respondeu à triagem do Acolhe Mais.</td></tr><tr><td style=\"white-space:nowrap\">AGSUS-MIGRAR<a name=\"Mangara-Marcadores-AGSUS-MIGRAR\"> </a></td><td>Elegível para migração ao atendimento AgSUS</td><td>O paciente é elegível para migrar ao atendimento da AgSUS.</td></tr></table></div>"
+  },
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores",
+  "version" : "0.1.0",
+  "name" : "Mangara_Marcadores",
+  "title" : "Marcadores Mangará",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-11T12:25:28+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em `Flag.code`.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 7,
+  "concept" : [{
+    "code" : "APOST-TRIAGEM",
+    "display" : "Triagem APOST respondida",
+    "definition" : "O paciente respondeu à triagem do APOST RAPS."
+  },
+  {
+    "code" : "ESJ-INICIAL",
+    "display" : "ESJ inicial respondida",
+    "definition" : "O paciente respondeu ao questionário ESJ inicial."
+  },
+  {
+    "code" : "ESJ-ACOLHIMENTO",
+    "display" : "ESJ de acolhimento respondida",
+    "definition" : "O paciente respondeu ao questionário ESJ de acolhimento."
+  },
+  {
+    "code" : "ESJ-ACOMPANHAMENTO",
+    "display" : "ESJ de acompanhamento respondida",
+    "definition" : "O paciente respondeu a um questionário ESJ de acompanhamento."
+  },
+  {
+    "code" : "ESJ-ALTA",
+    "display" : "ESJ de alta respondida",
+    "definition" : "O paciente respondeu ao questionário ESJ de alta."
+  },
+  {
+    "code" : "CICLOS-TRIAGEM",
+    "display" : "Triagem CICLOS respondida",
+    "definition" : "O paciente respondeu à triagem do Acolhe Mais."
+  },
+  {
+    "code" : "AGSUS-MIGRAR",
+    "display" : "Elegível para migração ao atendimento AgSUS",
+    "definition" : "O paciente é elegível para migrar ao atendimento da AgSUS."
+  }]
+}

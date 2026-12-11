@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Practitioner xmlns="http://hl7.org/fhir">
+  <id value="profissional-medico"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Médico com CPF, CNS, CRM e CBO, endereço profissional e telefone.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="TAX"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cpf"/>
+    <value value="12345678062"/>
+  </identifier>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="HC"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cns"/>
+    <value value="700000000432118"/>
+  </identifier>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="MD"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/crm-ba"/>
+    <value value="123456"/>
+  </identifier>
+  <active value="true"/>
+  <name>
+    <use value="official"/>
+    <text value="Carlos Eduardo Pereira Lima"/>
+    <family value="Lima"/>
+    <given value="Carlos"/>
+    <given value="Eduardo"/>
+    <given value="Pereira"/>
+  </name>
+  <telecom>
+    <system value="phone"/>
+    <value value="71999990000"/>
+    <use value="work"/>
+  </telecom>
+  <telecom>
+    <system value="email"/>
+    <value value="carlos.lima@exemplo.org"/>
+    <use value="work"/>
+  </telecom>
+  <address>
+    <use value="work"/>
+    <line value="Avenida Exemplo, 100"/>
+    <city value="Salvador"/>
+    <state value="BA"/>
+    <postalCode value="40000000"/>
+    <country value="BR"/>
+  </address>
+  <gender value="male"/>
+  <birthDate value="1980-04-15"/>
+  <qualification>
+    <code>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"/>
+        <code value="225142"/>
+        <display value="MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA"/>
+      </coding>
+      <text value="MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA"/>
+    </code>
+  </qualification>
+  <communication>
+    <coding>
+      <system value="urn:ietf:bcp:47"/>
+      <code value="pt-BR"/>
+    </coding>
+  </communication>
+</Practitioner>

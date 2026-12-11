@@ -1,0 +1,74 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/HealthcareService/servico-teleinterconsulta> a fhir:HealthcareService ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "servico-teleinterconsulta"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Teleinterconsulta APOST RAPS oferecida pela UBS CENTRO.</p></div>"
+  ] ;
+  fhir:HealthcareService.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "PRN" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "https://saude.gov.br/fhir/sid/cnes" ] ;
+     fhir:Identifier.value [ fhir:value "9990045" ]
+  ] ;
+  fhir:HealthcareService.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:HealthcareService.providedBy [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubs> ;
+     fhir:Reference.reference [ fhir:value "Organization/organizacao-ubs" ] ;
+     fhir:Reference.display [ fhir:value "UBS CENTRO" ]
+  ] ;
+  fhir:HealthcareService.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial" ] ;
+       fhir:Coding.code [ fhir:value "07" ] ;
+       fhir:Coding.display [ fhir:value "Ambulatorial Especializada" ]
+     ]
+  ] ;
+  fhir:HealthcareService.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+       fhir:Coding.code [ fhir:value "TELEICRAPS" ] ;
+       fhir:Coding.display [ fhir:value "Teleinterconsulta APOST Raps" ]
+     ]
+  ] ;
+  fhir:HealthcareService.name [ fhir:value "Teleinterconsulta APOST RAPS"] ;
+  fhir:HealthcareService.telecom [
+     fhir:index 0 ;
+     fhir:ContactPoint.system [ fhir:value "email" ] ;
+     fhir:ContactPoint.value [ fhir:value "telessaude@exemplo.org.br" ] ;
+     fhir:ContactPoint.use [ fhir:value "work" ]
+  ] ;
+  fhir:HealthcareService.appointmentRequired [ fhir:value "false"^^xsd:boolean] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/HealthcareService/servico-teleinterconsulta.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

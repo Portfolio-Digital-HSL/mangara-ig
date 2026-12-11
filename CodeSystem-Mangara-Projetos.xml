@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="Mangara-Projetos"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem Mangara-Projetos</b></p><a name="Mangara-Projetos"> </a><a name="hcMangara-Projetos"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">APOST<a name="Mangara-Projetos-APOST"> </a></td><td>APOST RAPS</td><td>Programa APOST RAPS, de atenção psicossocial.</td></tr><tr><td style="white-space:nowrap">TELENORDESTE<a name="Mangara-Projetos-TELENORDESTE"> </a></td><td>Telenordeste</td><td>Projeto de telessaúde Telenordeste.</td></tr><tr><td style="white-space:nowrap">CED<a name="Mangara-Projetos-CED"> </a></td><td>CED</td><td>Projeto de telessaúde CED.</td></tr><tr><td style="white-space:nowrap">CICLOS<a name="Mangara-Projetos-CICLOS"> </a></td><td>Acolhe Mais</td><td>Projeto Acolhe Mais.</td></tr></table></div>
+  </text>
+  <url value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+  <version value="0.1.0"/>
+  <name value="Mangara_Projetos"/>
+  <title value="Projetos Mangará"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-11T12:25:28+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Projetos assistenciais do Mangará Digital. Usado em `Flag.category` para indicar o projeto a que o marcador pertence."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="APOST"/>
+    <display value="APOST RAPS"/>
+    <definition value="Programa APOST RAPS, de atenção psicossocial."/>
+  </concept>
+  <concept>
+    <code value="TELENORDESTE"/>
+    <display value="Telenordeste"/>
+    <definition value="Projeto de telessaúde Telenordeste."/>
+  </concept>
+  <concept>
+    <code value="CED"/>
+    <display value="CED"/>
+    <definition value="Projeto de telessaúde CED."/>
+  </concept>
+  <concept>
+    <code value="CICLOS"/>
+    <display value="Acolhe Mais"/>
+    <definition value="Projeto Acolhe Mais."/>
+  </concept>
+</CodeSystem>

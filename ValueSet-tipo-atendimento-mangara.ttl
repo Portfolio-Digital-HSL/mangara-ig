@@ -1,0 +1,57 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "tipo-atendimento-mangara"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet tipo-atendimento-mangara</b></p><a name=\"tipo-atendimento-mangara\"> </a><a name=\"hctipo-atendimento-mangara\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href=\"https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRModalidadeTelessaude.html\">BRModalidadeTelessaude</a></li><li>Import all the codes that are contained in <a href=\"https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRAtendimentoPrestado.html\">BR Atendimento Prestado</a></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara"] ;
+  fhir:ValueSet.version [ fhir:value "0.1.0"] ;
+  fhir:ValueSet.name [ fhir:value "TipoAtendimentoMangaraVS"] ;
+  fhir:ValueSet.title [ fhir:value "Modalidade do Atendimento Mangará"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-11T12:25:28+00:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Modalidade do atendimento: as modalidades de telessaúde (`BRModalidadeTelessaude`) e os tipos de atendimento prestado (`BRAtendimentoPrestado`)."] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.valueSet [
+         fhir:value "https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeTelessaude" ;
+         fhir:index 0 ;
+         fhir:link <https://terminologia.saude.gov.br/fhir/ValueSet/BRModalidadeTelessaude>
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:ValueSet.compose.include.valueSet [
+         fhir:value "https://terminologia.saude.gov.br/fhir/ValueSet/BRAtendimentoPrestado" ;
+         fhir:index 0 ;
+         fhir:link <https://terminologia.saude.gov.br/fhir/ValueSet/BRAtendimentoPrestado>
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ValueSet/tipo-atendimento-mangara.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,935 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Artifacts Summary -  v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"9"}
+    h3,h4,h5,h6{--heading-prefix:"9.0"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold"></span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="sobre-o-guia.html">Sobre o Guia</a>
+  </li>
+  <li>
+    <a href="escopo-e-casos-de-uso.html">Escopo e Casos de Uso</a>
+  </li>
+  <li>
+    <a href="perfis.html">Perfis</a>
+  </li>
+  <li>
+    <a href="extensoes.html">Extensões</a>
+  </li>
+  <li>
+    <a href="exemplos.html">Exemplos</a>
+  </li>
+  <li>
+    <a href="conformidade-e-validacao.html">Conformidade e Validação</a>
+  </li>
+  <li>
+    <a href="versionamento-e-mudancas.html">Versionamento e Mudanças</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Artifacts Summary</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">MangaraIG - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://mangaradigital.org/fhir/mangara/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Artifacts Summary</h2>
+  
+  
+  
+  <!--DO NOT EDIT THIS FILE - It is generated by https://github.com/HL7/ig-template-base/blob/master/scripts/createArtifactSummary.xslt and any changes made will be overwritten--><div xmlns="http://www.w3.org/1999/xhtml"
+     xmlns:f="http://hl7.org/fhir"
+     xmlns:html="http://www.w3.org/1999/xhtml"
+     class="markdown-toc">
+   <p>Contents:</p>
+   <ul>
+      <li>
+         <a href="#1">Structures: Resource Profiles</a>
+      </li>
+      <li>
+         <a href="#2">Structures: Extension Definitions</a>
+      </li>
+      <li>
+         <a href="#3">Terminology: Value Sets</a>
+      </li>
+      <li>
+         <a href="#4">Terminology: Code Systems</a>
+      </li>
+      <li>
+         <a href="#5">Example: Example Instances</a>
+      </li>
+   </ul>
+</div>
+<div xmlns="http://www.w3.org/1999/xhtml"
+     xmlns:f="http://hl7.org/fhir"
+     xmlns:html="http://www.w3.org/1999/xhtml">
+   <p>This page provides a list of the FHIR artifacts defined as part of this implementation guide.</p>
+   <a name="1"> </a>
+   <h3>Structures: Resource Profiles </h3>
+    <p>These define constraints on FHIR resources for systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-schedule-mangara.html"
+                  title="StructureDefinition/schedule-mangara">Agenda Mangará</a>
+            </td>
+            <td>
+<p>Agenda de um serviço de saúde, de um profissional ou de um local no Mangará Digital. Define quem a agenda atende (serviço, profissional e local), o período coberto e o serviço oferecido. Segue o BR Core Schedule, exceto por aceitar profissional e local em <code class="language-plaintext highlighter-rouge">actor</code>.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-appointment-mangara.html"
+                  title="StructureDefinition/appointment-mangara">Agendamento Mangará</a>
+            </td>
+            <td>
+<p>Agendamento de um atendimento no Mangará Digital: consulta individual, sessão de grupo, teleinterconsulta, teleconsultoria ou procedimento. Exige o serviço, a modalidade assistencial, o tipo de agendamento, o horário, o serviço de saúde e o paciente (exceto na teleconsultoria), o horário de agenda reservado e o motivo do cancelamento.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-encounter-mangara.html"
+                  title="StructureDefinition/encounter-mangara">Atendimento Mangará</a>
+            </td>
+            <td>
+<p>Atendimento (contato assistencial) realizado no Mangará Digital: teleconsulta, teleinterconsulta, teleconsultoria, sessão de grupo terapêutico ou atendimento psicossocial acompanhado pela equipe. Especializa o BR Core Encounter: fixa a modalidade assistencial em <code class="language-plaintext highlighter-rouge">class</code>, a modalidade do atendimento em <code class="language-plaintext highlighter-rouge">type</code>, o serviço do catálogo Mangará em <code class="language-plaintext highlighter-rouge">serviceType</code> e a conduta ao final do atendimento.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-slot-mangara.html"
+                  title="StructureDefinition/slot-mangara">Horário de Agenda Mangará</a>
+            </td>
+            <td>
+<p>Horário de uma agenda do Mangará Digital: vaga de atendimento (livre ou ocupada) ou bloqueio (feriado, ausência, outra demanda). Exige, fora dos bloqueios, o serviço do catálogo Mangará, a modalidade assistencial e o tipo de agendamento.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-location-mangara.html"
+                  title="StructureDefinition/location-mangara">Local Mangará</a>
+            </td>
+            <td>
+<p>Local físico de um estabelecimento de saúde do Mangará Digital. Especializa o BR Core Location: cada Organização Mangará tem exatamente uma Location, que repete o nome, o CNES, o endereço e a situação da organização.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-flag-mangara.html"
+                  title="StructureDefinition/flag-mangara">Marcador Mangará</a>
+            </td>
+            <td>
+<p>Marcador da jornada do paciente nos projetos do Mangará Digital: questionário respondido, elegibilidade, consulta ou grupo do serviço, pesquisa de satisfação pendente ou registro administrativo. Especializa o Flag do FHIR R4, pois o BR Core não define perfil de Flag.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-organization-mangara.html"
+                  title="StructureDefinition/organization-mangara">Organização Mangará</a>
+            </td>
+            <td>
+<p>Estabelecimento de saúde ou unidade de gestão da saúde indígena (DSEI e Polo Base) no Mangará Digital. Especializa o BR Core Organization: exige o CNES (ou, no DSEI e no Polo Base, o código próprio), o tipo de estabelecimento e a situação, e define os vínculos da saúde indígena.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-patient-mangara.html"
+                  title="StructureDefinition/patient-mangara">Paciente Mangará</a>
+            </td>
+            <td>
+<p>Paciente atendido no Mangará Digital. Especializa o BR Core Patient: exige CPF ou CNS, sexo administrativo e nome em texto; registra a identidade de gênero com o CodeSystem nacional BRIdentidadeGenero; e prevê como contatos a mãe e os contatos de emergência.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-practitioner-mangara.html"
+                  title="StructureDefinition/practitioner-mangara">Profissional Mangará</a>
+            </td>
+            <td>
+<p>Profissional de saúde ou de gestão que atua no Mangará Digital. Especializa o BR Core Practitioner: exige o CPF, o sexo, a ocupação (CBO), um telefone e um e-mail, define o formato do CNS e do registro no conselho profissional e prevê o nome social.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-healthcareservice-mangara.html"
+                  title="StructureDefinition/healthcareservice-mangara">Serviço de Saúde Mangará</a>
+            </td>
+            <td>
+<p>Serviço de saúde oferecido por uma organização do Mangará Digital, como uma consulta, um grupo, uma modalidade de telessaúde ou um procedimento. Especializa o BR Core HealthcareService: exige a organização que presta o serviço, a situação, o nome, a modalidade assistencial e o tipo de serviço.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-practitioner-role-mangara.html"
+                  title="StructureDefinition/practitioner-role-mangara">Vínculo do Profissional Mangará</a>
+            </td>
+            <td>
+<p>Vínculo de um profissional com um estabelecimento no Mangará Digital: a ocupação (CBO) exercida, os serviços que presta (obrigatórios) e, quando houver, a agenda de atendimento. Especializa o BR Core PractitionerRole.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="2"> </a>
+   <h3>Structures: Extension Definitions </h3>
+    <p>These define constraints on FHIR data types for systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-duracao-consulta-mangara.html"
+                  title="StructureDefinition/duracao-consulta-mangara">Duração da consulta Mangará</a>
+            </td>
+            <td>
+<p>Duração padrão de cada consulta da agenda do profissional, em minutos (UCUM).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-FlagAuthorOrganization.html"
+                  title="StructureDefinition/FlagAuthorOrganization">Organização do autor do marcador</a>
+            </td>
+            <td>
+<p>Organização em nome da qual o marcador foi registrado: a unidade do profissional ou a instituição responsável pelo projeto.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-nps-flag-auto-expired.html"
+                  title="StructureDefinition/nps-flag-auto-expired">Pesquisa NPS expirada automaticamente</a>
+            </td>
+            <td>
+<p>Indica que o marcador da pesquisa NPS foi encerrado (<code class="language-plaintext highlighter-rouge">status = inactive</code>) por prazo, sem resposta.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="3"> </a>
+   <h3>Terminology: Value Sets </h3>
+    <p>These define sets of codes used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-conduta-atendimento-mangara.html"
+                  title="ValueSet/conduta-atendimento-mangara">Conduta do Atendimento Mangará</a>
+            </td>
+            <td>
+<p>Conduta ao final do atendimento: o motivo de desfecho nacional (<code class="language-plaintext highlighter-rouge">BRMotivoDesfecho</code>), a conduta da teleconsultoria (<code class="language-plaintext highlighter-rouge">BRCondutaTeleconsultoria</code>) e a conduta da teleinterconsulta.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-marcadores-mangara.html"
+                  title="ValueSet/marcadores-mangara">Marcadores Mangará</a>
+            </td>
+            <td>
+<p>Marcadores de questionário, elegibilidade, pesquisa de satisfação e registro administrativo, para <code class="language-plaintext highlighter-rouge">Flag.code</code>. Os marcadores de serviço usam o catálogo Serviços Mangará (<code class="language-plaintext highlighter-rouge">https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code>).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-tipo-atendimento-mangara.html"
+                  title="ValueSet/tipo-atendimento-mangara">Modalidade do Atendimento Mangará</a>
+            </td>
+            <td>
+<p>Modalidade do atendimento: as modalidades de telessaúde (<code class="language-plaintext highlighter-rouge">BRModalidadeTelessaude</code>) e os tipos de atendimento prestado (<code class="language-plaintext highlighter-rouge">BRAtendimentoPrestado</code>).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-motivo-cancelamento-agendamento.html"
+                  title="ValueSet/motivo-cancelamento-agendamento">Motivo do Cancelamento do Agendamento</a>
+            </td>
+            <td>
+<p>Todos os códigos do CodeSystem Motivo do Cancelamento do Agendamento (<code class="language-plaintext highlighter-rouge">ReasonAusenciaTele</code>).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-participante-agendamento-mangara.html"
+                  title="ValueSet/participante-agendamento-mangara">Papel do Participante do Agendamento Mangará</a>
+            </td>
+            <td>
+<p>Papel do participante no agendamento: <code class="language-plaintext highlighter-rouge">PCT</code> (paciente) do <code class="language-plaintext highlighter-rouge">BRTipoParticipante</code>, os papéis de profissional do <code class="language-plaintext highlighter-rouge">BRResponsabilidadeParticipante</code> e os do CodeSystem Tipo de Participante Mangará.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-participante-atendimento-mangara.html"
+                  title="ValueSet/participante-atendimento-mangara">Papel do Participante do Atendimento Mangará</a>
+            </td>
+            <td>
+<p>Papel do profissional no atendimento: os códigos nacionais (<code class="language-plaintext highlighter-rouge">BRResponsabilidadeParticipante</code>) e os do CodeSystem Tipo de Participante Mangará.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-projetos-mangara.html" title="ValueSet/projetos-mangara">Projetos Mangará</a>
+            </td>
+            <td>
+<p>Projetos do Mangará Digital, para <code class="language-plaintext highlighter-rouge">Flag.category</code>.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-servico-atendimento-mangara.html"
+                  title="ValueSet/servico-atendimento-mangara">Serviço do Atendimento Mangará</a>
+            </td>
+            <td>
+<p>Serviço do atendimento: o catálogo de serviços Mangará e os serviços especializados nacionais (<code class="language-plaintext highlighter-rouge">BRServicoEspecializado</code>).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-servicos-mangara.html" title="ValueSet/servicos-mangara">Serviços Mangará</a>
+            </td>
+            <td>
+<p>Todos os códigos do CodeSystem Serviços Mangará (<code class="language-plaintext highlighter-rouge">HSL_Servicos</code>).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-subtipo-estabelecimento-mangara.html"
+                  title="ValueSet/subtipo-estabelecimento-mangara">Subtipo de Estabelecimento Mangará</a>
+            </td>
+            <td>
+<p>Subtipos de estabelecimento usados no Mangará Digital: o Distrito Sanitário Especial Indígena e o Polo-base, do CodeSystem nacional SubtipoEstabelecimento.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="4"> </a>
+   <h3>Terminology: Code Systems </h3>
+    <p>These define new code systems used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-conduta-teleinterconsulta.html"
+                  title="CodeSystem/conduta-teleinterconsulta">Conduta da Teleinterconsulta</a>
+            </td>
+            <td>
+<p>Conduta definida pelo especialista ao final de uma teleinterconsulta.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-Mangara-Marcadores.html"
+                  title="CodeSystem/Mangara-Marcadores">Marcadores Mangará</a>
+            </td>
+            <td>
+<p>Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em <code class="language-plaintext highlighter-rouge">Flag.code</code>.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-motivo-cancelamento-agendamento.html"
+                  title="CodeSystem/motivo-cancelamento-agendamento">Motivo do Cancelamento do Agendamento</a>
+            </td>
+            <td>
+<p>Motivos de cancelamento de um agendamento no Mangará Digital.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-Mangara-Projetos.html"
+                  title="CodeSystem/Mangara-Projetos">Projetos Mangará</a>
+            </td>
+            <td>
+<p>Projetos assistenciais do Mangará Digital. Usado em <code class="language-plaintext highlighter-rouge">Flag.category</code> para indicar o projeto a que o marcador pertence.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-HSL-Servicos.html" title="CodeSystem/HSL-Servicos">Serviços Mangará</a>
+            </td>
+            <td>
+<p>Serviços oferecidos no Mangará Digital: atendimentos e grupos do APOST RAPS e do Acolhe Mais, telessaúde e navegação do cuidado. Usado em <code class="language-plaintext highlighter-rouge">HealthcareService.type</code> e copiado para o <code class="language-plaintext highlighter-rouge">serviceType</code> de Schedule, Slot e Appointment.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-tipo-participante.html"
+                  title="CodeSystem/tipo-participante">Tipo de Participante Mangará</a>
+            </td>
+            <td>
+<p>Papéis de profissionais no atendimento que não constam do ValueSet nacional <code class="language-plaintext highlighter-rouge">BRResponsabilidadeParticipante</code>.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-Mangara-TipoMarcador.html"
+                  title="CodeSystem/Mangara-TipoMarcador">Tipos de Marcador Mangará</a>
+            </td>
+            <td>
+<p>Marcadores de pesquisa de satisfação e de registro administrativo do Mangará Digital. Usado em <code class="language-plaintext highlighter-rouge">Flag.code</code>.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="5"> </a>
+   <h3>Example: Example Instances </h3>
+    <p>These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Schedule-agenda-grupo-terapeutico.html"
+                  title="Schedule/agenda-grupo-terapeutico">Agenda do grupo terapêutico</a>
+            </td>
+            <td>
+<p>Agenda de um grupo terapêutico: HealthcareService, Practitioner e PractitionerRole, na Atenção Psicossocial.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Schedule-agenda-colposcopia.html"
+                  title="Schedule/agenda-colposcopia">Agenda do local</a>
+            </td>
+            <td>
+<p>Agenda de colposcopia em uma unidade de saúde indígena: HealthcareService e Location.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Schedule-agenda-profissional.html"
+                  title="Schedule/agenda-profissional">Agenda do profissional</a>
+            </td>
+            <td>
+<p>Agenda de consulta de um profissional: HealthcareService, Practitioner e PractitionerRole, com serviceType e serviceCategory.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-agendamento-cancelado.html"
+                  title="Appointment/agendamento-cancelado">Agendamento cancelado</a>
+            </td>
+            <td>
+<p>Teleinterconsulta cancelada com o motivo codificado e em texto; o horário volta a ficar livre.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-agendamento-grupo-terapeutico.html"
+                  title="Appointment/agendamento-grupo-terapeutico">Agendamento de grupo terapêutico</a>
+            </td>
+            <td>
+<p>Sessão de grupo atendida com dois pacientes, a profissional e o seu vínculo.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-agendamento-teleinterconsulta.html"
+                  title="Appointment/agendamento-teleinterconsulta">Agendamento de teleinterconsulta</a>
+            </td>
+            <td>
+<p>Teleinterconsulta agendada com especialista, solicitante e paciente, solicitação de origem, link da sala e motivo em CIAP-2.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-atendimento-grupo-sessao.html"
+                  title="Encounter/atendimento-grupo-sessao">Atendimento da sessão de grupo</a>
+            </td>
+            <td>
+<p>Sessão de grupo terapêutico por teleconsulta, com subject para o Group dos participantes.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-atendimento-teleinterconsulta.html"
+                  title="Encounter/atendimento-teleinterconsulta">Atendimento de teleinterconsulta</a>
+            </td>
+            <td>
+<p>Teleinterconsulta com o profissional de referência, o especialista e um teleconsultor secundário, com motivo em CIAP-2 e conduta.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-atendimento-grupo-participante.html"
+                  title="Encounter/atendimento-grupo-participante">Atendimento do participante do grupo</a>
+            </td>
+            <td>
+<p>Atendimento de um paciente na sessão de grupo, com partOf para o atendimento da sessão.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Schedule-bloqueio-agenda.html" title="Schedule/bloqueio-agenda">Bloqueio de agenda</a>
+            </td>
+            <td>
+<p>Bloqueio da agenda de um profissional: Practitioner e PractitionerRole, sem HealthcareService.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Slot-horario-bloqueio-feriado.html"
+                  title="Slot/horario-bloqueio-feriado">Bloqueio de feriado</a>
+            </td>
+            <td>
+<p>Bloqueio da agenda (busy-unavailable) no feriado, sem serviço, com o motivo em comment.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Practitioner-profissional-enfermeira-nome-social.html"
+                  title="Practitioner/profissional-enfermeira-nome-social">Enfermeira com nome social</a>
+            </td>
+            <td>
+<p>Enfermeira com COREN e nome social (use = usual).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Group-grupo-terapeutico.html" title="Group/grupo-terapeutico">Grupo terapêutico</a>
+            </td>
+            <td>
+<p>Grupo de participantes de uma sessão de grupo terapêutico, apontado pelo atendimento da sessão.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-local-ubs.html" title="Location/local-ubs">Local da unidade básica</a>
+            </td>
+            <td>
+<p>Location da unidade básica de saúde.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-local-ubsi.html" title="Location/local-ubsi">Local da unidade indígena</a>
+            </td>
+            <td>
+<p>Location da UBSI, com posição geográfica.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-local-dsei.html" title="Location/local-dsei">Local do DSEI</a>
+            </td>
+            <td>
+<p>Location do DSEI, com o serviço especializado 152.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-local-polo-base.html" title="Location/local-polo-base">Local do Polo Base</a>
+            </td>
+            <td>
+<p>Location do Polo Base, com o serviço especializado 152.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Flag-marcador-grupo-terapeutico.html"
+                  title="Flag/marcador-grupo-terapeutico">Marcador de grupo encerrado</a>
+            </td>
+            <td>
+<p>Marcador de serviço: participação em grupo terapêutico, com o número do grupo, o autor e a organização do autor.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Flag-marcador-nps-expirada.html"
+                  title="Flag/marcador-nps-expirada">Marcador de pesquisa NPS expirada</a>
+            </td>
+            <td>
+<p>Marcador de pesquisa NPS encerrado por prazo, com o token da pesquisa.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Flag-marcador-triagem-apost.html"
+                  title="Flag/marcador-triagem-apost">Marcador de triagem respondida</a>
+            </td>
+            <td>
+<p>Marcador de questionário: triagem do APOST RAPS respondida pelo paciente.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Practitioner-profissional-medico.html"
+                  title="Practitioner/profissional-medico">Médico</a>
+            </td>
+            <td>
+<p>Médico com CPF, CNS, CRM com UF e CBO, telefone e endereço profissional.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Organization-organizacao-dsei.html"
+                  title="Organization/organizacao-dsei">Organização DSEI</a>
+            </td>
+            <td>
+<p>Distrito Sanitário Especial Indígena com CNES e código do DSEI.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Organization-organizacao-polo-base.html"
+                  title="Organization/organizacao-polo-base">Organização Polo Base</a>
+            </td>
+            <td>
+<p>Polo Base com código próprio e partOf para o DSEI.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Organization-organizacao-ubs.html"
+                  title="Organization/organizacao-ubs">Organização unidade básica</a>
+            </td>
+            <td>
+<p>Unidade básica de saúde com CNES, CNPJ, telefone e responsável administrativo.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Organization-organizacao-ubsi.html"
+                  title="Organization/organizacao-ubsi">Organização unidade indígena</a>
+            </td>
+            <td>
+<p>Unidade básica de saúde indígena vinculada ao Polo Base pela extensão memberof.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-paciente-cpf-cns.html" title="Patient/paciente-cpf-cns">Paciente com CPF e CNS</a>
+            </td>
+            <td>
+<p>Paciente identificado por CPF e CNS, com sexo ao nascer, identidade de gênero, raça/cor e a mãe em contact.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-paciente-portal-nome-social.html"
+                  title="Patient/paciente-portal-nome-social">Paciente com nome social</a>
+            </td>
+            <td>
+<p>Paciente com nome civil e nome social (use = usual), raça/cor e identidade de gênero.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-paciente-desativado-duplicidade.html"
+                  title="Patient/paciente-desativado-duplicidade">Paciente desativado por duplicidade</a>
+            </td>
+            <td>
+<p>Registro duplicado desativado (active = false) com link replaced-by para o cadastro que permanece.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-paciente-estrangeiro.html"
+                  title="Patient/paciente-estrangeiro">Paciente estrangeiro</a>
+            </td>
+            <td>
+<p>Paciente estrangeiro residente no Brasil, identificado pelo CNS, com RNE/CRNM e passaporte como documentos complementares.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-paciente-somente-cns.html"
+                  title="Patient/paciente-somente-cns">Paciente identificado só pelo CNS</a>
+            </td>
+            <td>
+<p>Paciente sem CPF, identificado apenas pelo CNS.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-paciente-indigena-aldeia.html"
+                  title="Patient/paciente-indigena-aldeia">Paciente indígena com aldeia</a>
+            </td>
+            <td>
+<p>Paciente indígena com etnia (povo-indigena-br-ips) e aldeia (br-core-address-aldeia) codificadas.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Practitioner-profissional-gestor-inativo.html"
+                  title="Practitioner/profissional-gestor-inativo">Profissional de gestão inativo</a>
+            </td>
+            <td>
+<p>Profissional de gestão sem conselho, identificado só pelo CPF, com active = false.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="HealthcareService-servico-colposcopia.html"
+                  title="HealthcareService/servico-colposcopia">Serviço de colposcopia</a>
+            </td>
+            <td>
+<p>Procedimento da Tabela SUS prestado pelo DSEI em mais de um local.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="HealthcareService-servico-grupo-terapeutico.html"
+                  title="HealthcareService/servico-grupo-terapeutico">Serviço de grupo terapêutico</a>
+            </td>
+            <td>
+<p>Grupo presencial na Atenção Psicossocial, com CBO, local, telefone e horário.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="HealthcareService-servico-teleinterconsulta.html"
+                  title="HealthcareService/servico-teleinterconsulta">Serviço de teleinterconsulta</a>
+            </td>
+            <td>
+<p>Serviço de telessaúde sem local, com o CNES da organização e e-mail.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ServiceRequest-solicitacao-teleinterconsulta.html"
+                  title="ServiceRequest/solicitacao-teleinterconsulta">Solicitação de teleinterconsulta</a>
+            </td>
+            <td>
+<p>Solicitação que origina o agendamento de teleinterconsulta (Appointment.basedOn).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Slot-horario-grupo-terapeutico.html"
+                  title="Slot/horario-grupo-terapeutico">Vaga do grupo terapêutico</a>
+            </td>
+            <td>
+<p>Vaga ocupada pela sessão do grupo terapêutico (status busy).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Slot-horario-livre.html" title="Slot/horario-livre">Vaga livre</a>
+            </td>
+            <td>
+<p>Vaga livre de teleinterconsulta, com serviço, modalidade assistencial e tipo de agendamento.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Slot-horario-ocupado.html" title="Slot/horario-ocupado">Vaga ocupada</a>
+            </td>
+            <td>
+<p>Vaga ocupada por um agendamento (status busy).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="PractitionerRole-vinculo-enfermeira-agenda-dsei.html"
+                  title="PractitionerRole/vinculo-enfermeira-agenda-dsei">Vínculo com agenda no DSEI</a>
+            </td>
+            <td>
+<p>Vínculo com local, horários, bloqueio com fuso horário e duração da consulta.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="PractitionerRole-vinculo-medico-ubs.html"
+                  title="PractitionerRole/vinculo-medico-ubs">Vínculo do médico na unidade básica</a>
+            </td>
+            <td>
+<p>Vínculo ativo com CBO, início do vínculo e serviços de teleconsultoria e teleinterconsulta.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="PractitionerRole-vinculo-gestor-encerrado.html"
+                  title="PractitionerRole/vinculo-gestor-encerrado">Vínculo encerrado</a>
+            </td>
+            <td>
+<p>Vínculo inativo (active = false) com a data de encerramento em period.end.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-paciente-crianca-contatos.html"
+                  title="Patient/paciente-crianca-contatos">paciente-crianca-contatos</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="RelatedPerson-responsavel-legal-mae.html"
+                  title="RelatedPerson/responsavel-legal-mae">responsavel-legal-mae</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="RelatedPerson-responsavel-legal-pai.html"
+                  title="RelatedPerson/responsavel-legal-pai">responsavel-legal-pai</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+      </tbody>
+   </table>
+</div>
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.hsl.org.br">Hospital Sírio-Libanês</a>.  Package org.mangaradigital.fhir.mangara#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Dec 11, 2026 12:25+0000">2026-12-11</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

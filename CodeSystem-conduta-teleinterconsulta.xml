@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="conduta-teleinterconsulta"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem conduta-teleinterconsulta</b></p><a name="conduta-teleinterconsulta"> </a><a name="hcconduta-teleinterconsulta"> </a><p>This case-sensitive code system <code>https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">retorno-teleinterconsulta<a name="conduta-teleinterconsulta-retorno-teleinterconsulta"> </a></td><td>Retorno para teleinterconsulta com especialista</td><td>O paciente volta para nova teleinterconsulta com o especialista.</td></tr><tr><td style="white-space:nowrap">retorno-referencia<a name="conduta-teleinterconsulta-retorno-referencia"> </a></td><td>Retorno para consulta presencial com profissional de referência</td><td>O paciente segue o cuidado com o profissional de referência que solicitou a teleinterconsulta.</td></tr><tr><td style="white-space:nowrap">encaminhamento-especialista<a name="conduta-teleinterconsulta-encaminhamento-especialista"> </a></td><td>Encaminhamento para consulta presencial com o especialista</td><td>O paciente é encaminhado para consulta presencial com o especialista.</td></tr><tr><td style="white-space:nowrap">transferencia<a name="conduta-teleinterconsulta-transferencia"> </a></td><td>Transferência</td><td>O paciente é transferido para outro serviço.</td></tr><tr><td style="white-space:nowrap">alta<a name="conduta-teleinterconsulta-alta"> </a></td><td>Alta clínica</td><td>Alta do acompanhamento pela teleinterconsulta.</td></tr></table></div>
+  </text>
+  <url value="https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta"/>
+  <version value="0.1.0"/>
+  <name value="CondutaTeleinterconsultaMangara"/>
+  <title value="Conduta da Teleinterconsulta"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-11T12:25:28+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Conduta definida pelo especialista ao final de uma teleinterconsulta."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="5"/>
+  <concept>
+    <code value="retorno-teleinterconsulta"/>
+    <display value="Retorno para teleinterconsulta com especialista"/>
+    <definition value="O paciente volta para nova teleinterconsulta com o especialista."/>
+  </concept>
+  <concept>
+    <code value="retorno-referencia"/>
+    <display value="Retorno para consulta presencial com profissional de referência"/>
+    <definition value="O paciente segue o cuidado com o profissional de referência que solicitou a teleinterconsulta."/>
+  </concept>
+  <concept>
+    <code value="encaminhamento-especialista"/>
+    <display value="Encaminhamento para consulta presencial com o especialista"/>
+    <definition value="O paciente é encaminhado para consulta presencial com o especialista."/>
+  </concept>
+  <concept>
+    <code value="transferencia"/>
+    <display value="Transferência"/>
+    <definition value="O paciente é transferido para outro serviço."/>
+  </concept>
+  <concept>
+    <code value="alta"/>
+    <display value="Alta clínica"/>
+    <definition value="Alta do acompanhamento pela teleinterconsulta."/>
+  </concept>
+</CodeSystem>

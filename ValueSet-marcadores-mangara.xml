@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="marcadores-mangara"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet marcadores-mangara</b></p><a name="marcadores-mangara"> </a><a name="hcmarcadores-mangara"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <a href="CodeSystem-Mangara-Marcadores.html"><code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li><li>Include all codes defined in <a href="CodeSystem-Mangara-TipoMarcador.html"><code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://mangaradigital.org/fhir/mangara/ValueSet/marcadores-mangara"/>
+  <version value="0.1.0"/>
+  <name value="MarcadoresMangaraVS"/>
+  <title value="Marcadores Mangará"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-11T12:25:28+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Marcadores de questionário, elegibilidade, pesquisa de satisfação e registro administrativo, para `Flag.code`. Os marcadores de serviço usam o catálogo Serviços Mangará (`https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos`)."/>
+  <compose>
+    <include>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"/>
+    </include>
+    <include>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador"/>
+    </include>
+  </compose>
+</ValueSet>

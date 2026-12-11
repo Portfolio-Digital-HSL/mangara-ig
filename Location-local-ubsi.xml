@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="local-ubsi"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/location-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Local físico da organização UBSI ALDEIA BOA ESPERANCA.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnes"/>
+    <value value="9990037"/>
+  </identifier>
+  <status value="active"/>
+  <name value="UBSI ALDEIA BOA ESPERANCA"/>
+  <mode value="instance"/>
+  <address>
+    <use value="work"/>
+    <type value="physical"/>
+    <line value="ALDEIA BOA ESPERANCA, S/N"/>
+    <city value="SAO GABRIEL DA CACHOEIRA"/>
+    <district value="ZONA RURAL"/>
+    <state value="AM"/>
+    <postalCode value="69750000"/>
+    <country value="BR"/>
+  </address>
+  <physicalType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+      <code value="bu"/>
+      <display value="Building"/>
+    </coding>
+  </physicalType>
+  <position>
+    <longitude value="-67.08"/>
+    <latitude value="-0.13"/>
+  </position>
+  <managingOrganization>
+    <reference value="Organization/organizacao-ubsi"/>
+    <display value="UBSI ALDEIA BOA ESPERANCA"/>
+  </managingOrganization>
+</Location>

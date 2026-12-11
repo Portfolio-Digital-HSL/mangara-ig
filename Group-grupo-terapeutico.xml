@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Group xmlns="http://hl7.org/fhir">
+  <id value="grupo-terapeutico"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Grupo terapêutico de quarta-feira, com dois participantes.</p></div>
+  </text>
+  <type value="person"/>
+  <actual value="true"/>
+  <name value="Grupo terapêutico de quarta-feira"/>
+  <quantity value="2"/>
+  <member>
+    <entity>
+      <reference value="Patient/paciente-somente-cns"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/paciente-cpf-cns"/>
+    </entity>
+  </member>
+</Group>

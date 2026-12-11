@@ -1,0 +1,51 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ServiceRequest/solicitacao-teleinterconsulta> a fhir:ServiceRequest ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "solicitacao-teleinterconsulta"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Solicitação de teleinterconsulta em saúde mental feita pela enfermeira de referência para o paciente.</p></div>"
+  ] ;
+  fhir:ServiceRequest.status [ fhir:value "completed"] ;
+  fhir:ServiceRequest.intent [ fhir:value "order"] ;
+  fhir:ServiceRequest.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+       fhir:Coding.code [ fhir:value "TELEICRAPS" ] ;
+       fhir:Coding.display [ fhir:value "Teleinterconsulta APOST Raps" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.subject [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-cpf-cns> ;
+     fhir:Reference.reference [ fhir:value "Patient/paciente-cpf-cns" ]
+  ] ;
+  fhir:ServiceRequest.authoredOn [ fhir:value "2026-11-28T10:00:00-03:00"^^xsd:dateTime] ;
+  fhir:ServiceRequest.requester [
+     fhir:link <https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-enfermeira-agenda-dsei> ;
+     fhir:Reference.reference [ fhir:value "PractitionerRole/vinculo-enfermeira-agenda-dsei" ]
+  ] ;
+  fhir:ServiceRequest.reasonCode [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2" ] ;
+       fhir:Coding.code [ fhir:value "P74" ] ;
+       fhir:Coding.display [ fhir:value "Distúrbio ansioso/estado de ansiedade" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Distúrbio ansioso/estado de ansiedade" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/ServiceRequest/solicitacao-teleinterconsulta.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

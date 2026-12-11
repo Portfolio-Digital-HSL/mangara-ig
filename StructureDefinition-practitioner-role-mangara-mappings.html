@@ -1,0 +1,1080 @@
+<!-- get modelType -->
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Vínculo do Profissional Mangará - Mappings -  v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"9.11"}
+    h3,h4,h5,h6{--heading-prefix:"9.11"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold"></span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="sobre-o-guia.html">Sobre o Guia</a>
+  </li>
+  <li>
+    <a href="escopo-e-casos-de-uso.html">Escopo e Casos de Uso</a>
+  </li>
+  <li>
+    <a href="perfis.html">Perfis</a>
+  </li>
+  <li>
+    <a href="extensoes.html">Extensões</a>
+  </li>
+  <li>
+    <a href="exemplos.html">Exemplos</a>
+  </li>
+  <li>
+    <a href="conformidade-e-validacao.html">Conformidade e Validação</a>
+  </li>
+  <li>
+    <a href="versionamento-e-mudancas.html">Versionamento e Mudanças</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>Vínculo do Profissional Mangará</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div style="counter-reset: section 5" class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">MangaraIG - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://mangaradigital.org/fhir/mangara/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li>
+    <a href="StructureDefinition-practitioner-role-mangara.html">Content</a>
+  </li>
+
+
+
+  <li>
+    <a href="StructureDefinition-practitioner-role-mangara-definitions.html">Detailed Descriptions</a>
+  </li>
+
+
+
+  
+    <li class="active">
+      <a href="#">Mappings</a>
+    </li>
+  
+
+
+
+
+
+
+  
+    
+      <li>
+        <a href="StructureDefinition-practitioner-role-mangara-examples.html">Examples</a>
+      </li>
+    
+  
+
+
+
+
+  
+    <li>
+      <a href="StructureDefinition-practitioner-role-mangara.profile.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureDefinition-practitioner-role-mangara.profile.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureDefinition-practitioner-role-mangara.profile.ttl.html">TTL</a>
+    </li>
+  
+
+
+</ul>
+
+
+<a name="root"> </a>
+<h2 id="root">Resource Profile: PractitionerRoleMangara - Mappings</h2>
+
+  <table class="colsd">
+    <tr>
+
+      <td colspan="2">
+        
+          Draft
+          
+            as of 2026-12-11
+          
+        
+      </td>
+
+    </tr>
+  </table>
+
+
+<p>Mappings for the practitioner-role-mangara resource profile.</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <h3>Mappings to Structures in this Implementation Guide</h3>
+<p>No Mappings Found</p>
+<h3>Mappings to other Structures</h3>
+<p>No Mappings Found</p>
+<h3>Other Mappings</h3>
+<div><fieldset data-fhir-ht-col-toggles="true" style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctpractitioner-role-mangaraMo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-v2"/> HL7 v2 Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-servd"/> ServD</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
+<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="practitioner-role-mangaraMo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element">Name</a></th><th scope="col" style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" title="HL7 v2 Mapping">HL7 v2 Mapping</a><a name="v2"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.omg.org/spec/ServD/1.0/" title="ServD">ServD</a><a name="servd"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="o-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole" title="A specific set of Roles/Locations/specialties/services that a practitioner may perform at an organization for a period of time.">PractitionerRole</a><a name="o-PractitionerRole"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PRD (as one example)</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Role</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>ServiceSiteProvider</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.id" title="Identificador lógico deste artefato">id</a><a name="o-PractitionerRole.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.meta" title="Metadados sobre o recurso">meta</a><a name="o-PractitionerRole.meta"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.implicitRules" title="Um conjunto de regras sob as quais este conteúdo foi criado">implicitRules</a><a name="o-PractitionerRole.implicitRules"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.language" title="Idioma do recurso">language</a><a name="o-PractitionerRole.language"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.text" title="Resumo do texto do recurso em linguagem natural">text</a><a name="o-PractitionerRole.text"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Act.text?</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-af" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.contained" title="Recursos contidos no recurso">contained</a><a name="o-PractitionerRole.contained"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ag" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.extension" title="An Extension">Slices for extension</a><a name="o-PractitionerRole.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aga" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck124.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / Slices for extension / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.extension:duracaoConsulta" title="Slice duracaoConsulta: Duração padrão de cada consulta da agenda do profissional, em minutos (UCUM).">:duracaoConsulta</a><a name="o-PractitionerRole.extension:duracaoConsulta"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ah" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-PractitionerRole.modifierExtension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ai" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier" title="Identificadores externos para este recurso">identifier</a><a name="o-PractitionerRole.identifier"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PRD-7 (or XCN.1)</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.id</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./Identifiers</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.identifier</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aia" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.id" title="Identificador único para referência cruzada">id</a><a name="o-PractitionerRole.identifier.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aib" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: white; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.extension" title="Conteúdo adicional definido por implementações">extension</a><a name="o-PractitionerRole.identifier.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aic" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.use" title="Uso do identificador">use</a><a name="o-PractitionerRole.identifier.use"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Role.code or implied by context</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aid" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type" title="Tipo do identificador">type</a><a name="o-PractitionerRole.identifier.type"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CX.5</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Role.code or implied by context</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aida" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.id" title="Identificador único para referência cruzada">id</a><a name="o-PractitionerRole.identifier.type.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidb" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: white; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.extension" title="Conteúdo adicional definido por implementações">extension</a><a name="o-PractitionerRole.identifier.type.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidc" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding" title="Código do identificador definido pelo sistema terminologico">coding</a><a name="o-PractitionerRole.identifier.type.coding"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.1-8, C*E.10-22</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>union(., ./translation)</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidca" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding.id" title="Identificador único para referência cruzada">id</a><a name="o-PractitionerRole.identifier.type.coding.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidcb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding.extension" title="Conteúdo adicional definido por implementações">extension</a><a name="o-PractitionerRole.identifier.type.coding.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidcc" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding.system" title="Sistema de terminologia">system</a><a name="o-PractitionerRole.identifier.type.coding.system"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.3</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./codeSystem</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidcd" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding.version" title="Versão do sistema de terminologia, se relevante">version</a><a name="o-PractitionerRole.identifier.type.coding.version"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.7</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./codeSystemVersion</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidce" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding.code" title="Conteúdo definido pelo sistema de terminologia">code</a><a name="o-PractitionerRole.identifier.type.coding.code"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.1</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./code</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidcf" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding.display" title="Representação definida pelo sistema de terminologia">display</a><a name="o-PractitionerRole.identifier.type.coding.display"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.2 - but note this is not well followed</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CV.displayName</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidcg" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.coding.userSelected" title="Se este código foi selecionado diretamente pelo usuário">userSelected</a><a name="o-PractitionerRole.identifier.type.coding.userSelected"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Sometimes implied by being first</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CD.codingRationale</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aidd" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / type / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.type.text" title="Representação em texto do conceito">text</a><a name="o-PractitionerRole.identifier.type.text"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.9. But note many systems use C*E.2 for this</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./originalText[mediaType/code="text/plain"]/data</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aie" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.system" title="Namespace do valor do identificador">system</a><a name="o-PractitionerRole.identifier.system"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CX.4 / EI-2-4</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>II.root or Role.id.root</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./IdentifierType</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aif" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.value" title="Valor do identificador">value</a><a name="o-PractitionerRole.identifier.value"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CX.1 / EI.1</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>II.extension or II.root if system indicates OID or GUID (Or Role.id.extension or root)</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./Value</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aig" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.period" title="Período de tempo em que o identificador é/foi válido para uso">period</a><a name="o-PractitionerRole.identifier.period"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CX.7 + CX.8</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Role.effectiveTime or implied by context</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./StartDate and ./EndDate</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aih" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / identifier / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.identifier.assigner" title="Referência à organização que emitiu esse identificador">assigner</a><a name="o-PractitionerRole.identifier.assigner"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CX.4 / (CX.4,CX.9,CX.10)</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>II.assigningAuthorityName but note that this is an improper use by the definition of the field.  Also Role.scoper</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./IdentifierIssuingAuthority</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aj" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.active" title="Informa se esta função do profissional está ativa">active</a><a name="o-PractitionerRole.active"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>STF-7</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.statusCode</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.status</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.period" title="Período durante o qual o profissional está autorizado a exercer essa função">period</a><a name="o-PractitionerRole.period"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PRD-8/9 / PRA-5.4</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.performance[@typeCode &lt;= 'PPRF'].ActDefinitionOrEvent.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>(ServD maps Practitioners and Organizations via another entity, so this concept is not available)</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.done[x]</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aka" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / period / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.period.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.">id</a><a name="o-PractitionerRole.period.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-akb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / period / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.period.extension" title="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.">extension</a><a name="o-PractitionerRole.period.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-akc" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / period / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.period.start" title="The start of the period. The boundary is inclusive.">start</a><a name="o-PractitionerRole.period.start"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>DR.1</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./low</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-akd" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / period / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.period.end" title="The end of the period. If the end of the period is missing, it means no end was known or planned at the time the instance was created. The start may be in the past, and the end date in the future, which means that period is expected/planned to end at that time.">end</a><a name="o-PractitionerRole.period.end"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>DR.2</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./high</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-al" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.practitioner" title="Referência ao profissional">practitioner</a><a name="o-PractitionerRole.practitioner"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.player</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ala" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / practitioner / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.practitioner.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.">id</a><a name="o-PractitionerRole.practitioner.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-alb" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: white; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / practitioner / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.practitioner.extension" title="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.">extension</a><a name="o-PractitionerRole.practitioner.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-alc" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / practitioner / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.practitioner.reference" title="A reference to a location at which the other resource is found. The reference may be a relative reference, in which case it is relative to the service base URL, or an absolute URL that resolves to the location where the resource is found. The reference may be version specific or not. If the reference is not to a FHIR RESTful server, then it should be assumed to be version specific. Internal fragment references (start with '#') refer to contained resources.">reference</a><a name="o-PractitionerRole.practitioner.reference"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ald" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / practitioner / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.practitioner.type" title="The expected type of the target of the reference. If both Reference.type and Reference.reference are populated and Reference.reference is a FHIR URL, both SHALL be consistent.
+
+The type is the Canonical URL of Resource Definition that is the type this reference refers to. References are URLs that are relative to http://hl7.org/fhir/StructureDefinition/ e.g. &quot;Patient&quot; is a reference to http://hl7.org/fhir/StructureDefinition/Patient. Absolute URLs are only allowed for logical models (and can only be used in references in logical models, not resources).">type</a><a name="o-PractitionerRole.practitioner.type"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ale" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / practitioner / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.practitioner.identifier" title="An identifier for the target resource. This is used when there is no way to reference the other resource directly, either because the entity it represents is not available through a FHIR server, or because there is no way for the author of the resource to convert a known identifier to an actual location. There is no requirement that a Reference.identifier point to something that is actually exposed as a FHIR instance, but it SHALL point to a business concept that would be expected to be exposed as a FHIR instance, and that instance would need to be of a FHIR resource type allowed by the reference.">identifier</a><a name="o-PractitionerRole.practitioner.identifier"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.identifier</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-alf" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / practitioner / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.practitioner.display" title="Plain text narrative that identifies the resource in addition to the resource reference.">display</a><a name="o-PractitionerRole.practitioner.display"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-am" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.organization" title="Referência à organização">organization</a><a name="o-PractitionerRole.organization"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.scoper</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ama" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / organization / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.organization.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.">id</a><a name="o-PractitionerRole.organization.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-amb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / organization / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.organization.extension" title="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.">extension</a><a name="o-PractitionerRole.organization.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-amc" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / organization / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.organization.reference" title="A reference to a location at which the other resource is found. The reference may be a relative reference, in which case it is relative to the service base URL, or an absolute URL that resolves to the location where the resource is found. The reference may be version specific or not. If the reference is not to a FHIR RESTful server, then it should be assumed to be version specific. Internal fragment references (start with '#') refer to contained resources.">reference</a><a name="o-PractitionerRole.organization.reference"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-amd" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / organization / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.organization.type" title="The expected type of the target of the reference. If both Reference.type and Reference.reference are populated and Reference.reference is a FHIR URL, both SHALL be consistent.
+
+The type is the Canonical URL of Resource Definition that is the type this reference refers to. References are URLs that are relative to http://hl7.org/fhir/StructureDefinition/ e.g. &quot;Patient&quot; is a reference to http://hl7.org/fhir/StructureDefinition/Patient. Absolute URLs are only allowed for logical models (and can only be used in references in logical models, not resources).">type</a><a name="o-PractitionerRole.organization.type"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ame" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / organization / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.organization.identifier" title="An identifier for the target resource. This is used when there is no way to reference the other resource directly, either because the entity it represents is not available through a FHIR server, or because there is no way for the author of the resource to convert a known identifier to an actual location. There is no requirement that a Reference.identifier point to something that is actually exposed as a FHIR instance, but it SHALL point to a business concept that would be expected to be exposed as a FHIR instance, and that instance would need to be of a FHIR resource type allowed by the reference.">identifier</a><a name="o-PractitionerRole.organization.identifier"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.identifier</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-amf" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / organization / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.organization.display" title="Plain text narrative that identifies the resource in addition to the resource reference.">display</a><a name="o-PractitionerRole.organization.display"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-an" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code" title="Códigos das funções dos profissionais de saúde">code</a><a name="o-PractitionerRole.code"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PRD-1 / STF-18  / PRA-3  / PRT-4  / ROL-3 / ORC-12 / OBR-16 / PV1-7 / PV1-8 / PV1-9 / PV1-17</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.code</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>(ServD maps Practitioners and Organizations via another entity, so this concept is not available)</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ana" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.">id</a><a name="o-PractitionerRole.code.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-anb" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: white; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.extension" title="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.">extension</a><a name="o-PractitionerRole.code.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-anc" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding" title="A reference to a code defined by a terminology system.">coding</a><a name="o-PractitionerRole.code.coding"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.1-8, C*E.10-22</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>union(., ./translation)</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-anca" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.">id</a><a name="o-PractitionerRole.code.coding.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ancb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding.extension" title="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.">extension</a><a name="o-PractitionerRole.code.coding.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ancc" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding.system" title="The identification of the code system that defines the meaning of the symbol in the code.">system</a><a name="o-PractitionerRole.code.coding.system"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.3</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./codeSystem</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ancd" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding.version" title="The version of the code system which was used when choosing this code. Note that a well-maintained code system does not need the version reported, because the meaning of codes is consistent across versions. However this cannot consistently be assured, and when the meaning is not guaranteed to be consistent, the version SHOULD be exchanged.">version</a><a name="o-PractitionerRole.code.coding.version"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.7</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./codeSystemVersion</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ance" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding.code" title="A symbol in syntax defined by the system. The symbol may be a predefined code or an expression in a syntax defined by the coding system (e.g. post-coordination).">code</a><a name="o-PractitionerRole.code.coding.code"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.1</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./code</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ancf" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding.display" title="A representation of the meaning of the code in the system, following the rules of the system.">display</a><a name="o-PractitionerRole.code.coding.display"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.2 - but note this is not well followed</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CV.displayName</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ancg" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / coding / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.coding.userSelected" title="Indicates that this coding was chosen by a user directly - e.g. off a pick list of available items (codes or displays).">userSelected</a><a name="o-PractitionerRole.code.coding.userSelected"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Sometimes implied by being first</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>CD.codingRationale</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-and" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.code.text" title="A human language representation of the concept as seen/selected/uttered by the user who entered the data and/or which represents the intended meaning of the user.">text</a><a name="o-PractitionerRole.code.text"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>C*E.9. But note many systems use C*E.2 for this</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./originalText[mediaType/code="text/plain"]/data</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ao" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.specialty" title="Especialidades do profissional">specialty</a><a name="o-PractitionerRole.specialty"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PRA-5</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.player.HealthCareProvider[@classCode = 'PROV'].code</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./Specialty</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ap" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.location" title="Referência ao local de atuação do profissional">location</a><a name="o-PractitionerRole.location"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.performance.ActDefinitionOrEvent.ServiceDeliveryLocation[@classCode = 'SDLOC']</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>(ServD maps Practitioners and Organizations via another entity, so this concept is not available)&lt;br/&gt; However these are accessed via the Site.ServiceSite.ServiceSiteProvider record. (The Site has the location)</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.where[x]</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-aq" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.healthcareService" title="Referência à lista de serviços especializados deste profissional">healthcareService</a><a name="o-PractitionerRole.healthcareService"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>EDU-2 / AFF-3</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.player.QualifiedEntity[@classCode = 'QUAL'].code</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ar" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.telecom" title="Contatos para a função/local/serviço">telecom</a><a name="o-PractitionerRole.telecom"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.telecom</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-as" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime" title="Horários disponíveis">availableTime</a><a name="o-PractitionerRole.availableTime"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-asa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / availableTime / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime.id" title="Identificador único para referência cruzada">id</a><a name="o-PractitionerRole.availableTime.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-asb" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / availableTime / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime.extension" title="Conteúdo adicional definido por implementações">extension</a><a name="o-PractitionerRole.availableTime.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-asc" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / availableTime / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime.modifierExtension" title="Extensões que não podem ser ignoradas mesmo que não sejam reconhecidas">modifierExtension</a><a name="o-PractitionerRole.availableTime.modifierExtension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-asd" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / availableTime / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime.daysOfWeek" title="Dias da semana: seg| ter| qua| qui| sex| sab | dom">daysOfWeek</a><a name="o-PractitionerRole.availableTime.daysOfWeek"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ase" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / availableTime / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime.allDay" title="Sempre disponível? por exemplo: serviço 24 horas">allDay</a><a name="o-PractitionerRole.availableTime.allDay"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-asf" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / availableTime / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime.availableStartTime" title="Horário de abertura (ignorado se allDay = true)">availableStartTime</a><a name="o-PractitionerRole.availableTime.availableStartTime"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-asg" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / availableTime / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availableTime.availableEndTime" title="Horário de fechamento (ignorado se allDay = true)">availableEndTime</a><a name="o-PractitionerRole.availableTime.availableEndTime"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-at" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable" title="Não disponível durante este período">notAvailable</a><a name="o-PractitionerRole.notAvailable"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ata" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.id" title="ID exclusivo para referência entre elementos">id</a><a name="o-PractitionerRole.notAvailable.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-atb" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.extension" title="Conteúdo adicional definido por implementações">extension</a><a name="o-PractitionerRole.notAvailable.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-atc" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.modifierExtension" title="Extensões que não podem ser ignoradas mesmo que não sejam reconhecidas">modifierExtension</a><a name="o-PractitionerRole.notAvailable.modifierExtension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-atd" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.description" title="Motivo porquê o horário não está disponível">description</a><a name="o-PractitionerRole.notAvailable.description"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ate" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck101.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.during" title="Serviço indisponível a partir desta data">during</a><a name="o-PractitionerRole.notAvailable.during"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-atea" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / during / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.during.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.">id</a><a name="o-PractitionerRole.notAvailable.during.id"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ateb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1012.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / during / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.during.extension" title="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.">extension</a><a name="o-PractitionerRole.notAvailable.during.extension"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-atec" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / during / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.during.start" title="The start of the period. The boundary is inclusive.">start</a><a name="o-PractitionerRole.notAvailable.during.start"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>DR.1</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./low</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-ated" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1000.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / notAvailable / during / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.notAvailable.during.end" title="The end of the period. If the end of the period is missing, it means no end was known or planned at the time the instance was created. The start may be in the past, and the end date in the future, which means that period is expected/planned to end at that time.">end</a><a name="o-PractitionerRole.notAvailable.during.end"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>DR.2</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./high</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-au" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.availabilityExceptions" title="Descrição das exceções de disponibilidade">availabilityExceptions</a><a name="o-PractitionerRole.availabilityExceptions"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-av" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-practitioner-role-mangara-definitions.html#PractitionerRole.endpoint" title="Endpoints técnicos que fornecem acesso a serviços eletrônicos operados pela organização">endpoint</a><a name="o-PractitionerRole.endpoint"> </a></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/tabs.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.hsl.org.br">Hospital Sírio-Libanês</a>.  Package org.mangaradigital.fhir.mangara#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Dec 11, 2026 12:25+0000">2026-12-11</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -1,0 +1,79 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-Marcadores> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "Mangara-Marcadores"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem Mangara-Marcadores</b></p><a name=\"Mangara-Marcadores\"> </a><a name=\"hcMangara-Marcadores\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">APOST-TRIAGEM<a name=\"Mangara-Marcadores-APOST-TRIAGEM\"> </a></td><td>Triagem APOST respondida</td><td>O paciente respondeu à triagem do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-INICIAL<a name=\"Mangara-Marcadores-ESJ-INICIAL\"> </a></td><td>ESJ inicial respondida</td><td>O paciente respondeu ao questionário ESJ inicial.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-ACOLHIMENTO<a name=\"Mangara-Marcadores-ESJ-ACOLHIMENTO\"> </a></td><td>ESJ de acolhimento respondida</td><td>O paciente respondeu ao questionário ESJ de acolhimento.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-ACOMPANHAMENTO<a name=\"Mangara-Marcadores-ESJ-ACOMPANHAMENTO\"> </a></td><td>ESJ de acompanhamento respondida</td><td>O paciente respondeu a um questionário ESJ de acompanhamento.</td></tr><tr><td style=\"white-space:nowrap\">ESJ-ALTA<a name=\"Mangara-Marcadores-ESJ-ALTA\"> </a></td><td>ESJ de alta respondida</td><td>O paciente respondeu ao questionário ESJ de alta.</td></tr><tr><td style=\"white-space:nowrap\">CICLOS-TRIAGEM<a name=\"Mangara-Marcadores-CICLOS-TRIAGEM\"> </a></td><td>Triagem CICLOS respondida</td><td>O paciente respondeu à triagem do Acolhe Mais.</td></tr><tr><td style=\"white-space:nowrap\">AGSUS-MIGRAR<a name=\"Mangara-Marcadores-AGSUS-MIGRAR\"> </a></td><td>Elegível para migração ao atendimento AgSUS</td><td>O paciente é elegível para migrar ao atendimento da AgSUS.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "Mangara_Marcadores"] ;
+  fhir:CodeSystem.title [ fhir:value "Marcadores Mangará"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-11T12:25:28+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Hospital Sírio-Libanês"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Hospital Sírio-Libanês" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.hsl.org.br" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em `Flag.code`."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "7"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "APOST-TRIAGEM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Triagem APOST respondida" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente respondeu à triagem do APOST RAPS." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ESJ-INICIAL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ESJ inicial respondida" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente respondeu ao questionário ESJ inicial." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ESJ-ACOLHIMENTO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ESJ de acolhimento respondida" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente respondeu ao questionário ESJ de acolhimento." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ESJ-ACOMPANHAMENTO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ESJ de acompanhamento respondida" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente respondeu a um questionário ESJ de acompanhamento." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ESJ-ALTA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ESJ de alta respondida" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente respondeu ao questionário ESJ de alta." ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CICLOS-TRIAGEM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Triagem CICLOS respondida" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente respondeu à triagem do Acolhe Mais." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AGSUS-MIGRAR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Elegível para migração ao atendimento AgSUS" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "O paciente é elegível para migrar ao atendimento da AgSUS." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/CodeSystem/Mangara-Marcadores.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

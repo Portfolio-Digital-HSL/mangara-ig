@@ -1,0 +1,995 @@
+<!-- get modelType -->
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Atendimento Mangará - Mappings -  v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"9.3"}
+    h3,h4,h5,h6{--heading-prefix:"9.3"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold"></span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="sobre-o-guia.html">Sobre o Guia</a>
+  </li>
+  <li>
+    <a href="escopo-e-casos-de-uso.html">Escopo e Casos de Uso</a>
+  </li>
+  <li>
+    <a href="perfis.html">Perfis</a>
+  </li>
+  <li>
+    <a href="extensoes.html">Extensões</a>
+  </li>
+  <li>
+    <a href="exemplos.html">Exemplos</a>
+  </li>
+  <li>
+    <a href="conformidade-e-validacao.html">Conformidade e Validação</a>
+  </li>
+  <li>
+    <a href="versionamento-e-mudancas.html">Versionamento e Mudanças</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>Atendimento Mangará</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div style="counter-reset: section 5" class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">MangaraIG - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://mangaradigital.org/fhir/mangara/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li>
+    <a href="StructureDefinition-encounter-mangara.html">Content</a>
+  </li>
+
+
+
+  <li>
+    <a href="StructureDefinition-encounter-mangara-definitions.html">Detailed Descriptions</a>
+  </li>
+
+
+
+  
+    <li class="active">
+      <a href="#">Mappings</a>
+    </li>
+  
+
+
+
+
+
+
+  
+    
+      <li>
+        <a href="StructureDefinition-encounter-mangara-examples.html">Examples</a>
+      </li>
+    
+  
+
+
+
+
+  
+    <li>
+      <a href="StructureDefinition-encounter-mangara.profile.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureDefinition-encounter-mangara.profile.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureDefinition-encounter-mangara.profile.ttl.html">TTL</a>
+    </li>
+  
+
+
+</ul>
+
+
+<a name="root"> </a>
+<h2 id="root">Resource Profile: EncounterMangara - Mappings</h2>
+
+  <table class="colsd">
+    <tr>
+
+      <td colspan="2">
+        
+          Draft
+          
+            as of 2026-12-11
+          
+        
+      </td>
+
+    </tr>
+  </table>
+
+
+<p>Mappings for the encounter-mangara resource profile.</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <h3>Mappings to Structures in this Implementation Guide</h3>
+<p>No Mappings Found</p>
+<h3>Mappings to other Structures</h3>
+<p>No Mappings Found</p>
+<h3>Other Mappings</h3>
+<div><fieldset data-fhir-ht-col-toggles="true" style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctencounter-mangaraMo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-workflow"/> Workflow Pattern</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-v2"/> HL7 v2 Mapping</label></fieldset>
+<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="encounter-mangaraMo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element">Name</a></th><th scope="col" style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/workflow-module.html" title="Workflow Pattern">Workflow Pattern</a><a name="workflow"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a></th><th scope="col" style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" title="HL7 v2 Mapping">HL7 v2 Mapping</a><a name="v2"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="o-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <a href="StructureDefinition-encounter-mangara-definitions.html#Encounter" title="An interaction between a patient and healthcare provider(s) for the purpose of providing healthcare service(s) or assessing the health status of a patient.">Encounter</a><a name="o-Encounter"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Encounter[@moodCode='EVN']</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a0." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.id" title="Identificador lógico deste artefato">id</a><a name="o-Encounter.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a1." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.meta" title="Metadados sobre o recurso">meta</a><a name="o-Encounter.meta"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a2." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.implicitRules" title="Um conjunto de regras sob as quais este conteúdo foi criado">implicitRules</a><a name="o-Encounter.implicitRules"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a3." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.language" title="Idioma do recurso">language</a><a name="o-Encounter.language"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a4." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.text" title="Resumo do texto do recurso em linguagem natural">text</a><a name="o-Encounter.text"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Act.text?</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a5." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.contained" title="Recursos contidos no recurso">contained</a><a name="o-Encounter.contained"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>N/A</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a6." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.extension" title="Extensões adicionais que não fazem parte do modelo base">extension</a><a name="o-Encounter.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a7." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-Encounter.modifierExtension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a8." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.identifier" title="Identificadores externos para este recurso">identifier</a><a name="o-Encounter.identifier"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.identifier</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.id</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.identifier</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-19</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a9." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.status" title="Status atual do atendimento: planned | arrived | triaged | in-progress | onleave | finished | cancelled +">status</a><a name="o-Encounter.status"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.status</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.statusCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.status</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>No clear equivalent in HL7 v2; active/finished could be inferred from PV1-44, PV1-45, PV2-24; inactive could be inferred from PV2-16</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a10." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.statusHistory" title="Lista de status de atendimentos anteriores">statusHistory</a><a name="o-Encounter.statusHistory"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a10.a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / statusHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.statusHistory.id" title="Identificador único para referência cruzada">id</a><a name="o-Encounter.statusHistory.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a10.b" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / statusHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.statusHistory.extension" title="Extensões adicionais que não fazem parte do modelo de dados básico">extension</a><a name="o-Encounter.statusHistory.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a10.c" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / statusHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.statusHistory.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-Encounter.statusHistory.modifierExtension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a10.d" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / statusHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.statusHistory.status" title="Status de atendimentos anteriores: planned | arrived | triaged | in-progress | onleave | finished | cancelled +">status</a><a name="o-Encounter.statusHistory.status"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a10.e" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / statusHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.statusHistory.period" title="O tempo em que o episódio estava no status especificado">period</a><a name="o-Encounter.statusHistory.period"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a11." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.class" title="Classificação do atendimento com o paciente">class</a><a name="o-Encounter.class"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.inboundRelationship[typeCode=SUBJ].source[classCode=LIST].code</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.class</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-2</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a12." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.classHistory" title="Lista de classes de atendimentos anteriores">classHistory</a><a name="o-Encounter.classHistory"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a12.a" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / classHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.classHistory.id" title="Identificador único para referência cruzada">id</a><a name="o-Encounter.classHistory.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a12.b" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / classHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.classHistory.extension" title="Extensões adicionais que não fazem parte do modelo de dados básico">extension</a><a name="o-Encounter.classHistory.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a12.c" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / classHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.classHistory.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-Encounter.classHistory.modifierExtension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a12.d" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / classHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.classHistory.class" title="Classe dos atendimento anteriore">class</a><a name="o-Encounter.classHistory.class"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a12.e" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / classHistory / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.classHistory.period" title="Período do atendimento anteriore">period</a><a name="o-Encounter.classHistory.period"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a13." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.type" title="Tipo específico do atendimento">type</a><a name="o-Encounter.type"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.code</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.code</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.class</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-4 / PV1-18</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a14." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.serviceType" title="Tipo específico do serviço">serviceType</a><a name="o-Encounter.serviceType"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.code</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-10</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a15." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.priority" title="Prioridade do atendimento">priority</a><a name="o-Encounter.priority"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.priorityCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.grade</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV2-25</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a16." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.subject" title="Referência ao paciente ou grupo deste atendimento">subject</a><a name="o-Encounter.subject"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.subject</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.participation[typeCode=SBJ]/role[classCode=PAT]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.subject</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PID-3</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a17." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.episodeOfCare" title="Referência ao episódio de cuidado relacionado a este atendimento">episodeOfCare</a><a name="o-Encounter.episodeOfCare"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.context</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.context</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-54, PV1-53</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a18." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.basedOn" title="Referência ao ServiceRequest que iniciou este atendimento">basedOn</a><a name="o-Encounter.basedOn"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.basedOn</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.reason.ClinicalDocument</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a19." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.participant" title="Participantes no atendimento">participant</a><a name="o-Encounter.participant"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.performer</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.participation[typeCode=PFM]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>ROL</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a19.a" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / participant / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.participant.id" title="Identificador único para referência cruzada">id</a><a name="o-Encounter.participant.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a19.b" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / participant / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.participant.extension" title="Extensões adicionais que não fazem parte do modelo de dados básico">extension</a><a name="o-Encounter.participant.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a19.c" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / participant / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.participant.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-Encounter.participant.modifierExtension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a19.d" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / participant / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.participant.type" title="Função do participante no atendimento">type</a><a name="o-Encounter.participant.type"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.performer.function</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.functionCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>ROL-3 (or maybe PRT-4)</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a19.e" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / participant / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.participant.period" title="Período de atuação do participante">period</a><a name="o-Encounter.participant.period"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.time</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>ROL-5, ROL-6 (or maybe PRT-5)</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a19.f" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / participant / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.participant.individual" title="Referência à profissionais envolvidos no atendimento">individual</a><a name="o-Encounter.participant.individual"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.performer.actor</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.role</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.who</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>ROL-4</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a20." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.appointment" title="Referência ao agendamento desde atendimento">appointment</a><a name="o-Encounter.appointment"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.basedOn</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.outboundRelationship[typeCode=FLFS].target[classCode=ENC, moodCode=APT]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>SCH-1 / SCH-2</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a21." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.period" title="Hora de início e término do atendimento">period</a><a name="o-Encounter.period"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.occurrence[x]</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.effectiveTime (low &amp; high)</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.done[x]</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-44, PV1-45</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a21.a" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / period / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.period.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.">id</a><a name="o-Encounter.period.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a21.b" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck112.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: white; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / period / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.period.extension" title="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.">extension</a><a name="o-Encounter.period.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a21.c" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / period / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.period.start" title="The start of the period. The boundary is inclusive.">start</a><a name="o-Encounter.period.start"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./low</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>DR.1</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a21.d" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / period / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.period.end" title="The end of the period. If the end of the period is missing, it means no end was known or planned at the time the instance was created. The start may be in the past, and the end date in the future, which means that period is expected/planned to end at that time.">end</a><a name="o-Encounter.period.end"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>./high</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>DR.2</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a22." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.length" title="Duração do atendimento">length</a><a name="o-Encounter.length"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.occurrence[x]</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.lengthOfStayQuantity</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>(PV1-45 less PV1-44) iff ( (PV1-44 not empty) and (PV1-45 not empty) ); units in minutes</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a23." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.reasonCode" title="Queixa principal do atendimento">reasonCode</a><a name="o-Encounter.reasonCode"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.reasonCode</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.reasonCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.why[x]</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>EVN-4 / PV2-3 (note: PV2-3 is nominally constrained to inpatient admissions; HL7 v2 makes no vocabulary suggestions for PV2-3; would not expect PV2 segment or PV2-3 to be in use in all implementations )</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a24." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.reasonReference" title="Referência ao motivo do atendimento">reasonReference</a><a name="o-Encounter.reasonReference"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.reasonCode</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.reasonCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.why[x]</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>EVN-4 / PV2-3 (note: PV2-3 is nominally constrained to inpatient admissions; HL7 v2 makes no vocabulary suggestions for PV2-3; would not expect PV2 segment or PV2-3 to be in use in all implementations )</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a25." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.diagnosis" title="Lista de diagnósticos deste atendimento">diagnosis</a><a name="o-Encounter.diagnosis"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.outboundRelationship[typeCode=RSON]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a25.a" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / diagnosis / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.diagnosis.id" title="Identificador único para referência cruzada">id</a><a name="o-Encounter.diagnosis.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a25.b" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / diagnosis / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.diagnosis.extension" title="Extensões adicionais que não fazem parte do modelo de dados básico">extension</a><a name="o-Encounter.diagnosis.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a25.c" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / diagnosis / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.diagnosis.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-Encounter.diagnosis.modifierExtension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a25.d" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / diagnosis / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.diagnosis.condition" title="O diagnóstico ou procedimento relevante para este atendimento">condition</a><a name="o-Encounter.diagnosis.condition"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.reasonReference</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.outboundRelationship[typeCode=RSON].target</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.why[x]</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Resources that would commonly referenced at Encounter.indication would be Condition and/or Procedure. These most closely align with DG1/PRB and PR1 respectively.</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a25.e" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / diagnosis / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.diagnosis.use" title="Papel deste diagnóstico no atendimento (por exemplo, internação, faturamento, alta…)">use</a><a name="o-Encounter.diagnosis.use"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a25.f" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / diagnosis / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.diagnosis.rank" title="Classificação do diagnóstico">rank</a><a name="o-Encounter.diagnosis.rank"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.outboundRelationship[typeCode=RSON].priority</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a26." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.account" title="Referências as contas desde atendimento">account</a><a name="o-Encounter.account"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.pertains.A_Account</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization" title="Detalhes sobre a internação em um serviço de saúde">hospitalization</a><a name="o-Encounter.hospitalization"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.outboundRelationship[typeCode=COMP].target[classCode=ENC, moodCode=EVN]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.a" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.id" title="Identificador único para referência cruzada">id</a><a name="o-Encounter.hospitalization.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.b" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.extension" title="Extensões adicionais que não fazem parte do modelo de dados básico">extension</a><a name="o-Encounter.hospitalization.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.c" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-Encounter.hospitalization.modifierExtension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.d" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.preAdmissionIdentifier" title="Identificador de pré-internação">preAdmissionIdentifier</a><a name="o-Encounter.hospitalization.preAdmissionIdentifier"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.id</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-5</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.e" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.origin" title="Referência ao local/organização de onde o paciente veio antes da internação">origin</a><a name="o-Encounter.hospitalization.origin"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.participation[typeCode=ORG].role</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.f" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.admitSource" title="De onde o paciente foi admitido (encaminhamento médico, transferência)">admitSource</a><a name="o-Encounter.hospitalization.admitSource"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.admissionReferralSourceCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-14</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.g" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.reAdmission" title="O tipo de readmissão hospitalar  (se houver). Se o valor estiver ausente, a internação não será dentificada como uma reinternação">reAdmission</a><a name="o-Encounter.hospitalization.reAdmission"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-13</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.h" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.dietPreference" title="Preferências alimentares do paciente">dietPreference</a><a name="o-Encounter.hospitalization.dietPreference"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.outboundRelationship[typeCode=COMP].target[classCode=SBADM, moodCode=EVN, code="diet"]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-38</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.i" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.specialCourtesy" title="Cortesias especiais (VIP, membro do conselho)">specialCourtesy</a><a name="o-Encounter.hospitalization.specialCourtesy"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.specialCourtesiesCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-16</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.j" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.specialArrangement" title="Necessidades especiais: cadeira de rodas, tradutor, maca, etc">specialArrangement</a><a name="o-Encounter.hospitalization.specialArrangement"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.specialArrangementCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-15 / OBR-30 / OBR-43</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.k" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.destination" title="Referência ao local/organização de encaminhamento pós-alta">destination</a><a name="o-Encounter.hospitalization.destination"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.participation[typeCode=DST]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-37</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a27.l" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / hospitalization / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.hospitalization.dischargeDisposition" title="Categoria ou tipo de local após a alta">dischargeDisposition</a><a name="o-Encounter.hospitalization.dischargeDisposition"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.dischargeDispositionCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-36</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location" title="Lista de locais onde o paciente esteve">location</a><a name="o-Encounter.location"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.participation[typeCode=LOC]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28.a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / location / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location.id" title="Identificador único para referência cruzada">id</a><a name="o-Encounter.location.id"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>n/a</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28.b" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / location / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location.extension" title="Extensões adicionais que não fazem parte do modelo de dados básico">extension</a><a name="o-Encounter.location.extension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28.c" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / location / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location.modifierExtension" title="Extensões adicionais que não podem ser ignoradas, mesmo que não reconhecidas">modifierExtension</a><a name="o-Encounter.location.modifierExtension"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28.d" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / location / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location.location" title="Local onde o atendimento acontece">location</a><a name="o-Encounter.location.location"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.location</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.role</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>FiveWs.where[x]</div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PV1-3 / PV1-6 / PV1-11 / PV1-42 / PV1-43</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28.e" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / location / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location.status" title="O status do local: planned | active | reserved | completed">status</a><a name="o-Encounter.location.status"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.role.statusCode</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28.f" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / location / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location.physicalType" title="O tipo físico do local (geralmente o nível na hierarquia do local - quarto, enfermaria, etc.)">physicalType</a><a name="o-Encounter.location.physicalType"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a28.g" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / location / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.location.period" title="Período de tempo durante o qual o paciente esteve presente no local">period</a><a name="o-Encounter.location.period"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.time</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a29." class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.serviceProvider" title="A organização (instalação) responsável por este encontro">serviceProvider</a><a name="o-Encounter.serviceProvider"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.performer.actor</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.particiaption[typeCode=PFM].role</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>PL.6  &amp; PL.1</div></td></tr>
+<tr fhir="generated-heirarchy" id="o-a30." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Encounter / </span><a href="StructureDefinition-encounter-mangara-definitions.html#Encounter.partOf" title="Outro atendimento do qual este atendimento faz parte">partOf</a><a name="o-Encounter.partOf"> </a></td>
+<td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>Event.partOf</div></td>
+<td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div>.inboundRelationship[typeCode=COMP].source[classCode=COMP, moodCode=EVN]</div></td>
+<td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td>
+<td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
+<div></div></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/tabs.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.hsl.org.br">Hospital Sírio-Libanês</a>.  Package org.mangaradigital.fhir.mangara#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Dec 11, 2026 12:25+0000">2026-12-11</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

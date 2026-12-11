@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PractitionerRole xmlns="http://hl7.org/fhir">
+  <id value="vinculo-enfermeira-agenda-dsei"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Vínculo com agenda: enfermeira no DSEI, com local, horários, bloqueio e duração da consulta.</p></div>
+  </text>
+  <extension url="https://mangaradigital.org/fhir/mangara/StructureDefinition/duracao-consulta-mangara">
+    <valueQuantity>
+      <value value="30"/>
+      <unit value="min"/>
+      <system value="http://unitsofmeasure.org"/>
+      <code value="min"/>
+    </valueQuantity>
+  </extension>
+  <active value="true"/>
+  <period>
+    <start value="2026-06-01"/>
+  </period>
+  <practitioner>
+    <reference value="Practitioner/profissional-enfermeira-nome-social"/>
+    <display value="Bia Rocha"/>
+  </practitioner>
+  <organization>
+    <reference value="Organization/organizacao-dsei"/>
+    <display value="DSEI RIO VERDE"/>
+  </organization>
+  <code>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"/>
+      <code value="223505"/>
+      <display value="ENFERMEIRO"/>
+    </coding>
+    <text value="ENFERMEIRO"/>
+  </code>
+  <location>
+    <reference value="Location/local-dsei"/>
+    <display value="DSEI RIO VERDE"/>
+  </location>
+  <healthcareService>
+    <display value="Teleinterconsulta"/>
+  </healthcareService>
+  <availableTime>
+    <daysOfWeek value="mon"/>
+    <daysOfWeek value="wed"/>
+    <availableStartTime value="08:00:00"/>
+    <availableEndTime value="12:00:00"/>
+  </availableTime>
+  <availableTime>
+    <daysOfWeek value="fri"/>
+    <availableStartTime value="14:00:00"/>
+    <availableEndTime value="17:30:00"/>
+  </availableTime>
+  <notAvailable>
+    <description value="Feriado"/>
+    <during>
+      <start value="2026-12-25T00:00:00-03:00"/>
+      <end value="2026-12-25T23:59:59-03:00"/>
+    </during>
+  </notAvailable>
+</PractitionerRole>

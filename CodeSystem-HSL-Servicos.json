@@ -1,0 +1,142 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "HSL-Servicos",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem HSL-Servicos</b></p><a name=\"HSL-Servicos\"> </a><a name=\"hcHSL-Servicos\"> </a><p>This case-sensitive code system <code>https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">APOSTRI<a name=\"HSL-Servicos-APOSTRI\"> </a></td><td>Triagem APOST RAPS</td><td>Triagem inicial do programa APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">APOSTACO<a name=\"HSL-Servicos-APOSTACO\"> </a></td><td>Consulta de Acolhimento APOST RAPS</td><td>Acolhimento do programa APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">INDIBREV<a name=\"HSL-Servicos-INDIBREV\"> </a></td><td>Consulta Individual TO APOST Raps</td><td>Consulta individual de terapia ocupacional no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">INDIPSICO<a name=\"HSL-Servicos-INDIPSICO\"> </a></td><td>Consulta Individual Psicologia APOST RAPS</td><td>Consulta individual de psicologia no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">ATENDSS<a name=\"HSL-Servicos-ATENDSS\"> </a></td><td>Atendimento de serviço social APOST Raps</td><td>Consulta individual de serviço social no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">MFC<a name=\"HSL-Servicos-MFC\"> </a></td><td>Consulta de Medicina de Família e Comunidade</td><td>Consulta de medicina de família e comunidade no APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">PSIQUI<a name=\"HSL-Servicos-PSIQUI\"> </a></td><td>Consulta de Psiquiatria APOST Raps</td><td>Consulta psiquiátrica.</td></tr><tr><td style=\"white-space:nowrap\">ENCERRAMENTO<a name=\"HSL-Servicos-ENCERRAMENTO\"> </a></td><td>Consulta de Encerramento Apost Raps</td><td>Último atendimento do roteiro APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">PSICOEDU<a name=\"HSL-Servicos-PSICOEDU\"> </a></td><td>Grupo de Vínculo APOST Raps</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">GRRUTERAP<a name=\"HSL-Servicos-GRRUTERAP\"> </a></td><td>Grupo Terapêutico APOST Raps</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">GRUFAM<a name=\"HSL-Servicos-GRUFAM\"> </a></td><td>Grupo Familiar</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">GRUMOTIV<a name=\"HSL-Servicos-GRUMOTIV\"> </a></td><td>Grupo Motivacional</td><td>Grupo de vínculo (atendimento coletivo) do APOST RAPS.</td></tr><tr><td style=\"white-space:nowrap\">TELCONSRAPS<a name=\"HSL-Servicos-TELCONSRAPS\"> </a></td><td>Teleconsultoria APOST RAPS</td><td>Teleconsultoria do APOST RAPS, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICRAPS<a name=\"HSL-Servicos-TELEICRAPS\"> </a></td><td>Teleinterconsulta APOST Raps</td><td>Teleinterconsulta do APOST RAPS, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">CICLOSACO<a name=\"HSL-Servicos-CICLOSACO\"> </a></td><td>Consulta de Acolhimento Acolhe Mais</td><td>Acolhimento e triagem do Acolhe Mais.</td></tr><tr><td style=\"white-space:nowrap\">INDCICLOS<a name=\"HSL-Servicos-INDCICLOS\"> </a></td><td>Consulta Individual Acolhe Mais</td><td>Consulta individual do Acolhe Mais.</td></tr><tr><td style=\"white-space:nowrap\">TELECONSACOLHE<a name=\"HSL-Servicos-TELECONSACOLHE\"> </a></td><td>Teleconsultoria Acolhe Mais</td><td>Teleconsultoria do Acolhe Mais, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICACOLHE<a name=\"HSL-Servicos-TELEICACOLHE\"> </a></td><td>Teleinterconsulta Acolhe Mais</td><td>Teleinterconsulta do Acolhe Mais, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELECONSTELENORDESTE<a name=\"HSL-Servicos-TELECONSTELENORDESTE\"> </a></td><td>Teleconsultoria Telenordeste</td><td>Teleconsultoria do Telenordeste, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICTELENORDESTE<a name=\"HSL-Servicos-TELEICTELENORDESTE\"> </a></td><td>Teleinterconsulta Telenordeste</td><td>Teleinterconsulta do Telenordeste, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELECONSCED<a name=\"HSL-Servicos-TELECONSCED\"> </a></td><td>Teleconsultoria CED</td><td>Teleconsultoria do CED, sem o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">TELEICCED<a name=\"HSL-Servicos-TELEICCED\"> </a></td><td>Teleinterconsulta CED</td><td>Teleinterconsulta do CED, com o paciente na chamada.</td></tr><tr><td style=\"white-space:nowrap\">NAVEGACAO<a name=\"HSL-Servicos-NAVEGACAO\"> </a></td><td>Navegação de Cuidado</td><td>Navegação do cuidado do paciente.</td></tr></table></div>"
+  },
+  "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos",
+  "version" : "0.1.0",
+  "name" : "HSL_Servicos",
+  "title" : "Serviços Mangará",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-11T12:25:28+00:00",
+  "publisher" : "Hospital Sírio-Libanês",
+  "contact" : [{
+    "name" : "Hospital Sírio-Libanês",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.hsl.org.br"
+    }]
+  }],
+  "description" : "Serviços oferecidos no Mangará Digital: atendimentos e grupos do APOST RAPS e do Acolhe Mais, telessaúde e navegação do cuidado. Usado em `HealthcareService.type` e copiado para o `serviceType` de Schedule, Slot e Appointment.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 23,
+  "concept" : [{
+    "code" : "APOSTRI",
+    "display" : "Triagem APOST RAPS",
+    "definition" : "Triagem inicial do programa APOST RAPS."
+  },
+  {
+    "code" : "APOSTACO",
+    "display" : "Consulta de Acolhimento APOST RAPS",
+    "definition" : "Acolhimento do programa APOST RAPS."
+  },
+  {
+    "code" : "INDIBREV",
+    "display" : "Consulta Individual TO APOST Raps",
+    "definition" : "Consulta individual de terapia ocupacional no APOST RAPS."
+  },
+  {
+    "code" : "INDIPSICO",
+    "display" : "Consulta Individual Psicologia APOST RAPS",
+    "definition" : "Consulta individual de psicologia no APOST RAPS."
+  },
+  {
+    "code" : "ATENDSS",
+    "display" : "Atendimento de serviço social APOST Raps",
+    "definition" : "Consulta individual de serviço social no APOST RAPS."
+  },
+  {
+    "code" : "MFC",
+    "display" : "Consulta de Medicina de Família e Comunidade",
+    "definition" : "Consulta de medicina de família e comunidade no APOST RAPS."
+  },
+  {
+    "code" : "PSIQUI",
+    "display" : "Consulta de Psiquiatria APOST Raps",
+    "definition" : "Consulta psiquiátrica."
+  },
+  {
+    "code" : "ENCERRAMENTO",
+    "display" : "Consulta de Encerramento Apost Raps",
+    "definition" : "Último atendimento do roteiro APOST RAPS."
+  },
+  {
+    "code" : "PSICOEDU",
+    "display" : "Grupo de Vínculo APOST Raps",
+    "definition" : "Grupo de vínculo (atendimento coletivo) do APOST RAPS."
+  },
+  {
+    "code" : "GRRUTERAP",
+    "display" : "Grupo Terapêutico APOST Raps",
+    "definition" : "Grupo de vínculo (atendimento coletivo) do APOST RAPS."
+  },
+  {
+    "code" : "GRUFAM",
+    "display" : "Grupo Familiar",
+    "definition" : "Grupo de vínculo (atendimento coletivo) do APOST RAPS."
+  },
+  {
+    "code" : "GRUMOTIV",
+    "display" : "Grupo Motivacional",
+    "definition" : "Grupo de vínculo (atendimento coletivo) do APOST RAPS."
+  },
+  {
+    "code" : "TELCONSRAPS",
+    "display" : "Teleconsultoria APOST RAPS",
+    "definition" : "Teleconsultoria do APOST RAPS, sem o paciente na chamada."
+  },
+  {
+    "code" : "TELEICRAPS",
+    "display" : "Teleinterconsulta APOST Raps",
+    "definition" : "Teleinterconsulta do APOST RAPS, com o paciente na chamada."
+  },
+  {
+    "code" : "CICLOSACO",
+    "display" : "Consulta de Acolhimento Acolhe Mais",
+    "definition" : "Acolhimento e triagem do Acolhe Mais."
+  },
+  {
+    "code" : "INDCICLOS",
+    "display" : "Consulta Individual Acolhe Mais",
+    "definition" : "Consulta individual do Acolhe Mais."
+  },
+  {
+    "code" : "TELECONSACOLHE",
+    "display" : "Teleconsultoria Acolhe Mais",
+    "definition" : "Teleconsultoria do Acolhe Mais, sem o paciente na chamada."
+  },
+  {
+    "code" : "TELEICACOLHE",
+    "display" : "Teleinterconsulta Acolhe Mais",
+    "definition" : "Teleinterconsulta do Acolhe Mais, com o paciente na chamada."
+  },
+  {
+    "code" : "TELECONSTELENORDESTE",
+    "display" : "Teleconsultoria Telenordeste",
+    "definition" : "Teleconsultoria do Telenordeste, sem o paciente na chamada."
+  },
+  {
+    "code" : "TELEICTELENORDESTE",
+    "display" : "Teleinterconsulta Telenordeste",
+    "definition" : "Teleinterconsulta do Telenordeste, com o paciente na chamada."
+  },
+  {
+    "code" : "TELECONSCED",
+    "display" : "Teleconsultoria CED",
+    "definition" : "Teleconsultoria do CED, sem o paciente na chamada."
+  },
+  {
+    "code" : "TELEICCED",
+    "display" : "Teleinterconsulta CED",
+    "definition" : "Teleinterconsulta do CED, com o paciente na chamada."
+  },
+  {
+    "code" : "NAVEGACAO",
+    "display" : "Navegação de Cuidado",
+    "definition" : "Navegação do cuidado do paciente."
+  }]
+}

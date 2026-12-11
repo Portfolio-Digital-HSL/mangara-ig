@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Schedule xmlns="http://hl7.org/fhir">
+  <id value="agenda-profissional"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Agenda de teleinterconsulta do profissional Carlos Eduardo Pereira Lima, de 01/12/2026 a 15/12/2026.</p></div>
+  </text>
+  <active value="true"/>
+  <serviceCategory>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="07"/>
+      <display value="Ambulatorial Especializada"/>
+    </coding>
+  </serviceCategory>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="TELEICRAPS"/>
+      <display value="Teleinterconsulta APOST Raps"/>
+    </coding>
+  </serviceType>
+  <actor>
+    <reference value="HealthcareService/servico-teleinterconsulta"/>
+    <display value="Teleinterconsulta APOST RAPS"/>
+  </actor>
+  <actor>
+    <reference value="Practitioner/profissional-medico"/>
+  </actor>
+  <actor>
+    <reference value="PractitionerRole/vinculo-medico-ubs"/>
+  </actor>
+  <planningHorizon>
+    <start value="2026-12-01T07:00:00-03:00"/>
+    <end value="2026-12-15T20:00:00-03:00"/>
+  </planningHorizon>
+</Schedule>

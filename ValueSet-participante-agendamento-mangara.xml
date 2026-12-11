@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="participante-agendamento-mangara"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet participante-agendamento-mangara</b></p><a name="participante-agendamento-mangara"> </a><a name="hcparticipante-agendamento-mangara"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include these codes as defined in <a href="https://terminologia.saude.gov.br/fhir/v1.1.0/CodeSystem-BRTipoParticipante.html"><code>https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td>PCT</td><td>Paciente</td></tr></table></li><li>Import all the codes that are contained in <a href="https://terminologia.saude.gov.br/fhir/v1.1.0/ValueSet-BRResponsabilidadeParticipante.html">BR Responsabilidade Participante</a></li><li>Include all codes defined in <a href="CodeSystem-tipo-participante.html"><code>https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://mangaradigital.org/fhir/mangara/ValueSet/participante-agendamento-mangara"/>
+  <version value="0.1.0"/>
+  <name value="ParticipanteAgendamentoMangaraVS"/>
+  <title value="Papel do Participante do Agendamento Mangará"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-11T12:25:28+00:00"/>
+  <publisher value="Hospital Sírio-Libanês"/>
+  <contact>
+    <name value="Hospital Sírio-Libanês"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.hsl.org.br"/>
+    </telecom>
+  </contact>
+  <description value="Papel do participante no agendamento: `PCT` (paciente) do `BRTipoParticipante`, os papéis de profissional do `BRResponsabilidadeParticipante` e os do CodeSystem Tipo de Participante Mangará."/>
+  <compose>
+    <include>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoParticipante"/>
+      <concept>
+        <code value="PCT"/>
+        <display value="Paciente"/>
+      </concept>
+    </include>
+    <include>
+      <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRResponsabilidadeParticipante"/>
+    </include>
+    <include>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante"/>
+    </include>
+  </compose>
+</ValueSet>
