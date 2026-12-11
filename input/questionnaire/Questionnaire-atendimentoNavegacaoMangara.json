@@ -747,7 +747,7 @@
             },
             {
               "url": "http://hl7.org/fhir/StructureDefinition/designNote",
-              "valueMarkdown": "→ Task.statusReason.coding (mesmo CS MotivoInsucessoContato usado em Communication.statusReason; A CRIAR no OCL). Se 'outro', descrever em resumoEncerramento."
+              "valueMarkdown": "→ Task.statusReason.coding (mesmo CS  HL7 communication-not-done-reason). Se 'outro', descrever em resumoEncerramento."
             }
           ],
           "answerValueSet": "http://hl7.org/fhir/ValueSet/communication-not-done-reason"
