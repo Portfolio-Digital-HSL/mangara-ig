@@ -750,7 +750,7 @@
               "valueMarkdown": "→ Task.statusReason.coding (mesmo CS MotivoInsucessoContato usado em Communication.statusReason; A CRIAR no OCL). Se 'outro', descrever em resumoEncerramento."
             }
           ],
-          "answerValueSet": "https://mangara.hsl.org.br/fhir/ValueSet/MotivoInsucessoContato"
+          "answerValueSet": "http://hl7.org/fhir/ValueSet/communication-not-done-reason"
         },
         {
           "linkId": "resumoEncerramento",
