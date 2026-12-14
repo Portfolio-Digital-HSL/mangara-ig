@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Schedule xmlns="http://hl7.org/fhir">
+  <id value="agenda-colposcopia"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Agenda de colposcopia na UBSI Aldeia Boa Esperança, de 01/12/2026 a 31/12/2026.</p></div>
+  </text>
+  <active value="true"/>
+  <actor>
+    <reference value="HealthcareService/servico-colposcopia"/>
+    <display value="Colposcopia"/>
+  </actor>
+  <actor>
+    <reference value="Location/local-ubsi"/>
+    <display value="UBSI ALDEIA BOA ESPERANCA"/>
+  </actor>
+  <planningHorizon>
+    <start value="2026-12-01T08:00:00-03:00"/>
+    <end value="2026-12-31T23:59:59-03:00"/>
+  </planningHorizon>
+  <comment value="Agenda de colposcopia da UBSI Aldeia Boa Esperança"/>
+</Schedule>

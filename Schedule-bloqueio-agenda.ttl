@@ -1,0 +1,45 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Schedule/bloqueio-agenda> a fhir:Schedule ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "bloqueio-agenda"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/schedule-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Bloqueio da agenda do profissional Carlos Eduardo Pereira Lima de 22/12/2026 a 02/01/2027.</p></div>"
+  ] ;
+  fhir:Schedule.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Schedule.actor [
+     fhir:index 0 ;
+     fhir:link <https://mangaradigital.org/fhir/mangara/Practitioner/profissional-medico> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/profissional-medico" ] ;
+     fhir:Reference.display [ fhir:value "Carlos Eduardo Pereira Lima" ]
+  ], [
+     fhir:index 1 ;
+     fhir:link <https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-medico-ubs> ;
+     fhir:Reference.reference [ fhir:value "PractitionerRole/vinculo-medico-ubs" ]
+  ] ;
+  fhir:Schedule.planningHorizon [
+     fhir:Period.start [ fhir:value "2026-12-22T00:00:00-03:00"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2027-01-02T23:59:59-03:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Schedule.comment [ fhir:value "Bloqueio de Agenda"] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Schedule/bloqueio-agenda.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,71 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Flag/marcador-nps-expirada> a fhir:Flag ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "marcador-nps-expirada"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Pesquisa NPS do Telenordeste encerrada por prazo, sem resposta.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://mangara.hsl.org.br/fhir/StructureDefinition/nps-flag-auto-expired" ] ;
+     fhir:Extension.valueBoolean [ fhir:value "true"^^xsd:boolean ]
+  ] ;
+  fhir:Flag.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador" ] ;
+     fhir:Identifier.value [ fhir:value "NPS" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.system [ fhir:value "https://mangara.hsl.org.br/fhir/sid/nps-token" ] ;
+     fhir:Identifier.value [ fhir:value "3f2b8c1e-0d4a-4e6b-9a71-5c2e8f0b1d93" ]
+  ] ;
+  fhir:Flag.status [ fhir:value "inactive"] ;
+  fhir:Flag.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos" ] ;
+       fhir:Coding.code [ fhir:value "TELENORDESTE" ] ;
+       fhir:Coding.display [ fhir:value "Telenordeste" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Telenordeste" ]
+  ] ;
+  fhir:Flag.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador" ] ;
+       fhir:Coding.code [ fhir:value "NPS" ] ;
+       fhir:Coding.display [ fhir:value "Pesquisa NPS" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Pesquisa NPS" ]
+  ] ;
+  fhir:Flag.subject [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-somente-cns> ;
+     fhir:Reference.reference [ fhir:value "Patient/paciente-somente-cns" ]
+  ] ;
+  fhir:Flag.period [
+     fhir:Period.start [ fhir:value "2026-09-25T12:09:22Z"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2026-10-02T12:09:22Z"^^xsd:dateTime ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Flag/marcador-nps-expirada.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

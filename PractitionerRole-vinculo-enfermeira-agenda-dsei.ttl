@@ -1,0 +1,101 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-enfermeira-agenda-dsei> a fhir:PractitionerRole ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "vinculo-enfermeira-agenda-dsei"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo com agenda: enfermeira no DSEI, com local, horários, bloqueio e duração da consulta.</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/duracao-consulta-mangara" ] ;
+     fhir:Extension.valueQuantity [
+       fhir:Quantity.value [ fhir:value "30"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "min" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "min" ]
+     ]
+  ] ;
+  fhir:PractitionerRole.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:PractitionerRole.period [
+     fhir:Period.start [ fhir:value "2026-06-01"^^xsd:date ]
+  ] ;
+  fhir:PractitionerRole.practitioner [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Practitioner/profissional-enfermeira-nome-social> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/profissional-enfermeira-nome-social" ] ;
+     fhir:Reference.display [ fhir:value "Bia Rocha" ]
+  ] ;
+  fhir:PractitionerRole.organization [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-dsei> ;
+     fhir:Reference.reference [ fhir:value "Organization/organizacao-dsei" ] ;
+     fhir:Reference.display [ fhir:value "DSEI RIO VERDE" ]
+  ] ;
+  fhir:PractitionerRole.code [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO" ] ;
+       fhir:Coding.code [ fhir:value "223505" ] ;
+       fhir:Coding.display [ fhir:value "ENFERMEIRO" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "ENFERMEIRO" ]
+  ] ;
+  fhir:PractitionerRole.location [
+     fhir:index 0 ;
+     fhir:link <https://mangaradigital.org/fhir/mangara/Location/local-dsei> ;
+     fhir:Reference.reference [ fhir:value "Location/local-dsei" ] ;
+     fhir:Reference.display [ fhir:value "DSEI RIO VERDE" ]
+  ] ;
+  fhir:PractitionerRole.healthcareService [
+     fhir:index 0 ;
+     fhir:Reference.display [ fhir:value "Teleinterconsulta" ]
+  ] ;
+  fhir:PractitionerRole.availableTime [
+     fhir:index 0 ;
+     fhir:PractitionerRole.availableTime.daysOfWeek [
+       fhir:value "mon" ;
+       fhir:index 0
+     ], [
+       fhir:value "wed" ;
+       fhir:index 1
+     ] ;
+     fhir:PractitionerRole.availableTime.availableStartTime [ fhir:value "08:00:00"^^xsd:time ] ;
+     fhir:PractitionerRole.availableTime.availableEndTime [ fhir:value "12:00:00"^^xsd:time ]
+  ], [
+     fhir:index 1 ;
+     fhir:PractitionerRole.availableTime.daysOfWeek [
+       fhir:value "fri" ;
+       fhir:index 0
+     ] ;
+     fhir:PractitionerRole.availableTime.availableStartTime [ fhir:value "14:00:00"^^xsd:time ] ;
+     fhir:PractitionerRole.availableTime.availableEndTime [ fhir:value "17:30:00"^^xsd:time ]
+  ] ;
+  fhir:PractitionerRole.notAvailable [
+     fhir:index 0 ;
+     fhir:PractitionerRole.notAvailable.description [ fhir:value "Feriado" ] ;
+     fhir:PractitionerRole.notAvailable.during [
+       fhir:Period.start [ fhir:value "2026-12-25T00:00:00-03:00"^^xsd:dateTime ] ;
+       fhir:Period.end [ fhir:value "2026-12-25T23:59:59-03:00"^^xsd:dateTime ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/PractitionerRole/vinculo-enfermeira-agenda-dsei.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

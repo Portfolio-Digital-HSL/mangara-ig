@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="atendimento-grupo-sessao"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Sessão de grupo terapêutico por teleconsulta. O atendimento aponta para o grupo de participantes; cada participante tem o seu atendimento, ligado a este por partOf.</p></div>
+  </text>
+  <status value="finished"/>
+  <class>
+    <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+    <code value="05"/>
+    <display value="Atenção Psicossocial"/>
+  </class>
+  <type>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude"/>
+      <code value="Teleconsulta"/>
+      <display value="Teleconsulta"/>
+    </coding>
+  </type>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="GRRUTERAP"/>
+      <display value="Grupo Terapêutico APOST Raps"/>
+    </coding>
+  </serviceType>
+  <priority>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento"/>
+      <code value="03"/>
+      <display value="Consulta agendada"/>
+    </coding>
+  </priority>
+  <subject>
+    <reference value="Group/grupo-terapeutico"/>
+    <display value="Grupo terapêutico de quarta-feira"/>
+  </subject>
+  <participant>
+    <type>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante"/>
+        <code value="atendimento"/>
+        <display value="Profissional responsável pelo atendimento clínico Contato Assistencial"/>
+      </coding>
+    </type>
+    <individual>
+      <identifier>
+        <system value="https://saude.gov.br/fhir/sid/cns"/>
+        <value value="700000000000404"/>
+      </identifier>
+      <display value="MARINA COSTA VIEIRA"/>
+    </individual>
+  </participant>
+  <period>
+    <start value="2026-10-21T14:00:00-03:00"/>
+    <end value="2026-10-21T15:30:00-03:00"/>
+  </period>
+  <hospitalization>
+    <admitSource>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia"/>
+        <code value="09"/>
+        <display value="Demanda espontânea"/>
+      </coding>
+    </admitSource>
+    <dischargeDisposition>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRMotivoDesfecho"/>
+        <code value="08"/>
+        <display value="Retorno"/>
+      </coding>
+    </dischargeDisposition>
+  </hospitalization>
+  <serviceProvider>
+    <reference value="Organization/organizacao-ubs"/>
+    <display value="UBS CENTRO"/>
+  </serviceProvider>
+</Encounter>

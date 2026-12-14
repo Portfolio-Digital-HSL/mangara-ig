@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PractitionerRole xmlns="http://hl7.org/fhir">
+  <id value="vinculo-medico-ubs"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Vínculo ativo do médico com a unidade básica, com os serviços de teleconsultoria e teleinterconsulta.</p></div>
+  </text>
+  <active value="true"/>
+  <period>
+    <start value="2026-03-02"/>
+  </period>
+  <practitioner>
+    <reference value="Practitioner/profissional-medico"/>
+    <display value="Carlos Eduardo Pereira Lima"/>
+  </practitioner>
+  <organization>
+    <reference value="Organization/organizacao-ubs"/>
+    <display value="UBS CENTRO"/>
+  </organization>
+  <code>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"/>
+      <code value="225142"/>
+      <display value="MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA"/>
+    </coding>
+    <text value="MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA"/>
+  </code>
+  <healthcareService>
+    <display value="Teleconsultoria"/>
+  </healthcareService>
+  <healthcareService>
+    <display value="Teleinterconsulta"/>
+  </healthcareService>
+</PractitionerRole>

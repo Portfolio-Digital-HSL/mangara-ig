@@ -1,0 +1,39 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Group/grupo-terapeutico> a fhir:Group ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "grupo-terapeutico"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Grupo terapêutico de quarta-feira, com dois participantes.</p></div>"
+  ] ;
+  fhir:Group.type [ fhir:value "person"] ;
+  fhir:Group.actual [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Group.name [ fhir:value "Grupo terapêutico de quarta-feira"] ;
+  fhir:Group.quantity [ fhir:value "2"^^xsd:nonNegativeInteger] ;
+  fhir:Group.member [
+     fhir:index 0 ;
+     fhir:Group.member.entity [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-somente-cns> ;
+       fhir:Reference.reference [ fhir:value "Patient/paciente-somente-cns" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Group.member.entity [
+       fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-cpf-cns> ;
+       fhir:Reference.reference [ fhir:value "Patient/paciente-cpf-cns" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Group/grupo-terapeutico.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

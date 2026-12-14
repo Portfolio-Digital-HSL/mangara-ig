@@ -1,0 +1,110 @@
+# org.mangaradigital.fhir.mangara#0.1.0: null(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Extensoes](en/extensoes.md)
+* [Perfis](en/perfis.md)
+* [Sobre O Guia](en/sobre-o-guia.md)
+* [Exemplos](en/exemplos.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Escopo E Casos De Uso](en/escopo-e-casos-de-uso.md)
+* [Versionamento E Mudancas](en/versionamento-e-mudancas.md)
+* [Conformidade E Validacao](en/conformidade-e-validacao.md)
+
+## Resources
+
+### CodeSystems
+
+* [Serviços Mangará](en/CodeSystem-HSL-Servicos.md)
+* [Marcadores Mangará](en/CodeSystem-Mangara-Marcadores.md)
+* [Projetos Mangará](en/CodeSystem-Mangara-Projetos.md)
+* [Tipos de Marcador Mangará](en/CodeSystem-Mangara-TipoMarcador.md)
+* [Conduta da Teleinterconsulta](en/CodeSystem-conduta-teleinterconsulta.md)
+* [Motivo do Cancelamento do Agendamento](en/CodeSystem-motivo-cancelamento-agendamento.md)
+* [Tipo de Participante Mangará](en/CodeSystem-tipo-participante.md)
+
+### ValueSets
+
+* [Conduta do Atendimento Mangará](en/ValueSet-conduta-atendimento-mangara.md)
+* [Marcadores Mangará](en/ValueSet-marcadores-mangara.md)
+* [Motivo do Cancelamento do Agendamento](en/ValueSet-motivo-cancelamento-agendamento.md)
+* [Papel do Participante do Agendamento Mangará](en/ValueSet-participante-agendamento-mangara.md)
+* [Papel do Participante do Atendimento Mangará](en/ValueSet-participante-atendimento-mangara.md)
+* [Projetos Mangará](en/ValueSet-projetos-mangara.md)
+* [Serviço do Atendimento Mangará](en/ValueSet-servico-atendimento-mangara.md)
+* [Serviços Mangará](en/ValueSet-servicos-mangara.md)
+* [Subtipo de Estabelecimento Mangará](en/ValueSet-subtipo-estabelecimento-mangara.md)
+* [Modalidade do Atendimento Mangará](en/ValueSet-tipo-atendimento-mangara.md)
+
+### Resource Profiles
+
+* [Agendamento Mangará](en/StructureDefinition-appointment-mangara.md)
+* [Atendimento Mangará](en/StructureDefinition-encounter-mangara.md)
+* [Marcador Mangará](en/StructureDefinition-flag-mangara.md)
+* [Serviço de Saúde Mangará](en/StructureDefinition-healthcareservice-mangara.md)
+* [Local Mangará](en/StructureDefinition-location-mangara.md)
+* [Organização Mangará](en/StructureDefinition-organization-mangara.md)
+* [Paciente Mangará](en/StructureDefinition-patient-mangara.md)
+* [Profissional Mangará](en/StructureDefinition-practitioner-mangara.md)
+* [Vínculo do Profissional Mangará](en/StructureDefinition-practitioner-role-mangara.md)
+* [Agenda Mangará](en/StructureDefinition-schedule-mangara.md)
+* [Horário de Agenda Mangará](en/StructureDefinition-slot-mangara.md)
+
+### Extensions
+
+* [Organização do autor do marcador](en/StructureDefinition-FlagAuthorOrganization.md)
+* [Duração da consulta Mangará](en/StructureDefinition-duracao-consulta-mangara.md)
+* [Pesquisa NPS expirada automaticamente](en/StructureDefinition-nps-flag-auto-expired.md)
+
+### ImplementationGuides
+
+* [MangaraIG](en/ImplementationGuide-org.mangaradigital.fhir.mangara.md)
+
+### Examples
+
+* [agendamento-cancelado (Appointment)](en/Appointment-agendamento-cancelado.md)
+* [agendamento-grupo-terapeutico (Appointment)](en/Appointment-agendamento-grupo-terapeutico.md)
+* [agendamento-teleinterconsulta (Appointment)](en/Appointment-agendamento-teleinterconsulta.md)
+* [atendimento-grupo-participante (Encounter)](en/Encounter-atendimento-grupo-participante.md)
+* [atendimento-grupo-sessao (Encounter)](en/Encounter-atendimento-grupo-sessao.md)
+* [atendimento-teleinterconsulta (Encounter)](en/Encounter-atendimento-teleinterconsulta.md)
+* [marcador-grupo-terapeutico (Flag)](en/Flag-marcador-grupo-terapeutico.md)
+* [marcador-nps-expirada (Flag)](en/Flag-marcador-nps-expirada.md)
+* [marcador-triagem-apost (Flag)](en/Flag-marcador-triagem-apost.md)
+* [Grupo terapêutico de quarta-feira (Group)](en/Group-grupo-terapeutico.md)
+* [Colposcopia (HealthcareService)](en/HealthcareService-servico-colposcopia.md)
+* [Grupo Terapêutico - Terça (HealthcareService)](en/HealthcareService-servico-grupo-terapeutico.md)
+* [Teleinterconsulta APOST RAPS (HealthcareService)](en/HealthcareService-servico-teleinterconsulta.md)
+* [DSEI RIO VERDE (Location)](en/Location-local-dsei.md)
+* [POLO BASE SAO JERONIMO (Location)](en/Location-local-polo-base.md)
+* [UBS CENTRO (Location)](en/Location-local-ubs.md)
+* [UBSI ALDEIA BOA ESPERANCA (Location)](en/Location-local-ubsi.md)
+* [DSEI RIO VERDE (Organization)](en/Organization-organizacao-dsei.md)
+* [POLO BASE SAO JERONIMO (Organization)](en/Organization-organizacao-polo-base.md)
+* [UBS CENTRO (Organization)](en/Organization-organizacao-ubs.md)
+* [UBSI ALDEIA BOA ESPERANCA (Organization)](en/Organization-organizacao-ubsi.md)
+* [paciente-cpf-cns (Patient)](en/Patient-paciente-cpf-cns.md)
+* [paciente-crianca-contatos (Patient)](en/Patient-paciente-crianca-contatos.md)
+* [paciente-desativado-duplicidade (Patient)](en/Patient-paciente-desativado-duplicidade.md)
+* [paciente-estrangeiro (Patient)](en/Patient-paciente-estrangeiro.md)
+* [paciente-indigena-aldeia (Patient)](en/Patient-paciente-indigena-aldeia.md)
+* [paciente-portal-nome-social (Patient)](en/Patient-paciente-portal-nome-social.md)
+* [paciente-somente-cns (Patient)](en/Patient-paciente-somente-cns.md)
+* [profissional-enfermeira-nome-social (Practitioner)](en/Practitioner-profissional-enfermeira-nome-social.md)
+* [profissional-gestor-inativo (Practitioner)](en/Practitioner-profissional-gestor-inativo.md)
+* [profissional-medico (Practitioner)](en/Practitioner-profissional-medico.md)
+* [vinculo-enfermeira-agenda-dsei (PractitionerRole)](en/PractitionerRole-vinculo-enfermeira-agenda-dsei.md)
+* [vinculo-gestor-encerrado (PractitionerRole)](en/PractitionerRole-vinculo-gestor-encerrado.md)
+* [vinculo-medico-ubs (PractitionerRole)](en/PractitionerRole-vinculo-medico-ubs.md)
+* [responsavel-legal-mae (RelatedPerson)](en/RelatedPerson-responsavel-legal-mae.md)
+* [responsavel-legal-pai (RelatedPerson)](en/RelatedPerson-responsavel-legal-pai.md)
+* [agenda-colposcopia (Schedule)](en/Schedule-agenda-colposcopia.md)
+* [agenda-grupo-terapeutico (Schedule)](en/Schedule-agenda-grupo-terapeutico.md)
+* [agenda-profissional (Schedule)](en/Schedule-agenda-profissional.md)
+* [bloqueio-agenda (Schedule)](en/Schedule-bloqueio-agenda.md)
+* [solicitacao-teleinterconsulta (ServiceRequest)](en/ServiceRequest-solicitacao-teleinterconsulta.md)
+* [horario-bloqueio-feriado (Slot)](en/Slot-horario-bloqueio-feriado.md)
+* [horario-grupo-terapeutico (Slot)](en/Slot-horario-grupo-terapeutico.md)
+* [horario-livre (Slot)](en/Slot-horario-livre.md)
+* [horario-ocupado (Slot)](en/Slot-horario-ocupado.md)

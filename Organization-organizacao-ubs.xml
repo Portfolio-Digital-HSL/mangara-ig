@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="organizacao-ubs"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Unidade básica de saúde com CNES, CNPJ, telefone e responsável administrativo.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnes"/>
+    <value value="9990045"/>
+  </identifier>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="TAX"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnpj"/>
+    <value value="11222333000181"/>
+  </identifier>
+  <active value="true"/>
+  <type>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude"/>
+      <code value="2"/>
+      <display value="CENTRO DE SAUDE/UNIDADE BASICA"/>
+    </coding>
+    <text value="CENTRO DE SAUDE/UNIDADE BASICA"/>
+  </type>
+  <name value="UBS CENTRO"/>
+  <alias value="FUNDO MUNICIPAL DE SAUDE DE CIDADE EXEMPLO"/>
+  <telecom>
+    <system value="phone"/>
+    <value value="8532001000"/>
+    <use value="work"/>
+  </telecom>
+  <telecom>
+    <system value="email"/>
+    <value value="ubs.centro@exemplo.org"/>
+    <use value="work"/>
+  </telecom>
+  <address>
+    <use value="work"/>
+    <type value="physical"/>
+    <line value="RUA PRINCIPAL, 200"/>
+    <city value="MARANGUAPE"/>
+    <district value="CENTRO"/>
+    <state value="CE"/>
+    <postalCode value="61940000"/>
+    <country value="BR"/>
+  </address>
+  <contact>
+    <purpose>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/contactentity-type"/>
+        <code value="ADMIN"/>
+        <display value="Administrative"/>
+      </coding>
+    </purpose>
+    <name>
+      <text value="Carlos Eduardo Souza Melo"/>
+    </name>
+  </contact>
+</Organization>

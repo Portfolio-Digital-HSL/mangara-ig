@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Flag xmlns="http://hl7.org/fhir">
+  <id value="marcador-grupo-terapeutico"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/flag-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Participação do paciente no grupo terapêutico 00100 do APOST RAPS, encerrada.</p></div>
+  </text>
+  <extension url="https://mangara.hsl.org.br/fhir/StructureDefinition/FlagAuthorOrganization">
+    <valueReference>
+      <reference value="Organization/organizacao-ubs"/>
+      <display value="UBS CENTRO"/>
+    </valueReference>
+  </extension>
+  <identifier>
+    <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+    <value value="GRRUTERAP"/>
+  </identifier>
+  <identifier>
+    <system value="https://mangara.hsl.org.br/fhir/sid/group-number"/>
+    <value value="00100"/>
+  </identifier>
+  <status value="inactive"/>
+  <category>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos"/>
+      <code value="APOST"/>
+      <display value="APOST RAPS"/>
+    </coding>
+    <text value="APOST RAPS"/>
+  </category>
+  <code>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="GRRUTERAP"/>
+      <display value="Grupo Terapêutico APOST Raps"/>
+    </coding>
+    <text value="Grupo Terapêutico"/>
+  </code>
+  <subject>
+    <reference value="Patient/paciente-portal-nome-social"/>
+  </subject>
+  <period>
+    <start value="2026-10-05T09:00:00-03:00"/>
+    <end value="2026-12-07T10:30:00-03:00"/>
+  </period>
+  <author>
+    <reference value="Organization/organizacao-ubs"/>
+    <display value="UBS CENTRO"/>
+  </author>
+</Flag>

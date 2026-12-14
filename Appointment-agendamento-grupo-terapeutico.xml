@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Appointment xmlns="http://hl7.org/fhir">
+  <id value="agendamento-grupo-terapeutico"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/appointment-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Sessão de grupo terapêutico atendida, com dois pacientes, a profissional e o seu vínculo.</p></div>
+  </text>
+  <status value="fulfilled"/>
+  <serviceCategory>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial"/>
+      <code value="05"/>
+      <display value="Atenção Psicossocial"/>
+    </coding>
+  </serviceCategory>
+  <serviceType>
+    <coding>
+      <system value="https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos"/>
+      <code value="GRRUTERAP"/>
+      <display value="Grupo Terapêutico APOST Raps"/>
+    </coding>
+  </serviceType>
+  <appointmentType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v2-0276"/>
+      <code value="ROUTINE"/>
+      <display value="Routine appointment - default if not valued"/>
+    </coding>
+  </appointmentType>
+  <description value="Grupo terapêutico - sessão semanal"/>
+  <start value="2026-11-25T14:00:00-03:00"/>
+  <end value="2026-11-25T15:30:00-03:00"/>
+  <minutesDuration value="90"/>
+  <slot>
+    <reference value="Slot/horario-grupo-terapeutico"/>
+  </slot>
+  <created value="2026-11-10T12:00:00Z"/>
+  <patientInstruction value="https://meet.google.com/klm-nopq-rst"/>
+  <participant>
+    <actor>
+      <reference value="HealthcareService/servico-grupo-terapeutico"/>
+    </actor>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <actor>
+      <reference value="Practitioner/profissional-enfermeira-nome-social"/>
+    </actor>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <actor>
+      <reference value="PractitionerRole/vinculo-enfermeira-agenda-dsei"/>
+    </actor>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <actor>
+      <reference value="Patient/paciente-portal-nome-social"/>
+    </actor>
+    <status value="accepted"/>
+  </participant>
+  <participant>
+    <actor>
+      <reference value="Patient/paciente-somente-cns"/>
+    </actor>
+    <status value="accepted"/>
+  </participant>
+</Appointment>

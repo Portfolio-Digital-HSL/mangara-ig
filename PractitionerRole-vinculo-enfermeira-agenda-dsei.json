@@ -1,0 +1,65 @@
+{
+  "resourceType" : "PractitionerRole",
+  "id" : "vinculo-enfermeira-agenda-dsei",
+  "meta" : {
+    "profile" : ["https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo com agenda: enfermeira no DSEI, com local, horários, bloqueio e duração da consulta.</p></div>"
+  },
+  "extension" : [{
+    "url" : "https://mangaradigital.org/fhir/mangara/StructureDefinition/duracao-consulta-mangara",
+    "valueQuantity" : {
+      "value" : 30,
+      "unit" : "min",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "min"
+    }
+  }],
+  "active" : true,
+  "period" : {
+    "start" : "2026-06-01"
+  },
+  "practitioner" : {
+    "reference" : "Practitioner/profissional-enfermeira-nome-social",
+    "display" : "Bia Rocha"
+  },
+  "organization" : {
+    "reference" : "Organization/organizacao-dsei",
+    "display" : "DSEI RIO VERDE"
+  },
+  "code" : [{
+    "coding" : [{
+      "system" : "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO",
+      "code" : "223505",
+      "display" : "ENFERMEIRO"
+    }],
+    "text" : "ENFERMEIRO"
+  }],
+  "location" : [{
+    "reference" : "Location/local-dsei",
+    "display" : "DSEI RIO VERDE"
+  }],
+  "healthcareService" : [{
+    "display" : "Teleinterconsulta"
+  }],
+  "availableTime" : [{
+    "daysOfWeek" : ["mon",
+    "wed"],
+    "availableStartTime" : "08:00:00",
+    "availableEndTime" : "12:00:00"
+  },
+  {
+    "daysOfWeek" : ["fri"],
+    "availableStartTime" : "14:00:00",
+    "availableEndTime" : "17:30:00"
+  }],
+  "notAvailable" : [{
+    "description" : "Feriado",
+    "during" : {
+      "start" : "2026-12-25T00:00:00-03:00",
+      "end" : "2026-12-25T23:59:59-03:00"
+    }
+  }]
+}

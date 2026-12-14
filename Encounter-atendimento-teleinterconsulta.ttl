@@ -1,0 +1,155 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Encounter/atendimento-teleinterconsulta> a fhir:Encounter ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "atendimento-teleinterconsulta"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/encounter-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Teleinterconsulta do Telenordeste, com o médico de referência da UBS, o especialista e um teleconsultor secundário; conduta: retorno com o profissional de referência.</p></div>"
+  ] ;
+  fhir:Encounter.status [ fhir:value "finished"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial" ] ;
+     fhir:Coding.code [ fhir:value "07" ] ;
+     fhir:Coding.display [ fhir:value "Ambulatorial Especializada" ]
+  ] ;
+  fhir:Encounter.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeTelessaude" ] ;
+       fhir:Coding.code [ fhir:value "Teleinterconsulta" ] ;
+       fhir:Coding.display [ fhir:value "Teleinterconsulta" ]
+     ]
+  ] ;
+  fhir:Encounter.serviceType [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+       fhir:Coding.code [ fhir:value "TELEICTELENORDESTE" ] ;
+       fhir:Coding.display [ fhir:value "Teleinterconsulta Telenordeste" ]
+     ]
+  ] ;
+  fhir:Encounter.priority [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCaraterAtendimento" ] ;
+       fhir:Coding.code [ fhir:value "03" ] ;
+       fhir:Coding.display [ fhir:value "Consulta agendada" ]
+     ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Patient/paciente-cpf-cns> ;
+     fhir:Reference.reference [ fhir:value "Patient/paciente-cpf-cns" ]
+  ] ;
+  fhir:Encounter.participant [
+     fhir:index 0 ;
+     fhir:Encounter.participant.type [
+       fhir:index 0 ;
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante" ] ;
+         fhir:Coding.code [ fhir:value "atendimento" ] ;
+         fhir:Coding.display [ fhir:value "Profissional responsável pelo atendimento clínico Contato Assistencial" ]
+       ]
+     ] ;
+     fhir:Encounter.participant.individual [
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://saude.gov.br/fhir/sid/cns" ] ;
+         fhir:Identifier.value [ fhir:value "700000000000101" ]
+       ] ;
+       fhir:Reference.display [ fhir:value "CARLA MENDES ROCHA" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Encounter.participant.type [
+       fhir:index 0 ;
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRResponsabilidadeParticipante" ] ;
+         fhir:Coding.code [ fhir:value "solicitante" ] ;
+         fhir:Coding.display [ fhir:value "Profissional que solicitou o Contato Assistencial" ]
+       ]
+     ] ;
+     fhir:Encounter.participant.individual [
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://saude.gov.br/fhir/sid/cns" ] ;
+         fhir:Identifier.value [ fhir:value "700000000000202" ]
+       ] ;
+       fhir:Reference.display [ fhir:value "PAULO HENRIQUE LIMA" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:Encounter.participant.type [
+       fhir:index 0 ;
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante" ] ;
+         fhir:Coding.code [ fhir:value "TECSEC" ] ;
+         fhir:Coding.display [ fhir:value "Teleconsultor secundário" ]
+       ]
+     ] ;
+     fhir:Encounter.participant.individual [
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://saude.gov.br/fhir/sid/cns" ] ;
+         fhir:Identifier.value [ fhir:value "700000000000303" ]
+       ] ;
+       fhir:Reference.display [ fhir:value "RENATA SOUZA PRADO" ]
+     ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2026-10-14T09:00:00-03:00"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2026-10-14T09:40:00-03:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Encounter.reasonCode [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCIAP2" ] ;
+       fhir:Coding.code [ fhir:value "T90" ] ;
+       fhir:Coding.display [ fhir:value "Diabetes não insulino-dependente" ]
+     ]
+  ] ;
+  fhir:Encounter.hospitalization [
+     fhir:Encounter.hospitalization.admitSource [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRProcedencia" ] ;
+         fhir:Coding.code [ fhir:value "12" ] ;
+         fhir:Coding.display [ fhir:value "Demanda referenciada" ]
+       ]
+     ] ;
+     fhir:Encounter.hospitalization.dischargeDisposition [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta" ] ;
+         fhir:Coding.code [ fhir:value "retorno-referencia" ] ;
+         fhir:Coding.display [ fhir:value "Retorno para consulta presencial com profissional de referência" ]
+       ]
+     ]
+  ] ;
+  fhir:Encounter.serviceProvider [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-ubs> ;
+     fhir:Reference.reference [ fhir:value "Organization/organizacao-ubs" ] ;
+     fhir:Reference.display [ fhir:value "UBS CENTRO" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Encounter/atendimento-teleinterconsulta.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

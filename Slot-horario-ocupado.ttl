@@ -1,0 +1,62 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Slot/horario-ocupado> a fhir:Slot ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "horario-ocupado"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/slot-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vaga ocupada por um agendamento de Teleinterconsulta APOST RAPS em 10/12/2026, das 08:45 às 09:30.</p></div>"
+  ] ;
+  fhir:Slot.serviceCategory [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial" ] ;
+       fhir:Coding.code [ fhir:value "07" ] ;
+       fhir:Coding.display [ fhir:value "Ambulatorial Especializada" ]
+     ]
+  ] ;
+  fhir:Slot.serviceType [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos" ] ;
+       fhir:Coding.code [ fhir:value "TELEICRAPS" ] ;
+       fhir:Coding.display [ fhir:value "Teleinterconsulta APOST Raps" ]
+     ]
+  ] ;
+  fhir:Slot.appointmentType [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0276" ] ;
+       fhir:Coding.code [ fhir:value "ROUTINE" ] ;
+       fhir:Coding.display [ fhir:value "Routine appointment - default if not valued" ]
+     ]
+  ] ;
+  fhir:Slot.schedule [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Schedule/agenda-profissional> ;
+     fhir:Reference.reference [ fhir:value "Schedule/agenda-profissional" ]
+  ] ;
+  fhir:Slot.status [ fhir:value "busy"] ;
+  fhir:Slot.start [ fhir:value "2026-12-10T08:45:00-03:00"^^xsd:dateTime] ;
+  fhir:Slot.end [ fhir:value "2026-12-10T09:30:00-03:00"^^xsd:dateTime] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/Slot/horario-ocupado.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

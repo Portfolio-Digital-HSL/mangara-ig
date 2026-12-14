@@ -1,0 +1,78 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/HealthcareService/servico-colposcopia> a fhir:HealthcareService ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "servico-colposcopia"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara" ;
+       fhir:index 0 ;
+       fhir:link <https://mangaradigital.org/fhir/mangara/StructureDefinition/healthcareservice-mangara>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Colposcopia oferecida pelo DSEI RIO VERDE no Polo Base e na unidade indígena.</p></div>"
+  ] ;
+  fhir:HealthcareService.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "PRN" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "https://saude.gov.br/fhir/sid/cnes" ] ;
+     fhir:Identifier.value [ fhir:value "9990010" ]
+  ] ;
+  fhir:HealthcareService.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:HealthcareService.providedBy [
+     fhir:link <https://mangaradigital.org/fhir/mangara/Organization/organizacao-dsei> ;
+     fhir:Reference.reference [ fhir:value "Organization/organizacao-dsei" ] ;
+     fhir:Reference.display [ fhir:value "DSEI RIO VERDE" ]
+  ] ;
+  fhir:HealthcareService.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRModalidadeAssistencial" ] ;
+       fhir:Coding.code [ fhir:value "07" ] ;
+       fhir:Coding.display [ fhir:value "Ambulatorial Especializada" ]
+     ]
+  ] ;
+  fhir:HealthcareService.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://terminologia.saude.gov.br/fhir/CodeSystem/BRTabelaSUS" ] ;
+       fhir:Coding.code [ fhir:value "0211040029" ] ;
+       fhir:Coding.display [ fhir:value "COLPOSCOPIA" ]
+     ]
+  ] ;
+  fhir:HealthcareService.location [
+     fhir:index 0 ;
+     fhir:link <https://mangaradigital.org/fhir/mangara/Location/local-polo-base> ;
+     fhir:Reference.reference [ fhir:value "Location/local-polo-base" ] ;
+     fhir:Reference.display [ fhir:value "POLO BASE SAO JERONIMO" ]
+  ], [
+     fhir:index 1 ;
+     fhir:link <https://mangaradigital.org/fhir/mangara/Location/local-ubsi> ;
+     fhir:Reference.reference [ fhir:value "Location/local-ubsi" ] ;
+     fhir:Reference.display [ fhir:value "UBSI ALDEIA BOA ESPERANCA" ]
+  ] ;
+  fhir:HealthcareService.name [ fhir:value "Colposcopia"] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://mangaradigital.org/fhir/mangara/HealthcareService/servico-colposcopia.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

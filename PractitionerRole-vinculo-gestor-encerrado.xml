@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PractitionerRole xmlns="http://hl7.org/fhir">
+  <id value="vinculo-gestor-encerrado"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-role-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Vínculo encerrado (active = false, com period.end) do profissional de gestão.</p></div>
+  </text>
+  <active value="false"/>
+  <period>
+    <start value="2026-01-05"/>
+    <end value="2026-10-30"/>
+  </period>
+  <practitioner>
+    <reference value="Practitioner/profissional-gestor-inativo"/>
+    <display value="Marcos Antonio Ferreira"/>
+  </practitioner>
+  <organization>
+    <reference value="Organization/organizacao-polo-base"/>
+    <display value="POLO BASE SAO JERONIMO"/>
+  </organization>
+  <code>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"/>
+      <code value="252105"/>
+      <display value="ADMINISTRADOR"/>
+    </coding>
+    <text value="ADMINISTRADOR"/>
+  </code>
+  <healthcareService>
+    <display value="Teleconsultoria"/>
+  </healthcareService>
+</PractitionerRole>

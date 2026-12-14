@@ -1,0 +1,8 @@
+URL,Version,Status,OIDs,Name,Title,Description,Used
+https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos,0.1.0,draft,,HSL_Servicos,Serviços Mangará,"Serviços oferecidos no Mangará Digital: atendimentos e grupos do APOST RAPS e do Acolhe Mais, telessaúde e navegação do cuidado. Usado em `HealthcareService.type` e copiado para o `serviceType` de Schedule, Slot e Appointment.",
+https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores,0.1.0,draft,,Mangara_Marcadores,Marcadores Mangará,"Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em `Flag.code`.",
+https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos,0.1.0,draft,,Mangara_Projetos,Projetos Mangará,"Projetos assistenciais do Mangará Digital. Usado em `Flag.category` para indicar o projeto a que o marcador pertence.",
+https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador,0.1.0,draft,,Mangara_TipoMarcador,Tipos de Marcador Mangará,"Marcadores de pesquisa de satisfação e de registro administrativo do Mangará Digital. Usado em `Flag.code`.",
+https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele,0.1.0,draft,,ReasonAusenciaTele,Motivo do Cancelamento do Agendamento,"Motivos de cancelamento de um agendamento no Mangará Digital.",
+https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante,0.1.0,draft,,TipoParticipante,Tipo de Participante Mangará,"Papéis de profissionais no atendimento que não constam do ValueSet nacional `BRResponsabilidadeParticipante`.",
+https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta,0.1.0,draft,,CondutaTeleinterconsultaMangara,Conduta da Teleinterconsulta,"Conduta definida pelo especialista ao final de uma teleinterconsulta.",

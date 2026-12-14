@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="organizacao-polo-base"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Polo Base vinculado ao DSEI pela extensão memberof.</p></div>
+  </text>
+  <extension url="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-subtype">
+    <valueCodeableConcept>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/SubtipoEstabelecimento"/>
+        <code value="PoloBase"/>
+        <display value="Polo-base Saúde Indígena"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <extension url="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-memberof">
+    <valueReference>
+      <reference value="Organization/organizacao-dsei"/>
+      <display value="DSEI RIO VERDE"/>
+    </valueReference>
+  </extension>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnes"/>
+    <value value="9990029"/>
+  </identifier>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/polo-base"/>
+    <value value="9901"/>
+  </identifier>
+  <active value="true"/>
+  <type>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude"/>
+      <code value="72"/>
+      <display value="UNIDADE DE ATENCAO A SAUDE INDIGENA"/>
+    </coding>
+    <text value="UNIDADE DE ATENCAO A SAUDE INDIGENA"/>
+  </type>
+  <name value="POLO BASE SAO JERONIMO"/>
+  <alias value="POLO BASE SAO JERONIMO"/>
+  <address>
+    <use value="work"/>
+    <type value="physical"/>
+    <line value="RUA DA ALDEIA, S/N"/>
+    <city value="SAO GABRIEL DA CACHOEIRA"/>
+    <district value="ZONA RURAL"/>
+    <state value="AM"/>
+    <postalCode value="69750000"/>
+    <country value="BR"/>
+  </address>
+</Organization>

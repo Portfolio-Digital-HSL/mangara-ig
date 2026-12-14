@@ -1,0 +1,44 @@
+{
+  "resourceType" : "RelatedPerson",
+  "id" : "responsavel-legal-pai",
+  "meta" : {
+    "profile" : ["https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Pai e responsável legal da paciente.</p></div>"
+  },
+  "identifier" : [{
+    "use" : "official",
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "TAX"
+      }]
+    },
+    "system" : "https://saude.gov.br/fhir/sid/cpf",
+    "value" : "11144477735"
+  }],
+  "active" : true,
+  "patient" : {
+    "reference" : "Patient/paciente-crianca-contatos"
+  },
+  "relationship" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+      "code" : "GUARD",
+      "display" : "guardian"
+    }]
+  },
+  {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+      "code" : "FTH",
+      "display" : "father"
+    }]
+  }],
+  "name" : [{
+    "use" : "official",
+    "text" : "Roberto Lima"
+  }]
+}

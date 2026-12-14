@@ -1,0 +1,58 @@
+{
+  "codeSystems" : [{
+    "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/HSL_Servicos",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HSL_Servicos",
+    "title" : "Serviços Mangará",
+    "description" : "Serviços oferecidos no Mangará Digital: atendimentos e grupos do APOST RAPS e do Acolhe Mais, telessaúde e navegação do cuidado. Usado em `HealthcareService.type` e copiado para o `serviceType` de Schedule, Slot e Appointment."
+  },
+  {
+    "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Marcadores",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "Mangara_Marcadores",
+    "title" : "Marcadores Mangará",
+    "description" : "Marcadores de questionários respondidos e de elegibilidade do paciente nos projetos do Mangará Digital. Usado em `Flag.code`."
+  },
+  {
+    "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_Projetos",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "Mangara_Projetos",
+    "title" : "Projetos Mangará",
+    "description" : "Projetos assistenciais do Mangará Digital. Usado em `Flag.category` para indicar o projeto a que o marcador pertence."
+  },
+  {
+    "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/Mangara_TipoMarcador",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "Mangara_TipoMarcador",
+    "title" : "Tipos de Marcador Mangará",
+    "description" : "Marcadores de pesquisa de satisfação e de registro administrativo do Mangará Digital. Usado em `Flag.code`."
+  },
+  {
+    "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/ReasonAusenciaTele",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ReasonAusenciaTele",
+    "title" : "Motivo do Cancelamento do Agendamento",
+    "description" : "Motivos de cancelamento de um agendamento no Mangará Digital."
+  },
+  {
+    "url" : "https://mangara.hsl.org.br/fhir/CodeSystem/TipoParticipante",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "TipoParticipante",
+    "title" : "Tipo de Participante Mangará",
+    "description" : "Papéis de profissionais no atendimento que não constam do ValueSet nacional `BRResponsabilidadeParticipante`."
+  },
+  {
+    "url" : "https://mangaradigital.org/fhir/mangara/CodeSystem/conduta-teleinterconsulta",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CondutaTeleinterconsultaMangara",
+    "title" : "Conduta da Teleinterconsulta",
+    "description" : "Conduta definida pelo especialista ao final de uma teleinterconsulta."
+  }]
+}

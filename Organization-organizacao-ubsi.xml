@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="organizacao-ubsi"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/organization-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Unidade básica de saúde indígena vinculada ao Polo Base pela extensão memberof.</p></div>
+  </text>
+  <extension url="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization-memberof">
+    <valueReference>
+      <reference value="Organization/organizacao-polo-base"/>
+      <display value="POLO BASE SAO JERONIMO"/>
+    </valueReference>
+  </extension>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PRN"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cnes"/>
+    <value value="9990037"/>
+  </identifier>
+  <active value="true"/>
+  <type>
+    <coding>
+      <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRTipoEstabelecimentoSaude"/>
+      <code value="72"/>
+      <display value="UNIDADE DE ATENCAO A SAUDE INDIGENA"/>
+    </coding>
+    <text value="UNIDADE DE ATENCAO A SAUDE INDIGENA"/>
+  </type>
+  <name value="UBSI ALDEIA BOA ESPERANCA"/>
+  <alias value="UNIDADE BASICA DE SAUDE INDIGENA ALDEIA BOA ESPERANCA"/>
+  <address>
+    <use value="work"/>
+    <type value="physical"/>
+    <line value="ALDEIA BOA ESPERANCA, S/N"/>
+    <city value="SAO GABRIEL DA CACHOEIRA"/>
+    <district value="ZONA RURAL"/>
+    <state value="AM"/>
+    <postalCode value="69750000"/>
+    <country value="BR"/>
+  </address>
+</Organization>

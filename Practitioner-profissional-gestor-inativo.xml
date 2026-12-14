@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Practitioner xmlns="http://hl7.org/fhir">
+  <id value="profissional-gestor-inativo"/>
+  <meta>
+    <profile value="https://mangaradigital.org/fhir/mangara/StructureDefinition/practitioner-mangara"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p>Profissional de gestão sem conselho, identificado só pelo CPF, inativo.</p></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="TAX"/>
+      </coding>
+    </type>
+    <system value="https://saude.gov.br/fhir/sid/cpf"/>
+    <value value="11122233043"/>
+  </identifier>
+  <active value="false"/>
+  <name>
+    <use value="official"/>
+    <text value="Marcos Antonio Ferreira"/>
+    <family value="Ferreira"/>
+    <given value="Marcos"/>
+    <given value="Antonio"/>
+  </name>
+  <telecom>
+    <system value="phone"/>
+    <value value="7133334444"/>
+    <use value="work"/>
+  </telecom>
+  <telecom>
+    <system value="email"/>
+    <value value="marcos.ferreira@exemplo.org"/>
+    <use value="work"/>
+  </telecom>
+  <gender value="male"/>
+  <qualification>
+    <code>
+      <coding>
+        <system value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO"/>
+        <code value="252105"/>
+        <display value="ADMINISTRADOR"/>
+      </coding>
+      <text value="ADMINISTRADOR"/>
+    </code>
+  </qualification>
+  <communication>
+    <coding>
+      <system value="urn:ietf:bcp:47"/>
+      <code value="pt-BR"/>
+    </coding>
+  </communication>
+</Practitioner>
