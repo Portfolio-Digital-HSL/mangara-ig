@@ -10,7 +10,7 @@ Description: "Profissional de saúde ou de gestão que atua no Mangará Digital.
 // Aqui se acrescentam a obrigatoriedade do CPF e o formato dos valores.
 * identifier MS
 * identifier ^short = "CPF (obrigatório), CNS e registro no conselho profissional"
-* identifier ^comment = "O CPF é obrigatório. O CNS e o registro no conselho são opcionais. Todo identificador tem `use = official` e o `type` da fatia do BR Core. Outros identificadores não são previstos: o CPF com o system da RNDS (`http://rnds.saude.gov.br/fhir/r4/NamingSystem/cpf`) e o CNS com `https://saude.gov.br/sid/cns` não devem ser gravados."
+* identifier ^comment = "O CPF é obrigatório. O CNS e o registro no conselho são opcionais. Todo identificador tem `use = official` e o `type` da fatia do BR Core. Outros identificadores não são previstos: o CPF com o system da RNDS (`http://rnds.saude.gov.br/fhir/r4/NamingSystem/cpf`) e o CNS com `https://saude.gov.br/sid/cns` não devem ser gravados. No registro no conselho, o `system` sempre traz a UF (ou a região) do registro, e o `value` é só o número de inscrição, com dígitos: sem máscara nem pontos, sem o código do conselho antes de uma barra (em `06/12345`, o número é `12345`) e sem sufixo de categoria (`12345-F` grava `12345`)."
 * identifier[cpf] 1..1 MS
 * identifier[cpf].value obeys mangara-cpf-formato
 * identifier[cpf] ^comment = "11 dígitos, sem máscara, com dígitos verificadores válidos. `use = official` e `type = v2-0203#TAX`."
@@ -22,7 +22,7 @@ Description: "Profissional de saúde ou de gestão que atua no Mangará Digital.
 * obeys mangara-pra-conselho-system and mangara-pra-conselho-numero
 * identifier[identificadorMedico] MS
 * identifier[identificadorMedico] ^short = "Registro no CRM"
-* identifier[identificadorMedico] ^comment = "`system` = `https://saude.gov.br/fhir/sid/crm-{uf}` (ex.: `crm-ba`), `use = official`, `type = v2-0203#MD` e o número só com dígitos."
+* identifier[identificadorMedico] ^comment = "`system` = `https://saude.gov.br/fhir/sid/crm-{uf}` (ex.: `crm-ba`), sempre com a UF do registro, `use = official`, `type = v2-0203#MD` e o número só com dígitos."
 * identifier[identificadorEnfermeiro] MS
 * identifier[identificadorEnfermeiro] ^short = "Registro no COREN"
 * identifier[identificadorEnfermeiro] ^comment = "`system` = `https://saude.gov.br/fhir/sid/coren-{uf}`, `use = official`, `type = v2-0203#RN` e o número só com dígitos."
@@ -77,7 +77,7 @@ Description: "Profissional de saúde ou de gestão que atua no Mangará Digital.
 * telecom[email] ^short = "E-mail (obrigatório)"
 
 * gender 1..1 MS
-* gender ^comment = "Obrigatório."
+* gender ^comment = "Obrigatório. Quando o profissional não informa, o sexo pode ser obtido no CADSUS pelo CPF."
 * birthDate MS
 
 // Endereço: como nos demais perfis — UF na sigla, município pelo nome.
@@ -109,11 +109,11 @@ Description: "Profissional de saúde ou de gestão que atua no Mangará Digital.
 * communication ^comment = "Idioma de atendimento: `urn:ietf:bcp:47#pt-BR`."
 
 Invariant: mangara-pra-conselho-system
-Description: "O registro no conselho usa o system do CodeSystem BRConselhoProfissional: conselho e UF (ou região)."
+Description: "O registro no conselho usa o system do CodeSystem BRConselhoProfissional: conselho e UF (ou região), sempre com a UF."
 Expression: "identifier.where(system.startsWith('https://saude.gov.br/fhir/sid/') and system != 'https://saude.gov.br/fhir/sid/cpf' and system != 'https://saude.gov.br/fhir/sid/cns').all(system.matches('^https://saude\\\\.gov\\\\.br/fhir/sid/(crm|crf|cro|coren|cress|crp|crefito|crn|crefono)(-[a-z]{2})+$'))"
 Severity: #error
 
 Invariant: mangara-pra-conselho-numero
-Description: "O número do registro no conselho tem só dígitos, sem máscara nem sufixo."
+Description: "O número do registro no conselho tem só dígitos: sem máscara, sem o código do conselho antes de uma barra e sem sufixo de categoria."
 Expression: "identifier.where(system.startsWith('https://saude.gov.br/fhir/sid/') and system != 'https://saude.gov.br/fhir/sid/cpf' and system != 'https://saude.gov.br/fhir/sid/cns').all(value.matches('^[0-9]+$'))"
 Severity: #error

@@ -8,7 +8,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo encerrado (active = false, com period.end) do profissional de gestão.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vínculo encerrado (active = false, com period.end) do profissional de gestão na unidade básica.</p></div>"
   },
   "active": false,
   "period": {
@@ -20,8 +20,8 @@
     "display": "Marcos Antonio Ferreira"
   },
   "organization": {
-    "reference": "Organization/organizacao-polo-base",
-    "display": "POLO BASE SAO JERONIMO"
+    "reference": "Organization/organizacao-ubs",
+    "display": "UBS CENTRO"
   },
   "code": [
     {
@@ -37,7 +37,8 @@
   ],
   "healthcareService": [
     {
-      "display": "Teleconsultoria"
+      "reference": "HealthcareService/servico-grupo-terapeutico",
+      "display": "Grupo Terapêutico - Terça"
     }
   ]
 }

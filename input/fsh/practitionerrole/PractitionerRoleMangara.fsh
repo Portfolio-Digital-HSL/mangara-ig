@@ -12,7 +12,7 @@ Description: "Vínculo de um profissional com um estabelecimento no Mangará Dig
 
 * period MS
 * period.start 1..1 MS
-* period.start ^comment = "Data de início do vínculo."
+* period.start ^comment = "Data de início do vínculo. Obrigatória (BR Core). Quando a data de início não for conhecida, usa-se a data de criação do vínculo no Mangará Digital."
 * period.end MS
 * period.end ^comment = "Data de encerramento. Obrigatória quando `active = false`."
 
@@ -27,7 +27,7 @@ Description: "Vínculo de um profissional com um estabelecimento no Mangará Dig
 // Ocupação: o CBO do profissional neste vínculo (code 1..1 no BR Core).
 * code MS
 * code ^short = "Ocupação (CBO) no vínculo"
-* code ^comment = "Exatamente um código CBO com 6 dígitos e o `display` oficial, no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`. Vale também para os vínculos com agenda."
+* code ^comment = "Obrigatório (BR Core). Exatamente um código CBO com 6 dígitos e o `display` oficial, no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`: a ocupação que o profissional exerce neste vínculo. Quando o vínculo não informa outra, usa-se a ocupação principal do profissional (`Practitioner.qualification`). Vale também para os vínculos com agenda."
 * code.coding 1..1 MS
 * code.coding.system 1..1 MS
 * code.coding.system = "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO" (exactly)
@@ -37,7 +37,7 @@ Description: "Vínculo de um profissional com um estabelecimento no Mangará Dig
 
 * healthcareService 1..* MS
 * healthcareService ^short = "Serviços que o profissional presta no vínculo (obrigatório)"
-* healthcareService ^comment = "Ao menos uma referência a um HealthcareService do estabelecimento que o profissional presta, como Teleconsultoria e Teleinterconsulta. Vale também para os vínculos com agenda."
+* healthcareService ^comment = "Ao menos uma referência a um HealthcareService do vínculo. Vale também para os vínculos com agenda."
 
 * location MS
 * location only Reference(LocationMangara)
@@ -47,7 +47,7 @@ Description: "Vínculo de um profissional com um estabelecimento no Mangará Dig
 * extension contains DuracaoConsultaMangara named duracaoConsulta 0..1 MS
 * extension[duracaoConsulta] ^short = "Duração padrão da consulta, em minutos"
 * availableTime MS
-* availableTime ^comment = "Horários da agenda por dia da semana: `daysOfWeek`, `availableStartTime` e `availableEndTime`."
+* availableTime ^comment = "Horários da agenda por dia da semana: `daysOfWeek`, `availableStartTime` e `availableEndTime`. As horas têm os segundos (`HH:MM:SS`, ex.: `08:00:00`), como exige o tipo `time` do FHIR."
 * availableTime.daysOfWeek MS
 * availableTime.availableStartTime MS
 * availableTime.availableEndTime MS

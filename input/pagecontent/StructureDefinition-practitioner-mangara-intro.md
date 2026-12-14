@@ -9,11 +9,11 @@ O vínculo do profissional com um estabelecimento, a ocupação nesse vínculo e
 | Elemento | Regra |
 |---|---|
 | `identifier` | O CPF é obrigatório: 11 dígitos, sem máscara, `use = official` e `type = v2-0203#TAX`. O CNS é opcional: 15 dígitos, sem os espaços da exibição, e `type = v2-0203#HC`. Não são previstos outros identificadores além do CPF, do CNS e do registro no conselho. |
-| `identifier` (conselho) | Opcional. O `system` vem do CodeSystem `BRConselhoProfissional` e nomeia o conselho e a UF, por exemplo `https://saude.gov.br/fhir/sid/crm-ba` e `https://saude.gov.br/fhir/sid/coren-am`. Nos conselhos regionais, o `system` nomeia a região, por exemplo `crn-pe-al-pb-rn`. O número tem só dígitos, sem máscara nem sufixo. `use = official`, e o `type` é o da fatia do BR Core (tabela abaixo). |
+| `identifier` (conselho) | Opcional. O `system` vem do CodeSystem `BRConselhoProfissional` e nomeia o conselho e a UF, por exemplo `https://saude.gov.br/fhir/sid/crm-ba` e `https://saude.gov.br/fhir/sid/coren-am`. Nos conselhos regionais, o `system` nomeia a região, por exemplo `crn-pe-al-pb-rn`. O `system` sempre traz a UF (ou a região) do registro. O número é só o de inscrição, com dígitos: sem máscara nem pontos, sem o código do conselho antes de uma barra (em `06/12345`, o número é `12345`) e sem sufixo de categoria (`12345-F` grava `12345`). `use = official`, e o `type` é o da fatia do BR Core (tabela abaixo). |
 | `active` | Obrigatório (BR Core). O profissional inativo fica com `active = false`. |
 | `name` | Um nome civil (`use = official`) com `text`, que é obrigatório. Quando informados, `given` tem os prenomes e `family` o último sobrenome. O nome social, quando houver, vai num segundo nome com `use = usual`. |
 | `telecom` | Obrigatório: ao menos um telefone (`system = phone`) e um e-mail (`system = email`), com `use = work`. O telefone tem só dígitos e o DDD (10 ou 11 dígitos). A invariante `mangara-telefone` é um aviso. |
-| `gender` | Obrigatório. |
+| `gender` | Obrigatório. Quando o profissional não informa, o sexo pode ser obtido no CADSUS pelo CPF. |
 | `birthDate` | Opcional. |
 | `address` | Opcional. Endereço profissional com `use = work`. `state` tem a sigla da UF, `city` o nome do município (o código IBGE vai na extensão `br-core-address-municipio`), `postalCode` 8 dígitos e `country = BR`. |
 | `qualification` | Obrigatória, exatamente uma (o BR Core admite no máximo uma). Traz a ocupação principal: um código CBO de 6 dígitos no CodeSystem `https://terminologia.saude.gov.br/fhir/CodeSystem/BRCBO`, com o `display` oficial. O registro no conselho não vai em `qualification`. |
@@ -32,7 +32,7 @@ O vínculo do profissional com um estabelecimento, a ocupação nesse vínculo e
 Duas invariantes completam as fatias do BR Core:
 
 - `mangara-pra-conselho-system`: o `system` traz o conselho e a UF (ou a região). Um `system` sem UF, como `https://saude.gov.br/fhir/sid/crm`, ou com códigos numéricos não é aceito.
-- `mangara-pra-conselho-numero`: o número tem só dígitos.
+- `mangara-pra-conselho-numero`: o número tem só dígitos. O código do conselho, a máscara e o sufixo de categoria não fazem parte do número.
 
 ### Conformidade com o BR Core
 
